@@ -129,7 +129,7 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 93,
+  "followers": 94,
   "follows28d": 69,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -226,7 +226,7 @@
  "instagram": {
   "followers": 958,
   "handle": "@letmeaddressthis",
-  "posts": 18
+  "posts": 24
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from vidIQ (reads a little lower than YouTube Studio, lags ~1 day). 48h detail from YouTube Studio screenshots Nov 7. Facebook from the Page connector. TikTok from King's screenshots only. Stocks: top 7 movers with a real catalyst, picked fresh each refresh. Ideas: vidIQ trending reactions + keyword research (frozen - 0 vidIQ credits until Dec 5). YouTube watch hours also frozen until Dec 5. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (vidIQ, Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -695,7 +695,7 @@
   "followers": 34,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 971,
+  "likes": 972,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -733,7 +733,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 190,
+ "version": 191,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Get Jaline's email on Sun call (Drive share)",
