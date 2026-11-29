@@ -120,12 +120,12 @@
   "Jaline start call: Sun 8 PM PT — invite sent"
  ],
  "distribution": {
-  "facebook": 7,
+  "youtube": 6,
+  "facebook": 10,
+  "tiktok": 12,
+  "instagram": 5,
   "failed": 0,
-  "instagram": 3,
-  "pinsOwed": 34,
-  "tiktok": 7,
-  "youtube": 5
+  "pinsOwed": 34
  },
  "facebook": {
   "engagement": 170,
@@ -142,7 +142,7 @@
   },
   "reelsShare": "99.9%",
   "threeSecondViews": 7600,
-  "views28d": 32582
+  "views28d": 31375
  },
  "gmail": {
   "items": [
@@ -733,7 +733,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 194,
+ "version": 195,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Get Jaline's email on Sun call (Drive share)",
@@ -748,9 +748,9 @@
   "hoursGap": 3540.5,
   "started": "Oct 23, 2026",
   "subsGained365d": 60,
-  "subsGap": 924,
+  "subsGap": 922,
   "subscriberGoal": 1000,
-  "subscribers": 76,
+  "subscribers": 78,
   "top48h": [
    {
     "title": "She Spoils Her Man...",
