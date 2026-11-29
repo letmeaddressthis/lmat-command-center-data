@@ -57,7 +57,7 @@
    },
    {
     "time": "11:00 AM",
-    "title": "Profile share ⏳ pending"
+    "title": "Profile share ✅ Pearl voting share live"
    },
    {
     "time": "7:00 PM",
@@ -141,7 +141,7 @@
   "personal": {
    "friends": 4816,
    "name": "James Dillard (Showtime)",
-   "todayShare": ""
+   "todayShare": "Pearl voting-rights share live"
   },
   "reelsShare": "99.9%",
   "threeSecondViews": 7600,
@@ -236,7 +236,7 @@
  "instagram": {
   "followers": 958,
   "handle": "@letmeaddressthis",
-  "posts": 24
+  "posts": 30
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from vidIQ (reads a little lower than YouTube Studio, lags ~1 day). 48h detail from YouTube Studio screenshots Nov 7. Facebook from the Page connector. TikTok from King's screenshots only. Stocks: top 7 movers with a real catalyst, picked fresh each refresh. Ideas: vidIQ trending reactions + keyword research (frozen - 0 vidIQ credits until Dec 5). YouTube watch hours also frozen until Dec 5. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (vidIQ, Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -765,7 +765,7 @@
  },
  "today": [
   "1. LMAT Shoot: Video 1 + Video 2 (office) - 10:00 AM",
-  "2. Profile share ⏳ pending - 11:00 AM",
+  "2. Profile share ✅ Pearl voting share live - 11:00 AM",
   "3. LMAT Home: Descript edit + YouTube upload - 7:00 PM",
   "4. Start call with Jaline Ramos (editor) - 8:00 PM"
  ],
@@ -796,7 +796,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 196,
+ "version": 197,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Get Jaline's email on Sun call (Drive share)",
@@ -840,7 +840,7 @@
   },
   {
    "time": "11:00 AM",
-   "title": "Profile share ⏳ pending"
+   "title": "Profile share ✅ Pearl voting"
   },
   {
    "time": "8:00 PM",
