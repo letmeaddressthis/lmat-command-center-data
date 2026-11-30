@@ -1,9 +1,10 @@
 {
  "assistant": {
-  "note": "$25 test payout sent Nov 24 via Western Union; MTCN relayed to Jaline Nov 25 - King to contact her after Thanksgiving to start",
+  "note": "Pay decided: semi-monthly $125 on the 1st & 15th via Western Union; first payment Tue Dec 15, 2026",
   "status": "Editor: Jaline Ramos",
   "tasks": [
-   "1. King to contact Jaline after Thanksgiving to start work"
+   "Start call Sun Nov 29, 8:00 PM PT",
+   "Phase 1: Descript edits"
   ]
  },
  "briefings": [
@@ -116,19 +117,19 @@
  ],
  "dataDate": "2026-11-29",
  "digest": [
+  "Potts Judge Judy cut ready in Drive",
+  "Blueface denial add-on ready (1:17)",
   "Chrisean pregnancy cut ready — film first today",
   "DSH Men vs Women 2v2 cut ready — film second",
-  "Jubilee Blaire White dispute filed Nov 28",
-  "Pearl vs Shannon published Nov 27 — full stack done",
   "Jaline start call: Sun 8 PM PT"
  ],
  "distribution": {
-  "youtube": 5,
   "facebook": 9,
-  "tiktok": 11,
-  "instagram": 5,
   "failed": 0,
-  "pinsOwed": 34
+  "instagram": 5,
+  "pinsOwed": 34,
+  "tiktok": 11,
+  "youtube": 5
  },
  "facebook": {
   "engagement": 170,
@@ -158,12 +159,12 @@
     "subject": "Black Friday is Here — Our Biggest Sale of the Year"
    },
    {
-    "from": "vidIQ",
-    "subject": "50% off MAX for 3 months. Happy Black Friday!"
+    "from": "Publer",
+    "subject": "Your post didn't get published"
    },
    {
-    "from": "Fiverr",
-    "subject": "Still need help with youtube monetization"
+    "from": "vidIQ",
+    "subject": "50% off MAX for 3 months. Happy Black Friday!"
    }
   ],
   "unreadCount": 201
@@ -234,9 +235,9 @@
   ]
  },
  "instagram": {
-  "followers": 959,
+  "followers": 960,
   "handle": "@letmeaddressthis",
-  "posts": 33
+  "posts": 35
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from vidIQ (reads a little lower than YouTube Studio, lags ~1 day). 48h detail from YouTube Studio screenshots Nov 7. Facebook from the Page connector. TikTok from King's screenshots only. Stocks: top 7 movers with a real catalyst, picked fresh each refresh. Ideas: vidIQ trending reactions + keyword research (frozen - 0 vidIQ credits until Dec 5). YouTube watch hours also frozen until Dec 5. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (vidIQ, Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -250,6 +251,11 @@
   ]
  },
  "pipeline": [
+  {
+   "note": "Cut + prep pack in Drive",
+   "stage": "Built",
+   "video": "Judge Judy - Potts"
+  },
   {
    "note": "Film today - Video 1",
    "stage": "Built",
@@ -673,11 +679,11 @@
   }
  ],
  "statsAsOf": {
-  "youtube": "2026-11-29",
   "facebook": "2026-11-29",
+  "instagram": "2026-11-29",
   "personal": "2026-11-29",
   "tiktok": "2026-11-29",
-  "instagram": "2026-11-29"
+  "youtube": "2026-11-29"
  },
  "stocks": {
   "asOf": "Fri Nov 27 close",
@@ -769,6 +775,20 @@
   "3. LMAT Home: Descript edit + YouTube upload - 7:00 PM",
   "4. Start call with Jaline Ramos (editor) - 8:00 PM"
  ],
+ "todayStatus": [
+  {
+   "time": "10:00 AM",
+   "title": "Film Chrisean + DSH 2v2"
+  },
+  {
+   "time": "11:00 AM",
+   "title": "Profile share ✅ Pearl voting"
+  },
+  {
+   "time": "8:00 PM",
+   "title": "Jaline start call"
+  }
+ ],
  "traction": [
   {
    "title": "Chrisean / Adam22 (all)",
@@ -796,7 +816,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 198,
+ "version": 199,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Get Jaline's email on Sun call (Drive share)",
@@ -832,19 +852,5 @@
   "viewsLast48h": 1168,
   "watchHours": 459.5,
   "watchHoursGoal": 4000
- },
- "todayStatus": [
-  {
-   "time": "10:00 AM",
-   "title": "Film Chrisean + DSH 2v2"
-  },
-  {
-   "time": "11:00 AM",
-   "title": "Profile share ✅ Pearl voting"
-  },
-  {
-   "time": "8:00 PM",
-   "title": "Jaline start call"
-  }
- ]
+ }
 }
