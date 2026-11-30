@@ -111,10 +111,10 @@
  ],
  "dataDate": "2026-11-30",
  "digest": [
+  "Blaire White clips scheduled Tue/Wed",
   "Tupac slideshow cut ready - film first",
   "Wilson Fresh & Fit - film second today",
   "Jaline on Chrisean edit — due 8 PM",
-  "Mon queue: 21 posts in prime slots",
   "YouTube subscribers hit 80"
  ],
  "distribution": {
@@ -239,7 +239,7 @@
  "instagram": {
   "followers": 960,
   "handle": "@letmeaddressthis",
-  "posts": 36
+  "posts": 41
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from vidIQ (reads a little lower than YouTube Studio, lags ~1 day). 48h detail from YouTube Studio screenshots Nov 7. Facebook from the Page connector. TikTok from King's screenshots only. Stocks: top 7 movers with a real catalyst, picked fresh each refresh. Ideas: vidIQ trending reactions + keyword research (frozen - 0 vidIQ credits until Dec 5). YouTube watch hours also frozen until Dec 5. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (vidIQ, Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -733,56 +733,56 @@
   "youtube": "2026-11-30"
  },
  "stocks": {
-  "asOf": "Mon Nov 30 intraday",
+  "asOf": "Mon Nov 30 close",
   "items": [
+   {
+    "symbol": "SLGL",
+    "name": "Sol-Gel Technologies",
+    "price": 193.52,
+    "change": "+253%",
+    "catalyst": "Phase 3 skin cancer gel met goals"
+   },
    {
     "symbol": "SMMT",
     "name": "Summit Therapeutics",
-    "price": 20.54,
-    "change": "+86.90%",
+    "price": 20.42,
+    "change": "+92.00%",
     "catalyst": "Phase 3 lung drug beat Keytruda"
    },
    {
     "symbol": "LIND",
     "name": "Lindblad Expeditions",
-    "price": 40.33,
-    "change": "+24.10%",
-    "catalyst": "Advance $2.7B buyout deal"
+    "price": 40.59,
+    "change": "+25%",
+    "catalyst": "Advance buyout deal"
+   },
+   {
+    "symbol": "BE",
+    "name": "Bloom Energy",
+    "price": 192.42,
+    "change": "+18.03%",
+    "catalyst": "UBS reiterates Buy after plunge"
+   },
+   {
+    "symbol": "ANT",
+    "name": "Anthropic",
+    "price": 105.45,
+    "change": "+15%",
+    "catalyst": "AI demand surge"
+   },
+   {
+    "symbol": "STX",
+    "name": "Seagate Technology",
+    "price": 563.59,
+    "change": "+10.58%",
+    "catalyst": "Edgewater upgrade to Outperform"
    },
    {
     "symbol": "PANW",
     "name": "Palo Alto Networks",
-    "price": 410.94,
-    "change": "+12.05%",
-    "catalyst": "Q rev +39% + raised outlook"
-   },
-   {
-    "symbol": "NET",
-    "name": "Cloudflare",
-    "price": 328.27,
-    "change": "+10.61%",
-    "catalyst": "Q3 rev +39% + raised outlook"
-   },
-   {
-    "symbol": "ASTS",
-    "name": "AST SpaceMobile",
-    "price": 29.59,
-    "change": "+10.21%",
-    "catalyst": "Barclays upgrade to Equalweight"
-   },
-   {
-    "symbol": "WDC",
-    "name": "Western Digital",
-    "price": 321.17,
-    "change": "+9.95%",
-    "catalyst": "AI memory demand underestimated"
-   },
-   {
-    "symbol": "CRWD",
-    "name": "CrowdStrike",
-    "price": 232.7,
-    "change": "+7.15%",
-    "catalyst": "Falcon Cloud update at AWS re:Invent"
+    "price": 403.96,
+    "change": "+10.14%",
+    "catalyst": "Strong Q results + raised guidance"
    }
   ]
  },
@@ -862,12 +862,13 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 204,
+ "version": 205,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "2-Step Verification for Partner Program",
   "Carlo time's-up message — send or drop",
-  "Friends-list re-check (tonight's wipe)"
+  "Friends-list re-check (tonight's wipe)",
+  "Paternity Court rent build - build or pass?"
  ],
  "youtube": {
   "channel": "Let Me Address This TV",
