@@ -3,8 +3,8 @@
   "note": "Pay decided: semi-monthly $125 on the 1st & 15th via Western Union; first payment Tue Dec 15, 2026",
   "status": "Editor: Jaline Ramos",
   "tasks": [
-   "Chrisean edit delivered - in QA",
-   "Phase 1: Descript edits"
+   "Chrisean QA passed - publishing",
+   "Next: Tupac edit - awaiting send"
   ]
  },
  "briefings": [
@@ -111,11 +111,11 @@
  ],
  "dataDate": "2026-11-30",
  "digest": [
+  "Tupac + Wilson filmed Nov 30",
+  "Jaline Chrisean edit QA passed",
   "Jaline delivered Chrisean edit early",
   "Paternity Court cut built - bonus Tue",
-  "Blaire White clips scheduled Tue/Wed",
-  "Tupac slideshow cut ready - film first",
-  "Wilson Fresh & Fit - film second today"
+  "Blaire White clips scheduled Tue/Wed"
  ],
  "distribution": {
   "facebook": 7,
@@ -258,13 +258,13 @@
  },
  "pipeline": [
   {
-   "note": "Film today - Video 1",
-   "stage": "Built",
+   "note": "Filmed Nov 30 - Jaline next, hold send",
+   "stage": "Filmed",
    "video": "Tupac - The Tupac Tapes"
   },
   {
-   "note": "Film today - Video 2",
-   "stage": "Built",
+   "note": "Filmed Nov 30",
+   "stage": "Filmed",
    "video": "Wilson - Fresh & Fit"
   },
   {
@@ -278,8 +278,8 @@
    "video": "Judge Judy - Potts"
   },
   {
-   "note": "Delivered by Jaline - in QA",
-   "stage": "Editing",
+   "note": "QA passed - publish paused at upload",
+   "stage": "Packaged",
    "video": "Chrisean Rock - Pregnancy"
   },
   {
@@ -833,7 +833,7 @@
  "todayStatus": [
   {
    "time": "10:00 AM",
-   "title": "Film Tupac + Wilson"
+   "title": "Filmed Tupac + Wilson"
   },
   {
    "time": "11:00 AM",
@@ -841,7 +841,7 @@
   },
   {
    "time": "8:00 PM",
-   "title": "Jaline delivered early"
+   "title": "Jaline QA passed"
   }
  ],
  "traction": [
@@ -871,7 +871,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 210,
+ "version": 211,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "2-Step Verification for Partner Program",
