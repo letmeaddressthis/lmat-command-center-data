@@ -145,6 +145,10 @@
  "gmail": {
   "items": [
    {
+    "from": "John Jonas (OnlineJobs.ph)",
+    "subject": "What a good first hire usually changes"
+   },
+   {
     "from": "Publer",
     "subject": "Analytics PDF reports for Nov 23, 2026 - Nov 29, 2026"
    },
@@ -741,13 +745,6 @@
   "asOf": "Mon Nov 30 close",
   "items": [
    {
-    "symbol": "SLGL",
-    "name": "Sol-Gel Technologies",
-    "price": 193.52,
-    "change": "+253%",
-    "catalyst": "Phase 3 skin cancer gel met goals"
-   },
-   {
     "symbol": "SMMT",
     "name": "Summit Therapeutics",
     "price": 20.42,
@@ -757,23 +754,30 @@
    {
     "symbol": "LIND",
     "name": "Lindblad Expeditions",
-    "price": 40.59,
-    "change": "+25%",
+    "price": 40.56,
+    "change": "+24.84%",
     "catalyst": "Advance buyout deal"
    },
    {
     "symbol": "BE",
     "name": "Bloom Energy",
     "price": 192.42,
-    "change": "+18.03%",
-    "catalyst": "UBS reiterates Buy after plunge"
+    "change": "+18.04%",
+    "catalyst": "UBS upgrade, $350 target"
    },
    {
-    "symbol": "ANT",
-    "name": "Anthropic",
-    "price": 105.45,
-    "change": "+15%",
-    "catalyst": "AI demand surge"
+    "symbol": "NET",
+    "name": "Cloudflare",
+    "price": 331.75,
+    "change": "+11.78%",
+    "catalyst": "Q3 growth + raised outlook"
+   },
+   {
+    "symbol": "CIFR",
+    "name": "Cipher Mining",
+    "price": 6.32,
+    "change": "+11.27%",
+    "catalyst": "AI infrastructure rebound"
    },
    {
     "symbol": "STX",
@@ -867,7 +871,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 207,
+ "version": 208,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "2-Step Verification for Partner Program",
