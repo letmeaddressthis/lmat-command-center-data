@@ -3,7 +3,7 @@
   "note": "Pay decided: semi-monthly $125 on the 1st & 15th via Western Union; first payment Tue Dec 15, 2026",
   "status": "Editor: Jaline Ramos",
   "tasks": [
-   "Chrisean edit + 3 thumbnails due 8 PM",
+   "Chrisean edit delivered - in QA",
    "Phase 1: Descript edits"
   ]
  },
@@ -73,8 +73,8 @@
   "Upload recordings to Descript",
   "Edit + upload to YouTube",
   "## ASSISTANT",
-  "Chrisean edit + 3 thumbnails",
-  "Finish by 8:00 PM PT",
+  "Chrisean edit delivered",
+  "Await QA feedback",
   "Daily tracker updates",
   "## BRAIN",
   "1 AM builds + prep packs",
@@ -111,11 +111,11 @@
  ],
  "dataDate": "2026-11-30",
  "digest": [
+  "Jaline delivered Chrisean edit early",
   "Paternity Court cut built - bonus Tue",
   "Blaire White clips scheduled Tue/Wed",
   "Tupac slideshow cut ready - film first",
-  "Wilson Fresh & Fit - film second today",
-  "Jaline on Chrisean edit — due 8 PM"
+  "Wilson Fresh & Fit - film second today"
  ],
  "distribution": {
   "facebook": 7,
@@ -145,20 +145,20 @@
  "gmail": {
   "items": [
    {
+    "from": "OnlineJobs.ph",
+    "subject": "SHOWTIME LMAT"
+   },
+   {
     "from": "John Jonas (OnlineJobs.ph)",
     "subject": "What a good first hire usually changes"
    },
    {
+    "from": "vidIQ",
+    "subject": "50% off MAX for 3 months. Happy Cyber Monday!"
+   },
+   {
     "from": "Publer",
     "subject": "Analytics PDF reports for Nov 23, 2026 - Nov 29, 2026"
-   },
-   {
-    "from": "Expedia.com",
-    "subject": "75% off: Cyber Monday flash deals are live"
-   },
-   {
-    "from": "Jaline Haydee Ramos (via Google Drive)",
-    "subject": "Share request for \"To Edit — Jaline\""
    }
   ],
   "unreadCount": 201
@@ -278,7 +278,7 @@
    "video": "Judge Judy - Potts"
   },
   {
-   "note": "With Jaline - due Mon 8 PM PT",
+   "note": "Delivered by Jaline - in QA",
    "stage": "Editing",
    "video": "Chrisean Rock - Pregnancy"
   },
@@ -804,8 +804,8 @@
   ],
   "jaline": [
    "Editor - hired",
-   "Chrisean edit in hand",
-   "Due Mon Nov 30, 8 PM PT",
+   "Chrisean edit delivered",
+   "Delivered before 8 PM PT",
    "Phase 1: Descript edits + tracker"
   ],
   "king": [
@@ -841,7 +841,7 @@
   },
   {
    "time": "8:00 PM",
-   "title": "Jaline Chrisean due"
+   "title": "Jaline delivered early"
   }
  ],
  "traction": [
@@ -871,7 +871,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 209,
+ "version": 210,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "2-Step Verification for Partner Program",
