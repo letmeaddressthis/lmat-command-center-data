@@ -3,8 +3,8 @@
   "note": "Pay decided: semi-monthly $125 on the 1st & 15th via Western Union; first payment Tue Dec 15, 2026",
   "status": "Editor: Jaline Ramos",
   "tasks": [
-   "Wilson thumbnails - all 3 in, QA pass",
-   "Judge Judy Ring Camera edit - current"
+   "Judge Judy edit + 3 thumbs in, QA clean",
+   "Wilson thumbnails - all 3 in, QA pass"
   ]
  },
  "briefings": [
@@ -50,7 +50,7 @@
   }
  ],
  "calendar": {
-  "date": "Tue Dec 1, 2026",
+  "date": "Wed Dec 2, 2026",
   "items": [
    {
     "time": "10:00 AM",
@@ -58,7 +58,7 @@
    },
    {
     "time": "11:00 AM",
-    "title": "Profile share ✅ Pearl vs Shannon"
+    "title": "Profile share ⏳ pending"
    },
    {
     "time": "7:00 PM",
@@ -69,15 +69,12 @@
  },
  "checklist": [
   "## KING",
-  "Film Whatever DT323 - Video 1",
-  "Film Judge Judy - Video 2",
-  "Film Paternity Court - bonus",
+  "Film Video 1 + Video 2",
   "Upload recordings to Descript",
   "Edit + upload to YouTube",
   "## ASSISTANT",
-  "Chrisean edit delivered",
-  "Edit Wilson / Fresh & Fit",
-  "Judge Judy queued next",
+  "Judge Judy edit delivered",
+  "3 Judy thumbnails in",
   "## BRAIN",
   "1 AM builds + prep packs",
   "Packaging after upload",
@@ -111,12 +108,12 @@
    "label": "Publer renewal"
   }
  ],
- "dataDate": "2026-12-01",
+ "dataDate": "2026-12-02",
  "digest": [
+  "Judge Judy edit in - QA clean Dec 2",
   "Wilson published live Dec 1",
   "Wilson pin + Community poll done",
   "Whatever DT323 cut built - Video 1 today",
-  "Judge Judy Ring Camera cut built",
   "Chrisean video live Nov 30"
  ],
  "distribution": {
@@ -138,11 +135,11 @@
   "personal": {
    "friends": 4816,
    "name": "James Dillard (Showtime)",
-   "todayShare": "Pearl vs Shannon share live"
+   "todayShare": ""
   },
   "reelsShare": "99.9%",
   "threeSecondViews": 7600,
-  "views28d": 32188
+  "views28d": 32726
  },
  "gmail": {
   "unreadCount": 201,
@@ -152,8 +149,8 @@
     "subject": "SHOWTIME LMAT"
    },
    {
-    "from": "John Jonas (OnlineJobs.ph)",
-    "subject": "What a good first hire usually changes"
+    "from": "vidIQ",
+    "subject": "Our 3 most-clicked YouTube guides of 2026"
    },
    {
     "from": "Publer",
@@ -232,7 +229,7 @@
   ]
  },
  "instagram": {
-  "followers": 959,
+  "followers": 958,
   "handle": "@letmeaddressthis",
   "posts": 49
  },
@@ -254,8 +251,8 @@
    "video": "Whatever - Dating Talk 323"
   },
   {
-   "note": "Jaline editing - current assignment",
-   "stage": "Editing",
+   "note": "Jaline edit delivered Dec 2, QA clean",
+   "stage": "Packaged",
    "video": "Judge Judy - Ring Camera Slap"
   },
   {
@@ -520,63 +517,63 @@
   }
  ],
  "statsAsOf": {
-  "youtube": "2026-12-01",
-  "facebook": "2026-12-01",
-  "personal": "2026-12-01",
-  "tiktok": "2026-12-01",
-  "instagram": "2026-12-01"
+  "youtube": "2026-12-02",
+  "facebook": "2026-12-02",
+  "personal": "2026-12-02",
+  "tiktok": "2026-12-02",
+  "instagram": "2026-12-02"
  },
  "stocks": {
-  "asOf": "Tue Dec 1 close",
+  "asOf": "Wed Dec 2 intraday",
   "items": [
    {
-    "symbol": "BE",
-    "name": "Bloom Energy",
-    "price": 227.22,
-    "change": "+18.09%",
-    "catalyst": "SpaceX supercomputing power deal"
+    "symbol": "NWL",
+    "name": "Newell Brands",
+    "price": 7.06,
+    "change": "+20.39%",
+    "catalyst": "RBC upgrade to Outperform, PT $12"
    },
    {
-    "symbol": "CBRS",
-    "name": "Cerebras Systems",
-    "price": 116.77,
-    "change": "+17.29%",
-    "catalyst": "Nvidia inference partnership"
+    "symbol": "ARGX",
+    "name": "argenx",
+    "price": 1160.0,
+    "change": "+17.55%",
+    "catalyst": "Second drug launch / MMN news"
    },
    {
-    "symbol": "HUT",
-    "name": "Hut 8",
-    "price": 64.92,
-    "change": "+15.21%",
-    "catalyst": "$7.2B data center lease"
+    "symbol": "IRWD",
+    "name": "Ironwood Pharma",
+    "price": 6.33,
+    "change": "+17.01%",
+    "catalyst": "Jefferies upgrade to Buy, PT $7"
    },
    {
     "symbol": "SMMT",
     "name": "Summit Therapeutics",
-    "price": 23.48,
-    "change": "+15.04%",
-    "catalyst": "Lung cancer drug beat Keytruda in trial"
+    "price": 26.48,
+    "change": "+12.77%",
+    "catalyst": "Wolfe upgrade to Outperform, PT $37"
    },
    {
-    "symbol": "MTZ",
-    "name": "MasTec",
-    "price": 181.93,
-    "change": "+13.97%",
-    "catalyst": "$1.5B senior notes offering priced"
+    "symbol": "GTLB",
+    "name": "GitLab",
+    "price": 52.09,
+    "change": "+9.50%",
+    "catalyst": "EPS beat + raised FY guidance"
    },
    {
-    "symbol": "PS",
-    "name": "Pershing Square",
-    "price": 36.18,
-    "change": "+12.50%",
-    "catalyst": "Russell 3000 inclusion Dec 11"
+    "symbol": "DCI",
+    "name": "Donaldson",
+    "price": 92.94,
+    "change": "+8.69%",
+    "catalyst": "EPS beat + raised guidance"
    },
    {
-    "symbol": "RGTI",
-    "name": "Rigetti Computing",
-    "price": 9.92,
-    "change": "+11.34%",
-    "catalyst": "Material event 8-K filed"
+    "symbol": "BOX",
+    "name": "Box",
+    "price": 49.6,
+    "change": "+8.60%",
+    "catalyst": "BofA Buy, PT raised to $60"
    }
   ]
  },
@@ -604,7 +601,7 @@
   "followers": 33,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 986,
+  "likes": 994,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -612,21 +609,21 @@
  },
  "today": [
   "1. LMAT Shoot: Video 1 + Video 2 (office) - 10:00 AM",
-  "2. Profile share ✅ Pearl vs Shannon - 11:00 AM",
+  "2. Profile share ⏳ pending - 11:00 AM",
   "3. LMAT Home: Descript edit + YouTube upload - 7:00 PM"
  ],
  "todayStatus": [
   {
+   "time": "3:08 AM",
+   "title": "Judy edit in - QA clean"
+  },
+  {
    "time": "10:00 AM",
-   "title": "Builds ready: Whatever + Judy"
+   "title": "Shoot: Video 1 + Video 2"
   },
   {
    "time": "11:00 AM",
-   "title": "Profile share ✅ Pearl vs Shannon"
-  },
-  {
-   "time": "7:09 PM",
-   "title": "Wilson published live"
+   "title": "Profile share ⏳ pending"
   }
  ],
  "traction": [
@@ -656,10 +653,9 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 218,
+ "version": 219,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
-  "2-Step Verification for Partner Program",
   "Carlo time's-up message — send or drop",
   "Friends-list re-check (tonight's wipe)"
  ],
@@ -670,9 +666,9 @@
   "hoursGap": 3540.5,
   "started": "Oct 23, 2026",
   "subsGained365d": 60,
-  "subsGap": 917,
+  "subsGap": 916,
   "subscriberGoal": 1000,
-  "subscribers": 83,
+  "subscribers": 84,
   "top48h": [
    {
     "title": "She Spoils Her Man...",
