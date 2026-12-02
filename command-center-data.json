@@ -3,8 +3,8 @@
   "note": "Pay decided: semi-monthly $125 on the 1st & 15th via Western Union; first payment Tue Dec 15, 2026",
   "status": "Editor: Jaline Ramos",
   "tasks": [
-   "Chrisean QA passed - publishing",
-   "Next: Tupac edit - awaiting send"
+   "Wilson / Fresh & Fit edit - in progress",
+   "Next: Judge Judy Ring Camera (queued)"
   ]
  },
  "briefings": [
@@ -76,8 +76,8 @@
   "Edit + upload to YouTube",
   "## ASSISTANT",
   "Chrisean edit delivered",
-  "Await next assignment send",
-  "Daily tracker updates",
+  "Edit Wilson / Fresh & Fit",
+  "Judge Judy queued next",
   "## BRAIN",
   "1 AM builds + prep packs",
   "Packaging after upload",
@@ -124,7 +124,7 @@
   "facebook": 11,
   "tiktok": 12,
   "instagram": 5,
-  "failed": 0,
+  "failed": 1,
   "pinsOwed": 34
  },
  "facebook": {
@@ -145,6 +145,7 @@
   "views28d": 32187
  },
  "gmail": {
+  "unreadCount": 201,
   "items": [
    {
     "from": "OnlineJobs.ph",
@@ -155,15 +156,14 @@
     "subject": "What a good first hire usually changes"
    },
    {
-    "from": "vidIQ",
-    "subject": "50% off MAX for 3 months. Happy Cyber Monday!"
+    "from": "Publer",
+    "subject": "Your post didn't get published"
    },
    {
-    "from": "Publer",
-    "subject": "Analytics PDF reports for Nov 23, 2026 - Nov 29, 2026"
+    "from": "vidIQ",
+    "subject": "50% off MAX for 3 months. Happy Cyber Monday!"
    }
-  ],
-  "unreadCount": 201
+  ]
  },
  "heatSeek": [
   {
@@ -254,8 +254,8 @@
    "video": "Whatever - Dating Talk 323"
   },
   {
-   "note": "Built Dec 1 - film today (Video 2)",
-   "stage": "Built",
+   "note": "Filmed Dec 1 - queued for Jaline",
+   "stage": "Filmed",
    "video": "Judge Judy - Ring Camera Slap"
   },
   {
@@ -264,8 +264,8 @@
    "video": "Tupac - The Tupac Tapes"
   },
   {
-   "note": "Filmed Nov 30",
-   "stage": "Filmed",
+   "note": "Jaline editing - current assignment",
+   "stage": "Editing",
    "video": "Wilson - Fresh & Fit"
   },
   {
@@ -527,56 +527,56 @@
   "instagram": "2026-12-01"
  },
  "stocks": {
-  "asOf": "Tue Dec 1 intraday",
+  "asOf": "Tue Dec 1 close",
   "items": [
+   {
+    "symbol": "BE",
+    "name": "Bloom Energy",
+    "price": 227.22,
+    "change": "+18.09%",
+    "catalyst": "SpaceX supercomputing power deal"
+   },
    {
     "symbol": "CBRS",
     "name": "Cerebras Systems",
-    "price": 123.79,
-    "change": "+24.34%",
+    "price": 116.77,
+    "change": "+17.29%",
     "catalyst": "Nvidia inference partnership"
    },
    {
     "symbol": "HUT",
     "name": "Hut 8",
-    "price": 66.34,
-    "change": "+17.72%",
+    "price": 64.92,
+    "change": "+15.21%",
     "catalyst": "$7.2B data center lease"
-   },
-   {
-    "symbol": "BE",
-    "name": "Bloom Energy",
-    "price": 225.26,
-    "change": "+17.07%",
-    "catalyst": "SpaceX supercomputing power deal"
    },
    {
     "symbol": "SMMT",
     "name": "Summit Therapeutics",
-    "price": 22.57,
-    "change": "+10.59%",
+    "price": 23.48,
+    "change": "+15.04%",
     "catalyst": "Lung cancer drug beat Keytruda in trial"
    },
    {
-    "symbol": "NBIS",
-    "name": "Nebius Group",
-    "price": 105.27,
-    "change": "+10.43%",
-    "catalyst": "AI cloud resellers + data-center lease"
+    "symbol": "MTZ",
+    "name": "MasTec",
+    "price": 181.93,
+    "change": "+13.97%",
+    "catalyst": "$1.5B senior notes offering priced"
    },
    {
-    "symbol": "MSTR",
-    "name": "Strategy",
-    "price": 85.42,
-    "change": "+7.38%",
-    "catalyst": "Bitcoin rebound lifts crypto stocks"
+    "symbol": "PS",
+    "name": "Pershing Square",
+    "price": 36.18,
+    "change": "+12.50%",
+    "catalyst": "Russell 3000 inclusion Dec 11"
    },
    {
-    "symbol": "COIN",
-    "name": "Coinbase",
-    "price": 110.95,
-    "change": "+6.78%",
-    "catalyst": "Bitcoin rebound"
+    "symbol": "RGTI",
+    "name": "Rigetti Computing",
+    "price": 9.92,
+    "change": "+11.34%",
+    "catalyst": "Material event 8-K filed"
    }
   ]
  },
@@ -656,7 +656,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 214,
+ "version": 215,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "2-Step Verification for Partner Program",
@@ -670,9 +670,9 @@
   "hoursGap": 3540.5,
   "started": "Oct 23, 2026",
   "subsGained365d": 60,
-  "subsGap": 918,
+  "subsGap": 917,
   "subscriberGoal": 1000,
-  "subscribers": 82,
+  "subscribers": 83,
   "top48h": [
    {
     "title": "She Spoils Her Man...",
