@@ -149,16 +149,16 @@
     "subject": "Your Outsourcing Masterclass"
    },
    {
+    "from": "Even Realities",
+    "subject": "Better Conversations: The Art of Saying It Better"
+   },
+   {
     "from": "vidIQ",
     "subject": "Our 3 most-clicked YouTube guides of 2026"
    },
    {
     "from": "Publer",
     "subject": "Your post didn't get published"
-   },
-   {
-    "from": "vidIQ",
-    "subject": "50% off MAX for 3 months. Happy Cyber Monday!"
    }
   ]
  },
@@ -668,7 +668,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 223,
+ "version": 224,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
