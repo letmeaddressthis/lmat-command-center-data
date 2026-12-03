@@ -77,7 +77,7 @@
    },
    {
     "time": "11:00 AM",
-    "title": "Profile share ⏳ pending"
+    "title": "Profile share ✅ Love or Law live"
    }
   ],
   "tomorrow": "LMAT Shoot: Video 1 + Video 2 (office)"
@@ -127,11 +127,11 @@
  ],
  "dataDate": "2026-12-03",
  "digest": [
+  "Profile post live: Marriage - Love or Law",
   "Pop the Balloon Ep 131 publishes 1 PM today",
   "Chrisean chapter merged - charges beat in",
   "Scanner builds on early traction now",
-  "Judge Judy Ring Camera live Dec 2",
-  "Wilson published live Dec 1"
+  "Judge Judy Ring Camera live Dec 2"
  ],
  "distribution": {
   "facebook": 11,
@@ -152,7 +152,7 @@
   "personal": {
    "friends": 4816,
    "name": "James Dillard (Showtime)",
-   "todayShare": ""
+   "todayShare": "Marriage: Love or Law live"
   },
   "reelsShare": "99.9%",
   "threeSecondViews": 7600,
@@ -170,7 +170,7 @@
    },
    {
     "from": "vidIQ",
-    "subject": "You reached 70,000 views"
+    "subject": "You reached 300 uploads"
    },
    {
     "from": "Google Ads",
@@ -949,56 +949,56 @@
   "youtube": "2026-12-02"
  },
  "stocks": {
-  "asOf": "Thu Dec 3 intraday",
+  "asOf": "Thu Dec 3 close",
   "items": [
+   {
+    "symbol": "NTSK",
+    "name": "Netskope",
+    "price": 37.03,
+    "change": "+30.76%",
+    "catalyst": "Q3 beat + guidance raise"
+   },
    {
     "symbol": "IONQ",
     "name": "IonQ",
-    "price": 33.95,
-    "change": "+17.92%",
-    "catalyst": "NSA post-quantum push"
-   },
-   {
-    "symbol": "PANW",
-    "name": "Palo Alto Networks",
-    "price": 469.28,
-    "change": "+15.99%",
+    "price": 34.64,
+    "change": "+20.32%",
     "catalyst": "NSA post-quantum rally"
-   },
-   {
-    "symbol": "RGTI",
-    "name": "Rigetti Computing",
-    "price": 11.94,
-    "change": "+15.25%",
-    "catalyst": "Quantum rally on NSA warning"
    },
    {
     "symbol": "BIIB",
     "name": "Biogen",
-    "price": 298.82,
-    "change": "+15.08%",
+    "price": 308.25,
+    "change": "+18.71%",
     "catalyst": "Phase 3 litifilimab results"
    },
    {
-    "symbol": "NET",
-    "name": "Cloudflare",
-    "price": 379.09,
-    "change": "+14.88%",
-    "catalyst": "NSA post-quantum rally"
+    "symbol": "RSI",
+    "name": "Rush Street Interactive",
+    "price": 12.91,
+    "change": "+17.90%",
+    "catalyst": "Analyst upgrade"
    },
    {
-    "symbol": "OKTA",
-    "name": "Okta",
-    "price": 241.29,
-    "change": "+14.71%",
-    "catalyst": "Q3 EPS beat + NSA rally"
+    "symbol": "SAIL",
+    "name": "SailPoint",
+    "price": 27.46,
+    "change": "+17.65%",
+    "catalyst": "Pre-earnings Q3 optimism"
    },
    {
-    "symbol": "CRWD",
-    "name": "CrowdStrike",
-    "price": 272.59,
-    "change": "+13.94%",
-    "catalyst": "NSA post-quantum push"
+    "symbol": "RBRK",
+    "name": "Rubrik",
+    "price": 118.74,
+    "change": "+16.40%",
+    "catalyst": "Q3 EPS beat + guidance raise"
+   },
+   {
+    "symbol": "RGTI",
+    "name": "Rigetti Computing",
+    "price": 12.03,
+    "change": "+16.12%",
+    "catalyst": "Quantum rally on NSA warning"
    }
   ]
  },
@@ -1027,7 +1027,7 @@
   "followers": 33,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 996,
+  "likes": 1014,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -1035,7 +1035,7 @@
  },
  "today": [
   "1. Shoot 3 videos (office) - 10:00 AM",
-  "2. Profile post ⏳ pending - 11:00 AM",
+  "2. Profile post ✅ live - 11:00 AM",
   "3. Pop the Balloon Ep 131 live - 1:00 PM",
   "4. Send recordings to Jaline - evening"
  ],
@@ -1084,7 +1084,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 227,
+ "version": 228,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
