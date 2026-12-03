@@ -110,7 +110,7 @@
  ],
  "dataDate": "2026-12-02",
  "digest": [
-  "Judge Judy edit in - QA clean Dec 2",
+  "Judge Judy Ring Camera live Dec 2",
   "Wilson published live Dec 1",
   "Wilson pin + Community poll done",
   "Whatever DT323 cut built - Video 1 today",
@@ -146,7 +146,7 @@
   "items": [
    {
     "from": "OnlineJobs.ph",
-    "subject": "SHOWTIME LMAT"
+    "subject": "Your Outsourcing Masterclass"
    },
    {
     "from": "vidIQ",
@@ -257,9 +257,14 @@
    "video": "Whatever - Dating Talk 323"
   },
   {
-   "note": "Jaline edit delivered Dec 2, QA clean",
-   "stage": "Packaged",
+   "note": "Published Dec 2 live, QA clean",
+   "stage": "Done",
    "video": "Judge Judy - Ring Camera Slap"
+  },
+  {
+   "video": "Pearl & Sharp - DSH",
+   "stage": "Filmed",
+   "note": "Filmed Dec 2 - awaiting Drive landing"
   },
   {
    "note": "Filmed Nov 30 - Jaline next, hold send",
@@ -630,6 +635,10 @@
   {
    "time": "11:00 AM",
    "title": "Profile share ✅ Chrisean baby share"
+  },
+  {
+   "time": "4:30 PM",
+   "title": "Judge Judy published live"
   }
  ],
  "traction": [
@@ -659,7 +668,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 222,
+ "version": 223,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
