@@ -252,7 +252,7 @@
   ]
  },
  "instagram": {
-  "followers": 958,
+  "followers": 959,
   "handle": "@letmeaddressthis",
   "posts": 52
  },
@@ -952,53 +952,53 @@
   "asOf": "Thu Dec 3 close",
   "items": [
    {
-    "symbol": "NTSK",
+    "catalyst": "Q3 beat + guidance raise",
+    "change": "+30.76%",
     "name": "Netskope",
     "price": 37.03,
-    "change": "+30.76%",
-    "catalyst": "Q3 beat + guidance raise"
+    "symbol": "NTSK"
    },
    {
-    "symbol": "IONQ",
+    "catalyst": "NSA post-quantum rally",
+    "change": "+20.32%",
     "name": "IonQ",
     "price": 34.64,
-    "change": "+20.32%",
-    "catalyst": "NSA post-quantum rally"
+    "symbol": "IONQ"
    },
    {
-    "symbol": "BIIB",
+    "catalyst": "Phase 3 litifilimab results",
+    "change": "+18.71%",
     "name": "Biogen",
     "price": 308.25,
-    "change": "+18.71%",
-    "catalyst": "Phase 3 litifilimab results"
+    "symbol": "BIIB"
    },
    {
-    "symbol": "RSI",
+    "catalyst": "Analyst upgrade",
+    "change": "+17.90%",
     "name": "Rush Street Interactive",
     "price": 12.91,
-    "change": "+17.90%",
-    "catalyst": "Analyst upgrade"
+    "symbol": "RSI"
    },
    {
-    "symbol": "SAIL",
+    "catalyst": "Pre-earnings Q3 optimism",
+    "change": "+17.65%",
     "name": "SailPoint",
     "price": 27.46,
-    "change": "+17.65%",
-    "catalyst": "Pre-earnings Q3 optimism"
+    "symbol": "SAIL"
    },
    {
-    "symbol": "RBRK",
+    "catalyst": "Q3 EPS beat + guidance raise",
+    "change": "+16.40%",
     "name": "Rubrik",
     "price": 118.74,
-    "change": "+16.40%",
-    "catalyst": "Q3 EPS beat + guidance raise"
+    "symbol": "RBRK"
    },
    {
-    "symbol": "RGTI",
+    "catalyst": "Quantum rally on NSA warning",
+    "change": "+16.12%",
     "name": "Rigetti Computing",
     "price": 12.03,
-    "change": "+16.12%",
-    "catalyst": "Quantum rally on NSA warning"
+    "symbol": "RGTI"
    }
   ]
  },
@@ -1084,7 +1084,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 230,
+ "version": 231,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
