@@ -77,7 +77,7 @@
    },
    {
     "time": "11:00 AM",
-    "title": "Profile share ⏳ pending"
+    "title": "Profile share ✅ Blaire White clip live"
    },
    {
     "time": "7:00 PM",
@@ -131,11 +131,11 @@
  ],
  "dataDate": "2026-12-04",
  "digest": [
+  "Profile post live: Blaire White clip",
   "Pearl edit delivered - 1 PM slot today",
   "Two new builds ready in SHOOT FIRST",
   "Pop the Balloon Ep 131 live Dec 3",
-  "All 18 saga chapters built Dec 3",
-  "Blueface court today 8:30 AM"
+  "All 18 saga chapters built Dec 3"
  ],
  "distribution": {
   "facebook": 11,
@@ -156,11 +156,11 @@
   "personal": {
    "friends": 4816,
    "name": "James Dillard (Showtime)",
-   "todayShare": ""
+   "todayShare": "Blaire White clip live"
   },
   "reelsShare": "99.9%",
   "threeSecondViews": 7600,
-  "views28d": 33410
+  "views28d": 33415
  },
  "gmail": {
   "items": [
@@ -1007,52 +1007,52 @@
   "asOf": "Fri Dec 4 intraday",
   "items": [
    {
-    "symbol": "CHPT",
-    "name": "ChargePoint",
-    "price": 10.15,
-    "change": "+20.26%",
-    "catalyst": "Q3 beat + first positive EBITDA"
-   },
-   {
     "symbol": "S",
     "name": "SentinelOne",
-    "price": 31.03,
-    "change": "+16.72%",
+    "price": 31.96,
+    "change": "+20.23%",
     "catalyst": "EPS beat + buyback"
    },
    {
     "symbol": "DOCU",
     "name": "Docusign",
-    "price": 89.14,
-    "change": "+16.18%",
+    "price": 88.0,
+    "change": "+14.70%",
     "catalyst": "Q3 beat + guidance raise"
    },
    {
-    "symbol": "PD",
-    "name": "PagerDuty",
-    "price": 16.31,
-    "change": "+11.03%",
-    "catalyst": "EPS beat + outlook raise"
-   },
-   {
-    "symbol": "VSXY",
-    "name": "Victoria's Secret",
-    "price": 76.14,
-    "change": "+9.93%",
-    "catalyst": "UBS upgrade to Buy"
+    "symbol": "CHPT",
+    "name": "ChargePoint",
+    "price": 9.67,
+    "change": "+14.51%",
+    "catalyst": "Q3 beat + first positive EBITDA"
    },
    {
     "symbol": "TTAN",
     "name": "ServiceTitan",
-    "price": 78.32,
-    "change": "+9.81%",
+    "price": 78.61,
+    "change": "+10.22%",
     "catalyst": "Earnings beat"
+   },
+   {
+    "symbol": "VSXY",
+    "name": "Victoria's Secret",
+    "price": 75.79,
+    "change": "+9.43%",
+    "catalyst": "UBS upgrade to Buy"
+   },
+   {
+    "symbol": "PD",
+    "name": "PagerDuty",
+    "price": 15.71,
+    "change": "+6.91%",
+    "catalyst": "EPS beat + outlook raise"
    },
    {
     "symbol": "ULTA",
     "name": "Ulta Beauty",
-    "price": 678.95,
-    "change": "+6.68%",
+    "price": 672.49,
+    "change": "+5.66%",
     "catalyst": "Q3 beat + guidance raise"
    }
   ]
@@ -1139,7 +1139,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 233,
+ "version": 234,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
