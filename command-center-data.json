@@ -154,11 +154,11 @@
    },
    {
     "from": "Fiverr",
-    "subject": "James, 👋 You’re so close to getting it done"
+    "subject": "You’ve got new messages from Muhammad Arif"
    },
    {
-    "from": "Google One",
-    "subject": "James, you’ve got storage to share 🎉"
+    "from": "Fiverr",
+    "subject": "James, 👋 You’re so close to getting it done"
    }
   ],
   "unreadCount": 201
@@ -205,19 +205,19 @@
   "asOf": "Dec 5, 2026",
   "items": [
    {
-    "source": "debest brands",
-    "title": "Exposed At Her Wedding?",
-    "views": "6.5M"
+    "source": "BETNetworks",
+    "title": "Adam22's Chrisean Rock Smash or Pass",
+    "views": "256K"
    },
    {
-    "source": "Tonight's Conversation",
-    "title": "Nearly 30 Years Together, No Marriage",
-    "views": "539K"
+    "source": "Only Black Kids In The Class",
+    "title": "Shaming his job, iron missing",
+    "views": "815K"
    },
    {
-    "source": "Vaibhavi Thakur",
-    "title": "Ugly truths every wife needs to hear",
-    "views": "155K"
+    "source": "Native Land Pod",
+    "title": "A Message For Judge Judy",
+    "views": "120K"
    }
   ],
   "keywords": [
@@ -236,9 +236,9 @@
   ]
  },
  "instagram": {
-  "followers": 959,
+  "followers": 960,
   "handle": "@letmeaddressthis",
-  "posts": 52
+  "posts": 53
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @showtimelv26 profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -728,10 +728,10 @@
  },
  "tiktok": {
   "comments": 115,
-  "followers": 34,
+  "followers": 36,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1024,
+  "likes": 1043,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -764,31 +764,31 @@
  "traction": [
   {
    "title": "Wilson - Fresh & Fit",
-   "views": 668
+   "views": 662
   },
   {
    "title": "Morgan Walks Out - Blueface",
-   "views": 437
+   "views": 507
   },
   {
    "title": "Pearl - Marriage Bad Deal",
-   "views": 326
+   "views": 369
+  },
+  {
+   "title": "Judge Judy - He Owes NOTHING",
+   "views": 317
   },
   {
    "title": "NONE of the 3 Kids Are His",
-   "views": 311
-  },
-  {
-   "title": "Judge Judy - Cheating Husband",
-   "views": 309
+   "views": 253
   },
   {
    "title": "Eboni K. Williams",
-   "views": 170
+   "views": 179
   }
  ],
  "updatedBy": "Brain",
- "version": 241,
+ "version": 242,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -800,29 +800,29 @@
   "channel": "Let Me Address This TV",
   "deadline": "Apr 2027 (YouTube projection)",
   "handle": "@letmeaddressthis",
-  "hoursGap": 3000.4,
+  "hoursGap": 3001.4,
   "started": "Oct 23, 2026",
   "subsGained365d": 89,
-  "subsGap": 910,
+  "subsGap": 908,
   "subscriberGoal": 1000,
-  "subscribers": 90,
+  "subscribers": 92,
   "top48h": [
    {
     "title": "What Makes A Successful Marriage?...",
-    "views": 668
+    "views": 662
    },
    {
     "title": "Morgan Walks Out to Blueface Song...",
-    "views": 437
+    "views": 507
    },
    {
     "title": "Is Marriage a Bad Deal for Men?...",
-    "views": 326
+    "views": 369
    }
   ],
-  "views365d": 73796,
-  "viewsLast48h": 3217,
-  "watchHours": 999.6,
+  "views365d": 73749,
+  "viewsLast48h": 3225,
+  "watchHours": 998.6,
   "watchHoursGoal": 4000
  }
 }
