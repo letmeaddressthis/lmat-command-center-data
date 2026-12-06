@@ -146,6 +146,10 @@
   "unreadCount": 201,
   "items": [
    {
+    "from": "OnlineJobs.ph",
+    "subject": "Masterclass Part 2: Why using eLance (upwork) didn't work for me"
+   },
+   {
     "from": "Even Realities",
     "subject": "Your Favorite AI Agents are Now on Even G2"
    },
@@ -156,10 +160,6 @@
    {
     "from": "Fiverr",
     "subject": "James, 👋 You’re so close to getting it done"
-   },
-   {
-    "from": "Google One",
-    "subject": "James, you’ve got storage to share 🎉"
    }
   ]
  },
@@ -238,7 +238,7 @@
  "instagram": {
   "followers": 960,
   "handle": "@letmeaddressthis",
-  "posts": 54
+  "posts": 55
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @showtimelv26 profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -646,11 +646,11 @@
   }
  ],
  "statsAsOf": {
+  "youtube": "2026-12-05",
   "facebook": "2026-12-05",
-  "instagram": "2026-12-05",
   "personal": "2026-12-05",
   "tiktok": "2026-12-05",
-  "youtube": "2026-12-05",
+  "instagram": "2026-12-05",
   "x": "2026-12-05"
  },
  "stocks": {
@@ -729,10 +729,10 @@
  },
  "tiktok": {
   "comments": 115,
-  "followers": 37,
+  "followers": 38,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1068,
+  "likes": 1069,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -765,31 +765,31 @@
  "traction": [
   {
    "title": "Wilson - Fresh & Fit",
-   "views": 653
+   "views": 641
   },
   {
    "title": "Morgan Walks Out - Blueface",
-   "views": 551
+   "views": 573
   },
   {
    "title": "Pearl - Marriage Bad Deal",
-   "views": 398
+   "views": 420
   },
   {
    "title": "Judge Judy - He Owes NOTHING",
-   "views": 317
+   "views": 221
   },
   {
    "title": "NONE of the 3 Kids Are His",
-   "views": 253
+   "views": 210
   },
   {
    "title": "Eboni K. Williams",
-   "views": 179
+   "views": 193
   }
  ],
  "updatedBy": "Brain",
- "version": 243,
+ "version": 244,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -810,19 +810,19 @@
   "top48h": [
    {
     "title": "What Makes A Successful Marriage?...",
-    "views": 653
+    "views": 641
    },
    {
     "title": "Morgan Walks Out to Blueface Song...",
-    "views": 551
+    "views": 573
    },
    {
     "title": "Is Marriage a Bad Deal for Men?...",
-    "views": 398
+    "views": 420
    }
   ],
   "views365d": 73749,
-  "viewsLast48h": 3131,
+  "viewsLast48h": 3165,
   "watchHours": 998.6,
   "watchHoursGoal": 4000
  },
