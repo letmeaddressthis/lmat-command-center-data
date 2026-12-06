@@ -127,7 +127,7 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 95,
+  "followers": 96,
   "follows28d": 70,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -143,11 +143,8 @@
   "views28d": 33057
  },
  "gmail": {
+  "unreadCount": 201,
   "items": [
-   {
-    "from": "OnlineJobs.ph",
-    "subject": "Masterclass Part 1: Why the Philippines increases your chances of success"
-   },
    {
     "from": "Even Realities",
     "subject": "Your Favorite AI Agents are Now on Even G2"
@@ -159,9 +156,12 @@
    {
     "from": "Fiverr",
     "subject": "James, 👋 You’re so close to getting it done"
+   },
+   {
+    "from": "Google One",
+    "subject": "James, you’ve got storage to share 🎉"
    }
-  ],
-  "unreadCount": 201
+  ]
  },
  "heatSeek": [
   {
@@ -210,14 +210,14 @@
     "views": "256K"
    },
    {
+    "source": "All Bay Music Magazine",
+    "title": "Nevaeh emotional - new apartment",
+    "views": "38K"
+   },
+   {
     "source": "Only Black Kids In The Class",
     "title": "Shaming his job, iron missing",
     "views": "815K"
-   },
-   {
-    "source": "Native Land Pod",
-    "title": "A Message For Judge Judy",
-    "views": "120K"
    }
   ],
   "keywords": [
@@ -238,7 +238,7 @@
  "instagram": {
   "followers": 960,
   "handle": "@letmeaddressthis",
-  "posts": 53
+  "posts": 54
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @showtimelv26 profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -650,7 +650,8 @@
   "instagram": "2026-12-05",
   "personal": "2026-12-05",
   "tiktok": "2026-12-05",
-  "youtube": "2026-12-05"
+  "youtube": "2026-12-05",
+  "x": "2026-12-05"
  },
  "stocks": {
   "asOf": "Fri Dec 4 close",
@@ -728,10 +729,10 @@
  },
  "tiktok": {
   "comments": 115,
-  "followers": 36,
+  "followers": 37,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1043,
+  "likes": 1068,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -764,15 +765,15 @@
  "traction": [
   {
    "title": "Wilson - Fresh & Fit",
-   "views": 662
+   "views": 653
   },
   {
    "title": "Morgan Walks Out - Blueface",
-   "views": 507
+   "views": 551
   },
   {
    "title": "Pearl - Marriage Bad Deal",
-   "views": 369
+   "views": 398
   },
   {
    "title": "Judge Judy - He Owes NOTHING",
@@ -788,7 +789,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 242,
+ "version": 243,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -809,20 +810,26 @@
   "top48h": [
    {
     "title": "What Makes A Successful Marriage?...",
-    "views": 662
+    "views": 653
    },
    {
     "title": "Morgan Walks Out to Blueface Song...",
-    "views": 507
+    "views": 551
    },
    {
     "title": "Is Marriage a Bad Deal for Men?...",
-    "views": 369
+    "views": 398
    }
   ],
   "views365d": 73749,
-  "viewsLast48h": 3225,
+  "viewsLast48h": 3131,
   "watchHours": 998.6,
   "watchHoursGoal": 4000
+ },
+ "x": {
+  "handle": "ShowtimeLV26",
+  "followers": 11,
+  "following": 28,
+  "posts": 21
  }
 }
