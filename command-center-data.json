@@ -112,7 +112,7 @@
   "Chrisean Tape publishing today 1 PM",
   "Chrisean Arrest LIVE in saga playlist",
   "Judge Milian swap worked - 4.2% CTR",
-  "Judge Judy leads last-48h views"
+  "Age Lie leads last-48h views"
  ],
  "distribution": {
   "facebook": 11,
@@ -124,7 +124,7 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 193,
+  "followers": 195,
   "follows28d": 70,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -235,7 +235,7 @@
  "instagram": {
   "followers": 959,
   "handle": "@letmeaddressthis",
-  "posts": 58
+  "posts": 59
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @showtimelv26 profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -729,55 +729,55 @@
   "x": "2026-12-07"
  },
  "stocks": {
-  "asOf": "Mon Dec 7 intraday",
+  "asOf": "Mon Dec 7 close",
   "items": [
    {
     "symbol": "MOD",
     "name": "Modexus Solutions",
-    "price": 191.75,
-    "change": "+34.48%",
+    "price": 189.06,
+    "change": "+32.59%",
     "catalyst": "Samsung $15B buyout talks"
    },
    {
     "symbol": "SM",
     "name": "SM Energy",
-    "price": 31.75,
-    "change": "+7.26%",
-    "catalyst": "Asset sale + buyback raise"
+    "price": 32.25,
+    "change": "+8.95%",
+    "catalyst": "Material-event 8-K filing"
    },
    {
     "symbol": "COIN",
     "name": "Coinbase",
-    "price": 97.77,
-    "change": "+7.06%",
+    "price": 98.74,
+    "change": "+8.12%",
     "catalyst": "BTC rebound + crypto recovery"
    },
    {
     "symbol": "VSXY",
     "name": "Victoria's Secret",
-    "price": 80.34,
-    "change": "+5.82%",
+    "price": 81.28,
+    "change": "+7.06%",
     "catalyst": "UBS upgrade follow-through"
    },
    {
     "symbol": "RBLX",
     "name": "Roblox",
-    "price": 63.17,
-    "change": "+5.74%",
+    "price": 63.01,
+    "change": "+5.47%",
     "catalyst": "BofA upgrade to Buy"
    },
    {
     "symbol": "DASH",
     "name": "DoorDash",
-    "price": 179.42,
-    "change": "+4.68%",
+    "price": 178.95,
+    "change": "+4.41%",
     "catalyst": "Wing drone partnership expands"
    },
    {
     "symbol": "META",
     "name": "Meta Platforms",
-    "price": 650.22,
-    "change": "+3.92%",
+    "price": 652.25,
+    "change": "+4.24%",
     "catalyst": "Muse AI agent EU launch"
    }
   ]
@@ -807,7 +807,7 @@
   "followers": 40,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1123,
+  "likes": 1127,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -834,20 +834,20 @@
  ],
  "traction": [
   {
-   "title": "Pregnant - Judge Judy",
-   "views": 1082
+   "title": "Age Lie - Judge Milian",
+   "views": 1144
   },
   {
-   "title": "Age Lie - Judge Milian",
-   "views": 995
+   "title": "Pregnant - Judge Judy",
+   "views": 1140
   },
   {
    "title": "Pearl - Marriage Bad Deal",
-   "views": 597
+   "views": 605
   }
  ],
  "updatedBy": "Brain",
- "version": 253,
+ "version": 254,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -873,20 +873,20 @@
   "subscribers": 225,
   "top48h": [
    {
-    "title": "She Was Pregnant When She Got Married — Judge Judy",
-    "views": 1082
+    "title": "She Lied About Her Age for 9 Months — Judge Made Her Pay $1,298 — full video on YouTube 👇",
+    "views": 1144
    },
    {
-    "title": "She Lied About Her Age for 9 Months — Judge Made Her Pay $1,298 — full video on YouTube 👇",
-    "views": 995
+    "title": "She Was Pregnant When She Got Married — Judge Judy",
+    "views": 1140
    },
    {
     "title": "Is Marriage a Bad Deal for Men? Pearl's Answer Sparked a Fight",
-    "views": 597
+    "views": 605
    }
   ],
   "views365d": 77385,
-  "viewsLast48h": 4696,
+  "viewsLast48h": 5137,
   "watchHours": 1080.3,
   "watchHoursGoal": 4000
  }
