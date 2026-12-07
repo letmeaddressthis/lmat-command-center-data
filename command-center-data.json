@@ -146,7 +146,7 @@
   "items": [
    {
     "from": "OnlineJobs.ph",
-    "subject": "Masterclass Part 2: Why using eLance (upwork) didn't work for me"
+    "subject": "Masterclass Part 3: Hiring VAs isn't for everyone.  Is it for you???"
    },
    {
     "from": "Rob Wilson (vidIQ)",
@@ -205,19 +205,19 @@
   "asOf": "Dec 6, 2026",
   "items": [
    {
-    "source": "BETNetworks",
-    "title": "Adam22's Chrisean Rock Smash or Pass",
-    "views": "256K"
+    "source": "Native Land Pod",
+    "title": "A Message For Judge Judy",
+    "views": "120K"
    },
    {
     "source": "Only Black Kids In The Class",
     "title": "Shaming his job, iron missing",
-    "views": "815K"
+    "views": "816K"
    },
    {
-    "source": "All Bay Music Magazine",
-    "title": "Nevaeh emotional - new apartment",
-    "views": "38K"
+    "source": "BETNetworks",
+    "title": "Adam22's Chrisean Rock Smash or Pass",
+    "views": "256K"
    }
   ],
   "keywords": [
@@ -238,7 +238,7 @@
  "instagram": {
   "followers": 961,
   "handle": "@letmeaddressthis",
-  "posts": 57
+  "posts": 58
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @showtimelv26 profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -802,10 +802,10 @@
  },
  "tiktok": {
   "comments": 115,
-  "followers": 38,
+  "followers": 39,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1078,
+  "likes": 1112,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -837,20 +837,20 @@
  ],
  "traction": [
   {
-   "title": "Morgan Walks Out - Blueface",
-   "views": 742
-  },
-  {
    "title": "Pearl - Marriage Bad Deal",
-   "views": 601
+   "views": 685
   },
   {
-   "title": "Wilson - Fresh & Fit",
-   "views": 432
+   "title": "Morgan Walks Out - Blueface",
+   "views": 657
+  },
+  {
+   "title": "Pregnant - Judge Judy",
+   "views": 337
   }
  ],
  "updatedBy": "Brain",
- "version": 248,
+ "version": 249,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -871,25 +871,25 @@
   "hoursGap": 2952.9,
   "started": "Oct 23, 2026",
   "subsGained365d": 93,
-  "subsGap": 889,
+  "subsGap": 886,
   "subscriberGoal": 1000,
-  "subscribers": 111,
+  "subscribers": 114,
   "top48h": [
    {
-    "title": "Morgan Walks Out to Blueface Song at Face-Off",
-    "views": 742
-   },
-   {
     "title": "Is Marriage a Bad Deal for Men? Pearl's Answer Sparked a Fight",
-    "views": 601
+    "views": 685
    },
    {
-    "title": "What Makes A Successful Marriage? Andrew Wilson Debates An OnlyFans Creator | Fresh & Fit",
-    "views": 432
+    "title": "Morgan Walks Out to Blueface Song at Face-Off",
+    "views": 657
+   },
+   {
+    "title": "She Was Pregnant When She Got Married — Judge Judy",
+    "views": 337
    }
   ],
   "views365d": 75442,
-  "viewsLast48h": 3264,
+  "viewsLast48h": 3379,
   "watchHours": 1047.1,
   "watchHoursGoal": 4000
  }
