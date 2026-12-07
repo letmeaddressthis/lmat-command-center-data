@@ -3,9 +3,9 @@
   "note": "Pay decided: semi-monthly $125 on the 1st & 15th via Western Union; first payment Tue Dec 15, 2026",
   "status": "Editor: Jaline Ramos",
   "tasks": [
-   "Chrisean Arrest delivered Dec 5",
-   "Next: Chrisean Tape edit",
-   "Then Receipts, Mo'Nique"
+   "Chrisean Tape delivered Dec 7",
+   "Receipts & Jason Lee delivered Dec 7",
+   "Next: Mo'Nique edit"
   ]
  },
  "briefings": [
@@ -57,7 +57,7 @@
    },
    {
     "time": "11:00 AM",
-    "title": "Profile share ⏳ pending"
+    "title": "Profile share ✅ Chrisean shirt-rip"
    },
    {
     "time": "7:00 PM",
@@ -72,9 +72,7 @@
   "Profile share - 11 AM",
   "Send recordings to Jaline",
   "## ASSISTANT",
-  "Chrisean Tape edit",
-  "Then Receipts & Jason Lee",
-  "Then Mo'Nique edit",
+  "Mo'Nique edit next",
   "3 thumbnails per video",
   "## BRAIN",
   "Feed refresh + traction",
@@ -111,9 +109,9 @@
  "dataDate": "2026-12-07",
  "digest": [
   "Daily streak Day 11 - filming today",
+  "Chrisean Tape publishing today 1 PM",
   "Chrisean Arrest LIVE in saga playlist",
   "Judge Milian swap worked - 4.2% CTR",
-  "Two builds ready in SHOOT FIRST",
   "Judge Judy leads last-48h views"
  ],
  "distribution": {
@@ -126,7 +124,7 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 202,
+  "followers": 193,
   "follows28d": 70,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -135,7 +133,7 @@
   "personal": {
    "friends": 4816,
    "name": "James Dillard (Showtime)",
-   "todayShare": ""
+   "todayShare": "Chrisean shirt-rip share live"
   },
   "reelsShare": "99.9%",
   "threeSecondViews": 7600,
@@ -205,18 +203,18 @@
   "items": [
    {
     "source": "BETNetworks",
-    "title": "Iyanla Vanzant EXPOSES Truth About Healing",
-    "views": "609K"
+    "title": "Adam22 Chrisean Smash or Pass answer",
+    "views": "256K"
    },
    {
-    "source": "RealLyfe Productions",
-    "title": "Devin Brown Plea Deal & Yella Beezy",
-    "views": "204K"
+    "source": "Native Land Pod",
+    "title": "A Message For Judge Judy",
+    "views": "120K"
    },
    {
-    "source": "Egypt and Mike TV",
-    "title": "Rasheeda Frost Finds Out About Infidelity",
-    "views": "196K"
+    "source": "All Bay Music Magazine",
+    "title": "Nevaeh EMOTIONAL Over New Apartment",
+    "views": "38K"
    }
   ],
   "keywords": [
@@ -251,6 +249,16 @@
   ]
  },
  "pipeline": [
+  {
+   "note": "Delivered Dec 7 - publishing today 1 PM",
+   "stage": "Packaged",
+   "video": "Chrisean & Blueface - Tape Ch."
+  },
+  {
+   "note": "Delivered Dec 7 - held for Dec 8 1 PM",
+   "stage": "Packaged",
+   "video": "Chrisean - Receipts & Jason Lee"
+  },
   {
    "note": "Shoot FIRST today - SHOOT FIRST",
    "stage": "Built",
@@ -325,11 +333,6 @@
    "note": "Published Dec 4 1 PM live + pin verified",
    "stage": "Done",
    "video": "Pearl & Sharp - DSH"
-  },
-  {
-   "note": "Filmed Nov 30 - Jaline next, hold send",
-   "stage": "Filmed",
-   "video": "Tupac - The Tupac Tapes"
   },
   {
    "note": "Published Dec 1 live + pin + poll done",
@@ -718,64 +721,64 @@
   }
  ],
  "statsAsOf": {
+  "youtube": "2026-12-07",
   "facebook": "2026-12-07",
-  "instagram": "2026-12-07",
   "personal": "2026-12-07",
   "tiktok": "2026-12-07",
-  "x": "2026-12-05",
-  "youtube": "2026-12-07"
+  "instagram": "2026-12-07",
+  "x": "2026-12-07"
  },
  "stocks": {
   "asOf": "Mon Dec 7 intraday",
   "items": [
    {
-    "catalyst": "Samsung $15B buyout talks",
-    "change": "+35.70%",
+    "symbol": "MOD",
     "name": "Modexus Solutions",
-    "price": 193.5,
-    "symbol": "MOD"
+    "price": 191.75,
+    "change": "+34.48%",
+    "catalyst": "Samsung $15B buyout talks"
    },
    {
-    "catalyst": "$2B asset sale + buyback raise",
-    "change": "+7.84%",
+    "symbol": "SM",
     "name": "SM Energy",
-    "price": 31.92,
-    "symbol": "SM"
+    "price": 31.75,
+    "change": "+7.26%",
+    "catalyst": "Asset sale + buyback raise"
    },
    {
-    "catalyst": "Analyst upgrade + BTC rebound",
-    "change": "+6.88%",
+    "symbol": "COIN",
     "name": "Coinbase",
-    "price": 97.6,
-    "symbol": "COIN"
+    "price": 97.77,
+    "change": "+7.06%",
+    "catalyst": "BTC rebound + crypto recovery"
    },
    {
-    "catalyst": "BofA upgrade to Buy",
-    "change": "+4.15%",
+    "symbol": "VSXY",
+    "name": "Victoria's Secret",
+    "price": 80.34,
+    "change": "+5.82%",
+    "catalyst": "UBS upgrade follow-through"
+   },
+   {
+    "symbol": "RBLX",
     "name": "Roblox",
-    "price": 62.22,
-    "symbol": "RBLX"
+    "price": 63.17,
+    "change": "+5.74%",
+    "catalyst": "BofA upgrade to Buy"
    },
    {
-    "catalyst": "Muse AI agent EU launch",
-    "change": "+4.10%",
-    "name": "Meta Platforms",
-    "price": 651.34,
-    "symbol": "META"
-   },
-   {
-    "catalyst": "Investor conference chat set",
-    "change": "+3.92%",
-    "name": "AppLovin",
-    "price": 402.69,
-    "symbol": "APP"
-   },
-   {
-    "catalyst": "Wing drone partnership expands",
-    "change": "+3.74%",
+    "symbol": "DASH",
     "name": "DoorDash",
-    "price": 177.79,
-    "symbol": "DASH"
+    "price": 179.42,
+    "change": "+4.68%",
+    "catalyst": "Wing drone partnership expands"
+   },
+   {
+    "symbol": "META",
+    "name": "Meta Platforms",
+    "price": 650.22,
+    "change": "+3.92%",
+    "catalyst": "Muse AI agent EU launch"
    }
   ]
  },
@@ -822,29 +825,29 @@
   },
   {
    "time": "11:00 AM",
-   "title": "Profile share pending"
+   "title": "Profile share done ✅"
   },
   {
    "time": "1:00 PM",
-   "title": "1 PM long-form slot empty"
+   "title": "Tape chapter fills 1 PM slot"
   }
  ],
  "traction": [
   {
    "title": "Pregnant - Judge Judy",
-   "views": 1013
+   "views": 1082
   },
   {
    "title": "Age Lie - Judge Milian",
-   "views": 888
+   "views": 995
   },
   {
    "title": "Pearl - Marriage Bad Deal",
-   "views": 596
+   "views": 597
   }
  ],
  "updatedBy": "Brain",
- "version": 252,
+ "version": 253,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -853,10 +856,10 @@
   "Sign into ChatGPT - frame download"
  ],
  "x": {
+  "handle": "ShowtimeLV26",
   "followers": 11,
   "following": 28,
-  "handle": "ShowtimeLV26",
-  "posts": 21
+  "posts": 23
  },
  "youtube": {
   "channel": "Let Me Address This TV",
@@ -865,25 +868,25 @@
   "hoursGap": 2919.7,
   "started": "Oct 23, 2026",
   "subsGained365d": 118,
-  "subsGap": 778,
+  "subsGap": 775,
   "subscriberGoal": 1000,
-  "subscribers": 222,
+  "subscribers": 225,
   "top48h": [
    {
     "title": "She Was Pregnant When She Got Married — Judge Judy",
-    "views": 1013
+    "views": 1082
    },
    {
     "title": "She Lied About Her Age for 9 Months — Judge Made Her Pay $1,298 — full video on YouTube 👇",
-    "views": 888
+    "views": 995
    },
    {
     "title": "Is Marriage a Bad Deal for Men? Pearl's Answer Sparked a Fight",
-    "views": 596
+    "views": 597
    }
   ],
   "views365d": 77385,
-  "viewsLast48h": 4471,
+  "viewsLast48h": 4696,
   "watchHours": 1080.3,
   "watchHoursGoal": 4000
  }
