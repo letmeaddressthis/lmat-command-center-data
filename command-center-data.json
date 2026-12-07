@@ -49,7 +49,7 @@
   }
  ],
  "calendar": {
-  "date": "Sun Dec 6, 2026",
+  "date": "Mon Dec 7, 2026",
   "items": [
    {
     "time": "10:00 AM",
@@ -57,7 +57,7 @@
    },
    {
     "time": "11:00 AM",
-    "title": "Profile share ✅ Chrisean shirt-rip clip"
+    "title": "Profile share ⏳ pending"
    },
    {
     "time": "7:00 PM",
@@ -68,19 +68,18 @@
  },
  "checklist": [
   "## KING",
-  "Film V1: TC Real Wife",
-  "Film V2: Slade v Simpson",
-  "Chrisean Arrest live 1 PM",
+  "Film 2 videos - office",
+  "Profile share - 11 AM",
   "Send recordings to Jaline",
   "## ASSISTANT",
-  "Chrisean Tape edit next",
+  "Chrisean Tape edit",
   "Then Receipts & Jason Lee",
   "Then Mo'Nique edit",
   "3 thumbnails per video",
   "## BRAIN",
-  "Chrisean 1 PM rollout check",
-  "Distribution + playlists",
   "Feed refresh + traction",
+  "Distribution + playlists",
+  "1 PM slot check",
   "Check Jaline's finished work"
  ],
  "countdowns": [
@@ -109,13 +108,13 @@
    "label": "Publer renewal"
   }
  ],
- "dataDate": "2026-12-06",
+ "dataDate": "2026-12-07",
  "digest": [
-  "Chrisean Arrest LIVE - Day 10 streak",
-  "Two new builds ready in SHOOT FIRST",
-  "Judge Milian live Dec 5 - streak day 9",
-  "Pearl clip still top traction Dec 6",
-  "Sprint Day 5 slate ready to film"
+  "Daily streak Day 11 - filming today",
+  "Chrisean Arrest LIVE in saga playlist",
+  "Judge Milian swap worked - 4.2% CTR",
+  "Two builds ready in SHOOT FIRST",
+  "Judge Judy leads last-48h views"
  ],
  "distribution": {
   "facebook": 11,
@@ -127,7 +126,7 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 97,
+  "followers": 202,
   "follows28d": 70,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -136,11 +135,11 @@
   "personal": {
    "friends": 4816,
    "name": "James Dillard (Showtime)",
-   "todayShare": "Chrisean shirt-rip share live"
+   "todayShare": ""
   },
   "reelsShare": "99.9%",
   "threeSecondViews": 7600,
-  "views28d": 33187
+  "views28d": 33052
  },
  "gmail": {
   "items": [
@@ -149,16 +148,16 @@
     "subject": "Masterclass Part 3: Hiring VAs isn't for everyone.  Is it for you???"
    },
    {
-    "from": "Rob Wilson (vidIQ)",
-    "subject": "You reached 100 subscribers"
-   },
-   {
-    "from": "Rob Wilson (vidIQ)",
-    "subject": "You reached 75,000 views"
+    "from": "Publer",
+    "subject": "Analytics PDF reports for Nov 30, 2026 - Dec 6, 2026"
    },
    {
     "from": "Reddit",
-    "subject": "Las Vegas locals, have you seen this?"
+    "subject": "Interested in Personal Finance? \"2026 YTD pay as a Dermatologist, absolutely crushing it this year (Upper Midwest)\"."
+   },
+   {
+    "from": "Rob Wilson (vidIQ)",
+    "subject": "You reached 150 subscribers"
    }
   ],
   "unreadCount": 201
@@ -202,22 +201,22 @@
   }
  ],
  "ideas": {
-  "asOf": "Dec 6, 2026",
+  "asOf": "Dec 7, 2026",
   "items": [
    {
-    "source": "Native Land Pod",
-    "title": "A Message For Judge Judy",
-    "views": "120K"
-   },
-   {
-    "source": "Only Black Kids In The Class",
-    "title": "Shaming his job, iron missing",
-    "views": "816K"
-   },
-   {
     "source": "BETNetworks",
-    "title": "Adam22's Chrisean Rock Smash or Pass",
-    "views": "256K"
+    "title": "Iyanla Vanzant EXPOSES Truth About Healing",
+    "views": "609K"
+   },
+   {
+    "source": "RealLyfe Productions",
+    "title": "Devin Brown Plea Deal & Yella Beezy",
+    "views": "204K"
+   },
+   {
+    "source": "Egypt and Mike TV",
+    "title": "Rasheeda Frost Finds Out About Infidelity",
+    "views": "196K"
    }
   ],
   "keywords": [
@@ -236,7 +235,7 @@
   ]
  },
  "instagram": {
-  "followers": 961,
+  "followers": 959,
   "handle": "@letmeaddressthis",
   "posts": 58
  },
@@ -719,64 +718,64 @@
   }
  ],
  "statsAsOf": {
-  "facebook": "2026-12-06",
-  "instagram": "2026-12-06",
-  "personal": "2026-12-06",
-  "tiktok": "2026-12-06",
+  "facebook": "2026-12-07",
+  "instagram": "2026-12-07",
+  "personal": "2026-12-07",
+  "tiktok": "2026-12-07",
   "x": "2026-12-05",
-  "youtube": "2026-12-06"
+  "youtube": "2026-12-07"
  },
  "stocks": {
-  "asOf": "Fri Dec 4 close",
+  "asOf": "Mon Dec 7 intraday",
   "items": [
    {
-    "catalyst": "Q3 beat + guidance raise",
-    "change": "+15.07%",
-    "name": "Docusign",
-    "price": 88.28,
-    "symbol": "DOCU"
+    "catalyst": "Samsung $15B buyout talks",
+    "change": "+35.70%",
+    "name": "Modexus Solutions",
+    "price": 193.5,
+    "symbol": "MOD"
    },
    {
-    "catalyst": "UBS upgrade to Buy",
-    "change": "+9.62%",
-    "name": "Victoria's Secret",
-    "price": 75.92,
-    "symbol": "VSXY"
+    "catalyst": "$2B asset sale + buyback raise",
+    "change": "+7.84%",
+    "name": "SM Energy",
+    "price": 31.92,
+    "symbol": "SM"
    },
    {
-    "catalyst": "Supply lead times lengthening",
-    "change": "+8.31%",
-    "name": "Fortinet",
-    "price": 178.25,
-    "symbol": "FTNT"
+    "catalyst": "Analyst upgrade + BTC rebound",
+    "change": "+6.88%",
+    "name": "Coinbase",
+    "price": 97.6,
+    "symbol": "COIN"
    },
    {
-    "catalyst": "Earnings beat",
-    "change": "+8.08%",
-    "name": "ServiceTitan",
-    "price": 77.08,
-    "symbol": "TTAN"
+    "catalyst": "BofA upgrade to Buy",
+    "change": "+4.15%",
+    "name": "Roblox",
+    "price": 62.22,
+    "symbol": "RBLX"
    },
    {
-    "catalyst": "Q3 beat + guidance raise",
-    "change": "+5.88%",
-    "name": "Ulta Beauty",
-    "price": 673.89,
-    "symbol": "ULTA"
+    "catalyst": "Muse AI agent EU launch",
+    "change": "+4.10%",
+    "name": "Meta Platforms",
+    "price": 651.34,
+    "symbol": "META"
    },
    {
-    "catalyst": "$2.2B Cologne plant charges",
-    "change": "+5.83%",
-    "name": "Ford Motor",
-    "price": 11.98,
-    "symbol": "F"
+    "catalyst": "Investor conference chat set",
+    "change": "+3.92%",
+    "name": "AppLovin",
+    "price": 402.69,
+    "symbol": "APP"
    },
    {
-    "catalyst": "Q4 earnings reported",
-    "change": "+5.68%",
-    "name": "Cooper Companies",
-    "price": 61.06,
-    "symbol": "COO"
+    "catalyst": "Wing drone partnership expands",
+    "change": "+3.74%",
+    "name": "DoorDash",
+    "price": 177.79,
+    "symbol": "DASH"
    }
   ]
  },
@@ -802,10 +801,10 @@
  },
  "tiktok": {
   "comments": 115,
-  "followers": 39,
+  "followers": 40,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1117,
+  "likes": 1123,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -813,44 +812,39 @@
  },
  "today": [
   "1. Shoot 2 videos (office) - 10:00 AM",
-  "2. Profile share done - 11:00 AM",
-  "3. Chrisean Arrest live - 1:00 PM",
-  "4. Send recordings to Jaline - evening"
+  "2. Profile share pending - 11:00 AM",
+  "3. Send recordings to Jaline - evening"
  ],
  "todayStatus": [
-  {
-   "time": "1:00 AM",
-   "title": "Builds ready: TC Real Wife + Slade"
-  },
   {
    "time": "10:00 AM",
    "title": "Shoot: 2 videos (office)"
   },
   {
    "time": "11:00 AM",
-   "title": "Profile share done - Chrisean clip"
+   "title": "Profile share pending"
   },
   {
    "time": "1:00 PM",
-   "title": "Chrisean Arrest LIVE - Day 10"
+   "title": "1 PM long-form slot empty"
   }
  ],
  "traction": [
   {
-   "title": "Pearl - Marriage Bad Deal",
-   "views": 680
-  },
-  {
-   "title": "Morgan Walks Out - Blueface",
-   "views": 599
-  },
-  {
    "title": "Pregnant - Judge Judy",
-   "views": 525
+   "views": 1013
+  },
+  {
+   "title": "Age Lie - Judge Milian",
+   "views": 888
+  },
+  {
+   "title": "Pearl - Marriage Bad Deal",
+   "views": 596
   }
  ],
  "updatedBy": "Brain",
- "version": 251,
+ "version": 252,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -868,29 +862,29 @@
   "channel": "Let Me Address This TV",
   "deadline": "Apr 2027 (YouTube projection)",
   "handle": "@letmeaddressthis",
-  "hoursGap": 2952.9,
+  "hoursGap": 2919.7,
   "started": "Oct 23, 2026",
-  "subsGained365d": 93,
-  "subsGap": 882,
+  "subsGained365d": 118,
+  "subsGap": 778,
   "subscriberGoal": 1000,
-  "subscribers": 118,
+  "subscribers": 222,
   "top48h": [
    {
-    "title": "Is Marriage a Bad Deal for Men? Pearl's Answer Sparked a Fight",
-    "views": 680
-   },
-   {
-    "title": "Morgan Walks Out to Blueface Song at Face-Off",
-    "views": 599
-   },
-   {
     "title": "She Was Pregnant When She Got Married — Judge Judy",
-    "views": 525
+    "views": 1013
+   },
+   {
+    "title": "She Lied About Her Age for 9 Months — Judge Made Her Pay $1,298 — full video on YouTube 👇",
+    "views": 888
+   },
+   {
+    "title": "Is Marriage a Bad Deal for Men? Pearl's Answer Sparked a Fight",
+    "views": 596
    }
   ],
-  "views365d": 75442,
-  "viewsLast48h": 3536,
-  "watchHours": 1047.1,
+  "views365d": 77385,
+  "viewsLast48h": 4471,
+  "watchHours": 1080.3,
   "watchHoursGoal": 4000
  }
 }
