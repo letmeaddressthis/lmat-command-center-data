@@ -140,7 +140,6 @@
   "views28d": 33052
  },
  "gmail": {
-  "unreadCount": 201,
   "items": [
    {
     "from": "OnlineJobs.ph",
@@ -158,7 +157,8 @@
     "from": "Reddit",
     "subject": "Interested in Personal Finance? \"2026 YTD pay as a Dermatologist, absolutely crushing it this year (Upper Midwest)\"."
    }
-  ]
+  ],
+  "unreadCount": 201
  },
  "heatSeek": [
   {
@@ -813,7 +813,7 @@
   "followers": 40,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1136,
+  "likes": 1138,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -841,19 +841,19 @@
  "traction": [
   {
    "title": "Age Lie - Judge Milian",
-   "views": 1318
+   "views": 1393
   },
   {
    "title": "Pregnant - Judge Judy",
-   "views": 1215
+   "views": 1245
   },
   {
    "title": "Chrisean - Hospital Words",
-   "views": 799
+   "views": 937
   }
  ],
  "updatedBy": "Brain",
- "version": 256,
+ "version": 257,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -862,9 +862,9 @@
   "Sign into ChatGPT - frame download"
  ],
  "x": {
-  "handle": "ShowtimeLV26",
   "followers": 12,
   "following": 28,
+  "handle": "ShowtimeLV26",
   "posts": 29
  },
  "youtube": {
@@ -880,19 +880,19 @@
   "top48h": [
    {
     "title": "She Lied About Her Age for 9 Months — Judge Made Her Pay $1,298 — full video on YouTube 👇",
-    "views": 1318
+    "views": 1393
    },
    {
     "title": "She Was Pregnant When She Got Married — Judge Judy",
-    "views": 1215
+    "views": 1245
    },
    {
     "title": "Chrisean Speaks From the Hospital — In Her Own Words",
-    "views": 799
+    "views": 937
    }
   ],
   "views365d": 77367,
-  "viewsLast48h": 5829,
+  "viewsLast48h": 6093,
   "watchHours": 1080.2,
   "watchHoursGoal": 4000
  }
