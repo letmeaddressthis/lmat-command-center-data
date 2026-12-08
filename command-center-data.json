@@ -49,7 +49,7 @@
   }
  ],
  "calendar": {
-  "date": "Mon Dec 7, 2026",
+  "date": "Tue Dec 8, 2026",
   "items": [
    {
     "time": "10:00 AM",
@@ -57,7 +57,7 @@
    },
    {
     "time": "11:00 AM",
-    "title": "Profile share ✅ Chrisean shirt-rip"
+    "title": "Profile share ⏳ pending"
    },
    {
     "time": "7:00 PM",
@@ -106,13 +106,13 @@
    "label": "Publer renewal"
   }
  ],
- "dataDate": "2026-12-07",
+ "dataDate": "2026-12-08",
  "digest": [
-  "Daily streak Day 11 - filming today",
-  "Chrisean Tape publishing today 1 PM",
-  "Chrisean Arrest LIVE in saga playlist",
-  "Judge Milian swap worked - 4.2% CTR",
-  "Age Lie leads last-48h views"
+  "Subscribers 336 on YouTube Studio",
+  "Age Lie leads last-48h views (1,493)",
+  "Receipts chapter due today 1 PM",
+  "3 Reels scheduled today on Instagram",
+  "Tape chapter live Dec 7 at 1 PM"
  ],
  "distribution": {
   "facebook": 11,
@@ -133,11 +133,11 @@
   "personal": {
    "friends": 4816,
    "name": "James Dillard (Showtime)",
-   "todayShare": "Chrisean shirt-rip share live"
+   "todayShare": ""
   },
   "reelsShare": "99.9%",
   "threeSecondViews": 7600,
-  "views28d": 33052
+  "views28d": 32914
  },
  "gmail": {
   "items": [
@@ -205,22 +205,22 @@
   }
  ],
  "ideas": {
-  "asOf": "Dec 7, 2026",
+  "asOf": "Dec 8, 2026",
   "items": [
    {
-    "source": "Judge Judy",
-    "title": "Judge Judy's not falling for this scam!",
-    "views": "776K"
+    "source": "Native Land Pod",
+    "title": "A Message For Judge Judy",
+    "views": "120K"
    },
    {
-    "source": "Judge Judy",
-    "title": "Judge Judy's courtroom is not a beach!",
-    "views": "274K"
+    "source": "BETNetworks",
+    "title": "Adam22's Chrisean Rock Smash or Pass",
+    "views": "256K"
    },
    {
-    "source": "USA TODAY Entertainment",
-    "title": "Judge Judy: Don't Come and Say 'Change It'",
-    "views": "212K"
+    "source": "All Bay Music Magazine",
+    "title": "Nevaeh Gets EMOTIONAL Over New Apartment",
+    "views": "38K"
    }
   ],
   "keywords": [
@@ -239,7 +239,7 @@
   ]
  },
  "instagram": {
-  "followers": 959,
+  "followers": 958,
   "handle": "@letmeaddressthis",
   "posts": 61
  },
@@ -727,64 +727,64 @@
   }
  ],
  "statsAsOf": {
-  "facebook": "2026-12-07",
-  "instagram": "2026-12-07",
-  "personal": "2026-12-07",
-  "tiktok": "2026-12-07",
-  "x": "2026-12-07",
-  "youtube": "2026-12-07"
+  "youtube": "2026-12-08",
+  "facebook": "2026-12-08",
+  "personal": "2026-12-08",
+  "tiktok": "2026-12-08",
+  "instagram": "2026-12-08",
+  "x": "2026-12-07"
  },
  "stocks": {
-  "asOf": "Mon Dec 7 close",
+  "asOf": "Tue Dec 8 intraday",
   "items": [
    {
-    "catalyst": "BofA upgrade to Buy",
-    "change": "+7.97%",
-    "name": "Roblox",
-    "price": 64.5,
-    "symbol": "RBLX"
+    "symbol": "USNA",
+    "name": "USANA Health",
+    "price": 17.6,
+    "change": "+16.22%",
+    "catalyst": "Built Brands stake sale ~$159M"
    },
    {
-    "catalyst": "BTC rebound + crypto recovery",
-    "change": "+7.92%",
-    "name": "Coinbase",
-    "price": 98.55,
-    "symbol": "COIN"
+    "symbol": "HNRG",
+    "name": "Hallador Energy",
+    "price": 10.23,
+    "change": "+14.36%",
+    "catalyst": "Material agreement (8-K)"
    },
    {
-    "catalyst": "Eagle Ford asset sale to BKV",
-    "change": "+7.23%",
-    "name": "SM Energy",
-    "price": 31.74,
-    "symbol": "SM"
+    "symbol": "YEXT",
+    "name": "Yext",
+    "price": 8.84,
+    "change": "+14.29%",
+    "catalyst": "Q3 EPS beat $0.22 vs $0.19"
    },
    {
-    "catalyst": "New drink launches for 2027",
-    "change": "+5.47%",
-    "name": "Celsius Holdings",
-    "price": 35.69,
-    "symbol": "CELH"
+    "symbol": "CHTR",
+    "name": "Charter Comms",
+    "price": 181.22,
+    "change": "+13.25%",
+    "catalyst": "$2B cost-cutting plan"
    },
    {
-    "catalyst": "Q3 swing to operating profit",
-    "change": "+5.45%",
-    "name": "Victoria's Secret",
-    "price": 80.06,
-    "symbol": "VSXY"
+    "symbol": "MANU",
+    "name": "Manchester United",
+    "price": 23.82,
+    "change": "+11.83%",
+    "catalyst": "Saudi takeover talks $8-10B"
    },
    {
-    "catalyst": "Wing drone partnership expands",
-    "change": "+5.37%",
-    "name": "DoorDash",
-    "price": 180.59,
-    "symbol": "DASH"
+    "symbol": "SAIL",
+    "name": "SailPoint",
+    "price": 26.11,
+    "change": "+10.77%",
+    "catalyst": "Q3 revenue beat, ARR +25%"
    },
    {
-    "catalyst": "Medicare CGM decision due year-end",
-    "change": "+5.12%",
-    "name": "DexCom",
-    "price": 76.23,
-    "symbol": "DXCM"
+    "symbol": "OKTA",
+    "name": "Okta",
+    "price": 230.74,
+    "change": "+10.54%",
+    "catalyst": "Mizuho target raised to $230"
    }
   ]
  },
@@ -813,7 +813,7 @@
   "followers": 40,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1140,
+  "likes": 1143,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -831,29 +831,29 @@
   },
   {
    "time": "11:00 AM",
-   "title": "Profile share done ✅"
+   "title": "Profile share pending ⏳"
   },
   {
    "time": "1:00 PM",
-   "title": "Tape chapter fills 1 PM slot"
+   "title": "Receipts chapter fills 1 PM slot"
   }
  ],
  "traction": [
   {
    "title": "Age Lie - Judge Milian",
-   "views": 1454
+   "views": 1493
   },
   {
    "title": "Pregnant - Judge Judy",
-   "views": 1271
+   "views": 1316
   },
   {
    "title": "Chrisean - Hospital Words",
-   "views": 983
+   "views": 1110
   }
  ],
  "updatedBy": "Brain",
- "version": 258,
+ "version": 259,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -871,29 +871,29 @@
   "channel": "Let Me Address This TV",
   "deadline": "Apr 2027 (YouTube projection)",
   "handle": "@letmeaddressthis",
-  "hoursGap": 2919.8,
+  "hoursGap": 2878.8,
   "started": "Oct 23, 2026",
-  "subsGained365d": 118,
-  "subsGap": 771,
+  "subsGained365d": 229,
+  "subsGap": 664,
   "subscriberGoal": 1000,
-  "subscribers": 229,
+  "subscribers": 336,
   "top48h": [
    {
     "title": "She Lied About Her Age for 9 Months — Judge Made Her Pay $1,298 — full video on YouTube 👇",
-    "views": 1454
+    "views": 1493
    },
    {
     "title": "She Was Pregnant When She Got Married — Judge Judy",
-    "views": 1271
+    "views": 1316
    },
    {
     "title": "Chrisean Speaks From the Hospital — In Her Own Words",
-    "views": 983
+    "views": 1110
    }
   ],
-  "views365d": 77367,
-  "viewsLast48h": 6206,
-  "watchHours": 1080.2,
+  "views365d": 81685,
+  "viewsLast48h": 6203,
+  "watchHours": 1121.2,
   "watchHoursGoal": 4000
  }
 }
