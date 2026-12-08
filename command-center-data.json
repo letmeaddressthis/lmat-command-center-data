@@ -109,7 +109,7 @@
  "dataDate": "2026-12-08",
  "digest": [
   "Subscribers 336 on YouTube Studio",
-  "Age Lie leads last-48h views (1,495)",
+  "Age Lie leads last-48h views (1,496)",
   "Receipts chapter due today 1 PM",
   "3 Reels scheduled today on Instagram",
   "Tape chapter live Dec 7 at 1 PM"
@@ -124,7 +124,7 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 192,
+  "followers": 191,
   "follows28d": 70,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -241,7 +241,7 @@
  "instagram": {
   "followers": 958,
   "handle": "@letmeaddressthis",
-  "posts": 61
+  "posts": 62
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @showtimelv26 profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -810,10 +810,10 @@
  },
  "tiktok": {
   "comments": 115,
-  "followers": 40,
+  "followers": 41,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1144,
+  "likes": 1153,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -841,19 +841,19 @@
  "traction": [
   {
    "title": "Age Lie - Judge Milian",
-   "views": 1495
+   "views": 1496
   },
   {
    "title": "Pregnant - Judge Judy",
-   "views": 1322
+   "views": 1290
   },
   {
    "title": "Chrisean - Hospital Words",
-   "views": 1123
+   "views": 1130
   }
  ],
  "updatedBy": "Brain",
- "version": 260,
+ "version": 261,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -880,19 +880,19 @@
   "top48h": [
    {
     "title": "She Lied About Her Age for 9 Months — Judge Made Her Pay $1,298 — full video on YouTube 👇",
-    "views": 1495
+    "views": 1496
    },
    {
     "title": "She Was Pregnant When She Got Married — Judge Judy",
-    "views": 1322
+    "views": 1290
    },
    {
     "title": "Chrisean Speaks From the Hospital — In Her Own Words",
-    "views": 1123
+    "views": 1130
    }
   ],
-  "views365d": 81685,
-  "viewsLast48h": 6212,
+  "views365d": 81665,
+  "viewsLast48h": 6141,
   "watchHours": 1121.2,
   "watchHoursGoal": 4000
  }
