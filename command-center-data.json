@@ -57,7 +57,7 @@
    },
    {
     "time": "11:00 AM",
-    "title": "Profile share ⏳ pending"
+    "title": "Profile share ✅ Business Partner post"
    },
    {
     "time": "7:00 PM",
@@ -109,7 +109,7 @@
  "dataDate": "2026-12-08",
  "digest": [
   "Subscribers 336 on YouTube Studio",
-  "Age Lie leads last-48h views (1,493)",
+  "Age Lie leads last-48h views (1,495)",
   "Receipts chapter due today 1 PM",
   "3 Reels scheduled today on Instagram",
   "Tape chapter live Dec 7 at 1 PM"
@@ -124,7 +124,7 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 193,
+  "followers": 192,
   "follows28d": 70,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -133,7 +133,7 @@
   "personal": {
    "friends": 4816,
    "name": "James Dillard (Showtime)",
-   "todayShare": ""
+   "todayShare": "Business Partner share live"
   },
   "reelsShare": "99.9%",
   "threeSecondViews": 7600,
@@ -162,46 +162,46 @@
  },
  "heatSeek": [
   {
-   "age": "Dec 7",
-   "signal": "282,008 views - decelerating, prune review Dec 8",
-   "source": "Tonight's Conversation",
-   "story": "TC - He Chased Her 9 Months"
-  },
-  {
-   "age": "Dec 7",
-   "signal": "1,226,474 views - segment isolation needed",
+   "age": "Dec 8",
+   "signal": "1,339,494 views - still confirmed heat",
    "source": "Pop the Balloon",
    "story": "Pop the Balloon Ep 132 heat"
   },
   {
-   "age": "Dec 7",
-   "signal": "18,052 views - case isolation needed",
-   "source": "Cutlers Court",
-   "story": "Cutlers Court polygraph case"
-  },
-  {
-   "age": "Dec 7",
-   "signal": "54,302 views - steady",
+   "age": "Dec 8",
+   "signal": "57,001 views - steady",
    "source": "Cutlers Court",
    "story": "Cutlers Court sugar-daddy case"
   },
   {
-   "age": "Dec 7",
-   "signal": "93,558 views - held on runtime 8:39",
+   "age": "Dec 8",
+   "signal": "95,332 views - held on runtime 8:39",
    "source": "Paternity Court",
    "story": "Caldwell v Fortson short case"
   },
   {
-   "age": "Dec 7",
-   "signal": "3,621 views - single case, watch one cycle",
+   "age": "Dec 8",
+   "signal": "19,391 views - prune review Dec 9",
+   "source": "Cutlers Court",
+   "story": "Cutlers Court polygraph case"
+  },
+  {
+   "age": "Dec 8",
+   "signal": "4,217 views - single case, watch one cycle",
    "source": "Cutlers Court",
    "story": "Cutlers Court DNA test case"
   },
   {
-   "age": "Dec 6",
+   "age": "Dec 8",
+   "signal": "67,269 views - evergreen dating bench",
+   "source": "Karamo",
+   "story": "Karamo wedding dress 5 years"
+  },
+  {
+   "age": "Dec 8",
    "signal": "No velocity claimed - court watch",
    "source": "Verdict Strike",
-   "story": "Judge Karen prosthetic leg case"
+   "story": "Judge Judy pizza case"
   }
  ],
  "ideas": {
@@ -727,64 +727,64 @@
   }
  ],
  "statsAsOf": {
-  "youtube": "2026-12-08",
   "facebook": "2026-12-08",
+  "instagram": "2026-12-08",
   "personal": "2026-12-08",
   "tiktok": "2026-12-08",
-  "instagram": "2026-12-08",
-  "x": "2026-12-07"
+  "x": "2026-12-07",
+  "youtube": "2026-12-08"
  },
  "stocks": {
   "asOf": "Tue Dec 8 intraday",
   "items": [
    {
-    "symbol": "USNA",
-    "name": "USANA Health",
-    "price": 17.6,
-    "change": "+16.22%",
-    "catalyst": "Built Brands stake sale ~$159M"
+    "catalyst": "$400M Nvidia chip order for AI hub",
+    "change": "+18.38%",
+    "name": "Freedom Holding",
+    "price": 169.3,
+    "symbol": "FRHC"
    },
    {
-    "symbol": "HNRG",
-    "name": "Hallador Energy",
-    "price": 10.23,
-    "change": "+14.36%",
-    "catalyst": "Material agreement (8-K)"
-   },
-   {
-    "symbol": "YEXT",
+    "catalyst": "Q3 EPS beat $0.22 vs $0.19",
+    "change": "+18.37%",
     "name": "Yext",
-    "price": 8.84,
-    "change": "+14.29%",
-    "catalyst": "Q3 EPS beat $0.22 vs $0.19"
+    "price": 9.15,
+    "symbol": "YEXT"
    },
    {
-    "symbol": "CHTR",
-    "name": "Charter Comms",
-    "price": 181.22,
-    "change": "+13.25%",
-    "catalyst": "$2B cost-cutting plan"
+    "catalyst": "Built Brands stake sale ~$159M",
+    "change": "+14.98%",
+    "name": "USANA Health",
+    "price": 17.42,
+    "symbol": "USNA"
    },
    {
-    "symbol": "MANU",
-    "name": "Manchester United",
-    "price": 23.82,
-    "change": "+11.83%",
-    "catalyst": "Saudi takeover talks $8-10B"
+    "catalyst": "Q1 EPS beat $0.81 vs $0.68",
+    "change": "+14.37%",
+    "name": "United Natural Foods",
+    "price": 55.64,
+    "symbol": "UNFI"
    },
    {
-    "symbol": "SAIL",
+    "catalyst": "Q3 revenue beat, ARR +25%",
+    "change": "+11.12%",
     "name": "SailPoint",
-    "price": 26.11,
-    "change": "+10.77%",
-    "catalyst": "Q3 revenue beat, ARR +25%"
+    "price": 26.19,
+    "symbol": "SAIL"
    },
    {
-    "symbol": "OKTA",
-    "name": "Okta",
-    "price": 230.74,
-    "change": "+10.54%",
-    "catalyst": "Mizuho target raised to $230"
+    "catalyst": "$2B cost-cutting plan",
+    "change": "+11.10%",
+    "name": "Charter Comms",
+    "price": 177.78,
+    "symbol": "CHTR"
+   },
+   {
+    "catalyst": "EVP insider share purchase",
+    "change": "+9.53%",
+    "name": "Lumen Technologies",
+    "price": 4.13,
+    "symbol": "LUMN"
    }
   ]
  },
@@ -813,7 +813,7 @@
   "followers": 40,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1143,
+  "likes": 1144,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -821,7 +821,7 @@
  },
  "today": [
   "1. Shoot 2 videos (office) - 10:00 AM",
-  "2. Profile share pending - 11:00 AM",
+  "Profile share done - 11:00 AM",
   "3. Send recordings to Jaline - evening"
  ],
  "todayStatus": [
@@ -831,7 +831,7 @@
   },
   {
    "time": "11:00 AM",
-   "title": "Profile share pending ⏳"
+   "title": "Profile share done ✅"
   },
   {
    "time": "1:00 PM",
@@ -841,19 +841,19 @@
  "traction": [
   {
    "title": "Age Lie - Judge Milian",
-   "views": 1493
+   "views": 1495
   },
   {
    "title": "Pregnant - Judge Judy",
-   "views": 1316
+   "views": 1322
   },
   {
    "title": "Chrisean - Hospital Words",
-   "views": 1110
+   "views": 1123
   }
  ],
  "updatedBy": "Brain",
- "version": 259,
+ "version": 260,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -880,19 +880,19 @@
   "top48h": [
    {
     "title": "She Lied About Her Age for 9 Months — Judge Made Her Pay $1,298 — full video on YouTube 👇",
-    "views": 1493
+    "views": 1495
    },
    {
     "title": "She Was Pregnant When She Got Married — Judge Judy",
-    "views": 1316
+    "views": 1322
    },
    {
     "title": "Chrisean Speaks From the Hospital — In Her Own Words",
-    "views": 1110
+    "views": 1123
    }
   ],
   "views365d": 81685,
-  "viewsLast48h": 6203,
+  "viewsLast48h": 6212,
   "watchHours": 1121.2,
   "watchHoursGoal": 4000
  }
