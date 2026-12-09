@@ -108,8 +108,8 @@
  ],
  "dataDate": "2026-12-09",
  "digest": [
-  "Subscribers 364 on YouTube Studio",
-  "Chrisean Hospital leads last-48h (1,183)",
+  "Subscribers 392 on YouTube Studio",
+  "7,936 views in the last 48 hours",
   "Facebook Page views 32,332 (28d)",
   "3 Reels scheduled today on Instagram",
   "Tape chapter live Dec 7 at 1 PM"
@@ -124,7 +124,7 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 1237,
+  "followers": 1216,
   "follows28d": 169,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -208,19 +208,19 @@
   "asOf": "Dec 9, 2026",
   "items": [
    {
-    "source": "Gossip with Ruby Kai",
-    "title": "Blueface Says He Is NOT Gay, He's In Love…",
-    "views": "1.1M"
+    "source": "BETNetworks",
+    "title": "Adam22's Chrisean Rock Smash or Pass",
+    "views": "256K"
    },
    {
-    "source": "ALLEGEDLY",
-    "title": "Ashley's Parents SPEAK OUT on Blueface",
-    "views": "72K"
+    "source": "Native Land Pod",
+    "title": "A Message For Judge Judy",
+    "views": "120K"
    },
    {
-    "source": "Let Me Address This TV",
-    "title": "Chrisean Speaks From the Hospital",
-    "views": "1,183"
+    "source": "All Bay Music Magazine",
+    "title": "Nevaeh Gets EMOTIONAL Over New Apartment",
+    "views": "38K"
    }
   ],
   "keywords": [
@@ -735,41 +735,48 @@
   "x": "2026-12-07"
  },
  "stocks": {
-  "asOf": "Wed Dec 9 intraday",
+  "asOf": "Wed Dec 9 close",
   "items": [
    {
     "symbol": "MBX",
     "name": "MBX Biosciences",
-    "price": 77.6,
-    "change": "+58.40%",
+    "price": 80.38,
+    "change": "+64.07%",
     "catalyst": "Positive Phase 1 obesity data"
    },
    {
     "symbol": "AVAV",
     "name": "AeroVironment",
-    "price": 137.2,
-    "change": "+31.11%",
+    "price": 140.05,
+    "change": "+33.84%",
     "catalyst": "Q2 EPS beat $0.89 vs $0.42, guidance up"
    },
    {
     "symbol": "CHWY",
     "name": "Chewy",
-    "price": 26.3,
-    "change": "+27.86%",
+    "price": 26.38,
+    "change": "+28.25%",
     "catalyst": "EPS beat $0.39 vs $0.19 est"
    },
    {
     "symbol": "MOD",
     "name": "Modexus Solutions",
-    "price": 252.21,
-    "change": "+23.29%",
+    "price": 251.0,
+    "change": "+22.70%",
     "catalyst": "Samsung $14.5B acquisition deal"
+   },
+   {
+    "symbol": "DNTH",
+    "name": "Dianthus Therapeutics",
+    "price": 98.09,
+    "change": "+20.96%",
+    "catalyst": "Positive Phase 2 MoMeNtum data"
    },
    {
     "symbol": "NAVN",
     "name": "Navan",
-    "price": 33.91,
-    "change": "+17.95%",
+    "price": 33.84,
+    "change": "+17.70%",
     "catalyst": "Q3 revenue beat"
    },
    {
@@ -778,13 +785,6 @@
     "price": 730.13,
     "change": "+9.80%",
     "catalyst": "CHIPS Act buyback ban expired"
-   },
-   {
-    "symbol": "GLXY",
-    "name": "Galaxy Digital",
-    "price": 10.71,
-    "change": "+8.19%",
-    "catalyst": "CEO bought 406K shares ($4M)"
    }
   ]
  },
@@ -813,7 +813,7 @@
   "followers": 41,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1169,
+  "likes": 1174,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -840,12 +840,16 @@
  ],
  "traction": [
   {
-   "title": "Chrisean - Hospital Words",
-   "views": 1183
+   "title": "Chrisean Speaks On Blueface, Jaidyn Alexis & More",
+   "views": 721
+  },
+  {
+   "title": "She Lied to the Police, Now I'm Facing Life (Part 1)",
+   "views": 308
   }
  ],
  "updatedBy": "Brain",
- "version": 266,
+ "version": 267,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -863,21 +867,21 @@
   "channel": "Let Me Address This TV",
   "deadline": "Apr 2027 (YouTube projection)",
   "handle": "@letmeaddressthis",
-  "hoursGap": 2868.9,
+  "hoursGap": 2870.0,
   "started": "Oct 23, 2026",
-  "subsGained365d": 229,
-  "subsGap": 636,
+  "subsGained365d": 381,
+  "subsGap": 608,
   "subscriberGoal": 1000,
-  "subscribers": 364,
+  "subscribers": 392,
   "top48h": [
    {
-    "title": "Chrisean Speaks From the Hospital — In Her Own Words",
-    "views": 1183
+    "title": "Chrisean Speaks On Blueface, Jaidyn Alexis & More",
+    "views": 721
    }
   ],
-  "views365d": 82537,
-  "viewsLast48h": 4228,
-  "watchHours": 1131.1,
+  "views365d": 82518,
+  "viewsLast48h": 7936,
+  "watchHours": 1130.0,
   "watchHoursGoal": 4000
  }
 }
