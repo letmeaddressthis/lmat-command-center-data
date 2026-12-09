@@ -108,7 +108,7 @@
  ],
  "dataDate": "2026-12-08",
  "digest": [
-  "Subscribers 336 on YouTube Studio",
+  "Subscribers 330 on YouTube Studio",
   "Age Lie leads last-48h views (1,499)",
   "Receipts chapter due today 1 PM",
   "3 Reels scheduled today on Instagram",
@@ -124,7 +124,7 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 186,
+  "followers": 187,
   "follows28d": 70,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -143,6 +143,10 @@
   "unreadCount": 201,
   "items": [
    {
+    "from": "OnlineJobs.ph",
+    "subject": "Masterclass Part 4: How outsourcing gave me time freedom"
+   },
+   {
     "from": "Even Realities",
     "subject": "Developer News - November Recap"
    },
@@ -153,10 +157,6 @@
    {
     "from": "Expedia.com",
     "subject": "Save 30% or more on hotels this holiday season 🎁"
-   },
-   {
-    "from": "vidIQ",
-    "subject": "You reached 80,000 views"
    }
   ]
  },
@@ -241,7 +241,7 @@
  "instagram": {
   "followers": 958,
   "handle": "@letmeaddressthis",
-  "posts": 63
+  "posts": 64
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @showtimelv26 profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -735,56 +735,56 @@
   "x": "2026-12-07"
  },
  "stocks": {
-  "asOf": "Tue Dec 8 intraday",
+  "asOf": "Tue Dec 8 close",
   "items": [
    {
-    "catalyst": "$400M Nvidia chip order for AI hub",
-    "change": "+18.38%",
+    "symbol": "FRHC",
     "name": "Freedom Holding",
-    "price": 169.3,
-    "symbol": "FRHC"
+    "price": 172.6,
+    "change": "+20.68%",
+    "catalyst": "Nvidia chip deal on track"
    },
    {
-    "catalyst": "Q3 EPS beat $0.22 vs $0.19",
-    "change": "+18.37%",
-    "name": "Yext",
-    "price": 9.15,
-    "symbol": "YEXT"
-   },
-   {
-    "catalyst": "Built Brands stake sale ~$159M",
-    "change": "+14.98%",
-    "name": "USANA Health",
-    "price": 17.42,
-    "symbol": "USNA"
-   },
-   {
-    "catalyst": "Q1 EPS beat $0.81 vs $0.68",
-    "change": "+14.37%",
+    "symbol": "UNFI",
     "name": "United Natural Foods",
-    "price": 55.64,
-    "symbol": "UNFI"
+    "price": 55.39,
+    "change": "+13.85%",
+    "catalyst": "Q1 EPS beat $0.81 vs $0.68"
    },
    {
-    "catalyst": "Q3 revenue beat, ARR +25%",
-    "change": "+11.12%",
+    "symbol": "YEXT",
+    "name": "Yext",
+    "price": 8.8,
+    "change": "+13.84%",
+    "catalyst": "Q3 EPS beat $0.22 vs $0.19"
+   },
+   {
+    "symbol": "LUMN",
+    "name": "Lumen Technologies",
+    "price": 4.27,
+    "change": "+13.26%",
+    "catalyst": "EVP insider share purchase"
+   },
+   {
+    "symbol": "CHTR",
+    "name": "Charter Comms",
+    "price": 178.39,
+    "change": "+11.48%",
+    "catalyst": "Cable rally on peer upgrade"
+   },
+   {
+    "symbol": "APP",
+    "name": "AppLovin",
+    "price": 433.38,
+    "change": "+11.40%",
+    "catalyst": "Stifel Buy, $550 target"
+   },
+   {
+    "symbol": "SAIL",
     "name": "SailPoint",
     "price": 26.19,
-    "symbol": "SAIL"
-   },
-   {
-    "catalyst": "$2B cost-cutting plan",
-    "change": "+11.10%",
-    "name": "Charter Comms",
-    "price": 177.78,
-    "symbol": "CHTR"
-   },
-   {
-    "catalyst": "EVP insider share purchase",
-    "change": "+9.53%",
-    "name": "Lumen Technologies",
-    "price": 4.13,
-    "symbol": "LUMN"
+    "change": "+11.12%",
+    "catalyst": "Q3 revenue beat, guidance up"
    }
   ]
  },
@@ -813,7 +813,7 @@
   "followers": 41,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1156,
+  "likes": 1160,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -845,15 +845,15 @@
   },
   {
    "title": "Chrisean - Hospital Words",
-   "views": 1138
+   "views": 1146
   },
   {
    "title": "Pregnant - Judge Judy",
-   "views": 1070
+   "views": 939
   }
  ],
  "updatedBy": "Brain",
- "version": 262,
+ "version": 263,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -874,9 +874,9 @@
   "hoursGap": 2878.8,
   "started": "Oct 23, 2026",
   "subsGained365d": 229,
-  "subsGap": 664,
+  "subsGap": 670,
   "subscriberGoal": 1000,
-  "subscribers": 336,
+  "subscribers": 330,
   "top48h": [
    {
     "title": "She Lied About Her Age for 9 Months — Judge Made Her Pay $1,298 — full video on YouTube 👇",
@@ -884,15 +884,15 @@
    },
    {
     "title": "Chrisean Speaks From the Hospital — In Her Own Words",
-    "views": 1138
+    "views": 1146
    },
    {
     "title": "She Was Pregnant When She Got Married — Judge Judy",
-    "views": 1070
+    "views": 939
    }
   ],
   "views365d": 81665,
-  "viewsLast48h": 5841,
+  "viewsLast48h": 5585,
   "watchHours": 1121.2,
   "watchHoursGoal": 4000
  }
