@@ -49,7 +49,7 @@
   }
  ],
  "calendar": {
-  "date": "Tue Dec 8, 2026",
+  "date": "Wed Dec 9, 2026",
   "items": [
    {
     "time": "10:00 AM",
@@ -57,7 +57,7 @@
    },
    {
     "time": "11:00 AM",
-    "title": "Profile share ✅ Business Partner post"
+    "title": "Profile share ⏸ paused"
    },
    {
     "time": "7:00 PM",
@@ -106,11 +106,11 @@
    "label": "Publer renewal"
   }
  ],
- "dataDate": "2026-12-08",
+ "dataDate": "2026-12-09",
  "digest": [
-  "Subscribers 381 on YouTube Studio",
-  "Age Lie leads last-48h views (1,432)",
-  "Receipts chapter due today 1 PM",
+  "Subscribers 364 on YouTube Studio",
+  "Chrisean Hospital leads last-48h (1,183)",
+  "Facebook Page views 32,332 (28d)",
   "3 Reels scheduled today on Instagram",
   "Tape chapter live Dec 7 at 1 PM"
  ],
@@ -124,8 +124,8 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 187,
-  "follows28d": 70,
+  "followers": 1237,
+  "follows28d": 169,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
   "page": "Let Me Address This TV",
@@ -133,11 +133,11 @@
   "personal": {
    "friends": 4816,
    "name": "James Dillard (Showtime)",
-   "todayShare": "Business Partner share live"
+   "todayShare": ""
   },
   "reelsShare": "99.9%",
   "threeSecondViews": 7600,
-  "views28d": 32914
+  "views28d": 32332
  },
  "gmail": {
   "unreadCount": 201,
@@ -148,15 +148,15 @@
    },
    {
     "from": "Even Realities",
+    "subject": "How to Communicate Better When It Matters Most"
+   },
+   {
+    "from": "Even Realities",
     "subject": "Developer News - November Recap"
    },
    {
     "from": "Publer",
     "subject": "Analytics PDF reports for Nov 30, 2026 - Dec 6, 2026"
-   },
-   {
-    "from": "Reddit",
-    "subject": "\"what do i do, my channel is becoming dead!!\""
    }
   ]
  },
@@ -205,35 +205,35 @@
   }
  ],
  "ideas": {
-  "asOf": "Dec 8, 2026",
+  "asOf": "Dec 9, 2026",
   "items": [
    {
-    "source": "BETNetworks",
-    "title": "Iyanla EXPOSES Tamar Braxton & Family",
-    "views": "610K"
+    "source": "Gossip with Ruby Kai",
+    "title": "Blueface Says He Is NOT Gay, He's In Love…",
+    "views": "1.1M"
    },
    {
-    "source": "RealLyfe Productions",
-    "title": "Devin Brown Plea Deal & Yella Beezy",
-    "views": "205K"
+    "source": "ALLEGEDLY",
+    "title": "Ashley's Parents SPEAK OUT on Blueface",
+    "views": "72K"
    },
    {
-    "source": "Egypt and Mike TV",
-    "title": "Rasheeda Finds Out Infidelity Live",
-    "views": "196K"
+    "source": "Let Me Address This TV",
+    "title": "Chrisean Speaks From the Hospital",
+    "views": "1,183"
    }
   ],
   "keywords": [
    {
     "growth": "",
-    "keyword": "Judge Judy",
-    "short": "Judge Judy",
+    "keyword": "Chrisean Rock",
+    "short": "Chrisean Rock",
     "volume": ""
    },
    {
     "growth": "",
-    "keyword": "#judgejudy",
-    "short": "#judgejudy",
+    "keyword": "Blueface",
+    "short": "Blueface",
     "volume": ""
    }
   ]
@@ -241,7 +241,7 @@
  "instagram": {
   "followers": 958,
   "handle": "@letmeaddressthis",
-  "posts": 64
+  "posts": 65
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @showtimelv26 profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -727,64 +727,64 @@
   }
  ],
  "statsAsOf": {
-  "youtube": "2026-12-08",
-  "facebook": "2026-12-08",
-  "personal": "2026-12-08",
-  "tiktok": "2026-12-08",
-  "instagram": "2026-12-08",
+  "youtube": "2026-12-09",
+  "facebook": "2026-12-09",
+  "personal": "2026-12-09",
+  "tiktok": "2026-12-09",
+  "instagram": "2026-12-09",
   "x": "2026-12-07"
  },
  "stocks": {
-  "asOf": "Tue Dec 8 close",
+  "asOf": "Wed Dec 9 intraday",
   "items": [
    {
-    "symbol": "FRHC",
-    "name": "Freedom Holding",
-    "price": 172.6,
-    "change": "+20.68%",
-    "catalyst": "Nvidia chip deal on track"
+    "symbol": "MBX",
+    "name": "MBX Biosciences",
+    "price": 77.6,
+    "change": "+58.40%",
+    "catalyst": "Positive Phase 1 obesity data"
    },
    {
-    "symbol": "UNFI",
-    "name": "United Natural Foods",
-    "price": 55.39,
-    "change": "+13.85%",
-    "catalyst": "Q1 EPS beat $0.81 vs $0.68"
+    "symbol": "AVAV",
+    "name": "AeroVironment",
+    "price": 137.2,
+    "change": "+31.11%",
+    "catalyst": "Q2 EPS beat $0.89 vs $0.42, guidance up"
    },
    {
-    "symbol": "YEXT",
-    "name": "Yext",
-    "price": 8.8,
-    "change": "+13.84%",
-    "catalyst": "Q3 EPS beat $0.22 vs $0.19"
+    "symbol": "CHWY",
+    "name": "Chewy",
+    "price": 26.3,
+    "change": "+27.86%",
+    "catalyst": "EPS beat $0.39 vs $0.19 est"
    },
    {
-    "symbol": "LUMN",
-    "name": "Lumen Technologies",
-    "price": 4.27,
-    "change": "+13.26%",
-    "catalyst": "EVP insider share purchase"
+    "symbol": "MOD",
+    "name": "Modexus Solutions",
+    "price": 252.21,
+    "change": "+23.29%",
+    "catalyst": "Samsung $14.5B acquisition deal"
    },
    {
-    "symbol": "CHTR",
-    "name": "Charter Comms",
-    "price": 178.39,
-    "change": "+11.48%",
-    "catalyst": "Cable rally on peer upgrade"
+    "symbol": "NAVN",
+    "name": "Navan",
+    "price": 33.91,
+    "change": "+17.95%",
+    "catalyst": "Q3 revenue beat"
    },
    {
-    "symbol": "APP",
-    "name": "AppLovin",
-    "price": 433.38,
-    "change": "+11.40%",
-    "catalyst": "Stifel Buy, $550 target"
+    "symbol": "MU",
+    "name": "Micron",
+    "price": 730.13,
+    "change": "+9.80%",
+    "catalyst": "CHIPS Act buyback ban expired"
    },
    {
-    "symbol": "SAIL",
-    "name": "SailPoint",
-    "price": 26.19,
-    "change": "+11.12%",
-    "catalyst": "Q3 revenue beat, guidance up"
+    "symbol": "GLXY",
+    "name": "Galaxy Digital",
+    "price": 10.71,
+    "change": "+8.19%",
+    "catalyst": "CEO bought 406K shares ($4M)"
    }
   ]
  },
@@ -813,7 +813,7 @@
   "followers": 41,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1162,
+  "likes": 1169,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -821,7 +821,7 @@
  },
  "today": [
   "1. Shoot 2 videos (office) - 10:00 AM",
-  "Profile share done - 11:00 AM",
+  "Profile share paused (King’s order)",
   "3. Send recordings to Jaline - evening"
  ],
  "todayStatus": [
@@ -831,29 +831,21 @@
   },
   {
    "time": "11:00 AM",
-   "title": "Profile share done ✅"
+   "title": "Profile share paused ⏸"
   },
   {
    "time": "1:00 PM",
-   "title": "Receipts chapter fills 1 PM slot"
+   "title": "Dec 9 long-form not in Studio yet"
   }
  ],
  "traction": [
   {
-   "title": "Age Lie - Judge Milian",
-   "views": 1432
-  },
-  {
    "title": "Chrisean - Hospital Words",
-   "views": 1161
-  },
-  {
-   "title": "Pregnant - Judge Judy",
-   "views": 763
+   "views": 1183
   }
  ],
  "updatedBy": "Brain",
- "version": 265,
+ "version": 266,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -871,29 +863,21 @@
   "channel": "Let Me Address This TV",
   "deadline": "Apr 2027 (YouTube projection)",
   "handle": "@letmeaddressthis",
-  "hoursGap": 2878.8,
+  "hoursGap": 2868.9,
   "started": "Oct 23, 2026",
   "subsGained365d": 229,
-  "subsGap": 619,
+  "subsGap": 636,
   "subscriberGoal": 1000,
-  "subscribers": 381,
+  "subscribers": 364,
   "top48h": [
    {
-    "title": "She Lied About Her Age And Broke The Law #judgejudy #reaction",
-    "views": 1432
-   },
-   {
     "title": "Chrisean Speaks From the Hospital — In Her Own Words",
-    "views": 1161
-   },
-   {
-    "title": "She Was Pregnant When She Got Married — Judge Judy",
-    "views": 763
+    "views": 1183
    }
   ],
-  "views365d": 81665,
-  "viewsLast48h": 5257,
-  "watchHours": 1121.2,
+  "views365d": 82537,
+  "viewsLast48h": 4228,
+  "watchHours": 1131.1,
   "watchHoursGoal": 4000
  }
 }
