@@ -108,8 +108,8 @@
  ],
  "dataDate": "2026-12-09",
  "digest": [
-  "Subscribers 402 on YouTube Studio",
-  "1,294 views in the last 48 hours",
+  "Subscribers 401 on YouTube Studio",
+  "1,170 views in the last 48 hours",
   "Facebook Page views 32,332 (28d)",
   "3 Reels scheduled today on Instagram",
   "Receipts live Dec 9 on YouTube"
@@ -140,7 +140,6 @@
   "views28d": 32332
  },
  "gmail": {
-  "unreadCount": 201,
   "items": [
    {
     "from": "OnlineJobs.ph",
@@ -151,14 +150,15 @@
     "subject": "How to Communicate Better When It Matters Most"
    },
    {
-    "from": "vidIQ",
-    "subject": "You reached 400 subscribers"
+    "from": "Reddit",
+    "subject": "\"I give up on the dream of becoming a Full time YouTuber\""
    },
    {
     "from": "vidIQ",
-    "subject": "You reached 350 subscribers"
+    "subject": "You reached 400 subscribers"
    }
-  ]
+  ],
+  "unreadCount": 201
  },
  "heatSeek": [
   {
@@ -727,64 +727,64 @@
   }
  ],
  "statsAsOf": {
-  "youtube": "2026-12-09",
   "facebook": "2026-12-09",
+  "instagram": "2026-12-09",
   "personal": "2026-12-09",
   "tiktok": "2026-12-09",
-  "instagram": "2026-12-09",
-  "x": "2026-12-07"
+  "x": "2026-12-07",
+  "youtube": "2026-12-09"
  },
  "stocks": {
   "asOf": "Wed Dec 9 close",
   "items": [
    {
-    "symbol": "MBX",
+    "catalyst": "Positive Phase 1 obesity data",
+    "change": "+64.07%",
     "name": "MBX Biosciences",
     "price": 80.38,
-    "change": "+64.07%",
-    "catalyst": "Positive Phase 1 obesity data"
+    "symbol": "MBX"
    },
    {
-    "symbol": "AVAV",
+    "catalyst": "Q2 EPS beat $0.89 vs $0.42, guidance up",
+    "change": "+33.84%",
     "name": "AeroVironment",
     "price": 140.05,
-    "change": "+33.84%",
-    "catalyst": "Q2 EPS beat $0.89 vs $0.42, guidance up"
+    "symbol": "AVAV"
    },
    {
-    "symbol": "CHWY",
+    "catalyst": "EPS beat $0.39 vs $0.19 est",
+    "change": "+28.25%",
     "name": "Chewy",
     "price": 26.38,
-    "change": "+28.25%",
-    "catalyst": "EPS beat $0.39 vs $0.19 est"
+    "symbol": "CHWY"
    },
    {
-    "symbol": "MOD",
+    "catalyst": "Samsung $14.5B acquisition deal",
+    "change": "+22.70%",
     "name": "Modexus Solutions",
     "price": 251.0,
-    "change": "+22.70%",
-    "catalyst": "Samsung $14.5B acquisition deal"
+    "symbol": "MOD"
    },
    {
-    "symbol": "DNTH",
+    "catalyst": "Positive Phase 2 MoMeNtum data",
+    "change": "+20.96%",
     "name": "Dianthus Therapeutics",
     "price": 98.09,
-    "change": "+20.96%",
-    "catalyst": "Positive Phase 2 MoMeNtum data"
+    "symbol": "DNTH"
    },
    {
-    "symbol": "NAVN",
+    "catalyst": "Q3 revenue beat",
+    "change": "+17.70%",
     "name": "Navan",
     "price": 33.84,
-    "change": "+17.70%",
-    "catalyst": "Q3 revenue beat"
+    "symbol": "NAVN"
    },
    {
-    "symbol": "MU",
+    "catalyst": "CHIPS Act buyback ban expired",
+    "change": "+9.80%",
     "name": "Micron",
     "price": 730.13,
-    "change": "+9.80%",
-    "catalyst": "CHIPS Act buyback ban expired"
+    "symbol": "MU"
    }
   ]
  },
@@ -841,19 +841,19 @@
  "traction": [
   {
    "title": "Chrisean Speaks From the Hospital — In Her Own Words",
-   "views": 240
+   "views": 200
   },
   {
    "title": "She Lied About Her Age for 9 Months — Judge Made Her Pay $1,298",
-   "views": 190
+   "views": 181
   },
   {
    "title": "The Locker Room Debate — Blaire White",
-   "views": 127
+   "views": 124
   }
  ],
  "updatedBy": "Brain",
- "version": 270,
+ "version": 271,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -874,25 +874,25 @@
   "hoursGap": 2870.0,
   "started": "Oct 23, 2026",
   "subsGained365d": 381,
-  "subsGap": 598,
+  "subsGap": 599,
   "subscriberGoal": 1000,
-  "subscribers": 402,
+  "subscribers": 401,
   "top48h": [
    {
     "title": "Chrisean Speaks From the Hospital — In Her Own Words",
-    "views": 240
+    "views": 200
    },
    {
     "title": "She Lied About Her Age for 9 Months — Judge Made Her Pay $1,298",
-    "views": 190
+    "views": 181
    },
    {
     "title": "The Locker Room Debate — Blaire White",
-    "views": 127
+    "views": 124
    }
   ],
   "views365d": 82518,
-  "viewsLast48h": 1294,
+  "viewsLast48h": 1170,
   "watchHours": 1130.0,
   "watchHoursGoal": 4000
  }
