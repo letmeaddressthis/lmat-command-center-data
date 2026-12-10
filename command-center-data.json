@@ -109,7 +109,7 @@
  "dataDate": "2026-12-09",
  "digest": [
   "Subscribers 401 on YouTube Studio",
-  "1,931 views in the last 48 hours",
+  "1,622 views in the last 48 hours",
   "Facebook Page views 32,332 (28d)",
   "3 Reels scheduled today on Instagram",
   "Tape chapter live Dec 7 at 1 PM"
@@ -124,7 +124,7 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 1217,
+  "followers": 1216,
   "follows28d": 169,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -144,19 +144,19 @@
   "items": [
    {
     "from": "OnlineJobs.ph",
-    "subject": "Masterclass Part 4: How outsourcing gave me time freedom"
+    "subject": "Masterclass Part 5: How I began living the 4 hour work week"
    },
    {
     "from": "Even Realities",
     "subject": "How to Communicate Better When It Matters Most"
    },
    {
-    "from": "Even Realities",
-    "subject": "Developer News - November Recap"
+    "from": "vidIQ",
+    "subject": "You reached 400 subscribers"
    },
    {
-    "from": "Publer",
-    "subject": "Analytics PDF reports for Nov 30, 2026 - Dec 6, 2026"
+    "from": "vidIQ",
+    "subject": "You reached 350 subscribers"
    }
   ]
  },
@@ -241,7 +241,7 @@
  "instagram": {
   "followers": 958,
   "handle": "@letmeaddressthis",
-  "posts": 66
+  "posts": 67
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @showtimelv26 profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -813,7 +813,7 @@
   "followers": 41,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1175,
+  "likes": 1176,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -840,16 +840,20 @@
  ],
  "traction": [
   {
-   "title": "Chrisean Speaks on Bhad Bhabie Fight and Her Upcoming Baby",
-   "views": 452
+   "title": "Chrisean Speaks From the Hospital — In Her Own Words",
+   "views": 352
   },
   {
-   "title": "She Lied To Us About The Whole Incident",
-   "views": 225
+   "title": "She Lied About Her Age for 9 Months — Judge Made Her Pay $1,298",
+   "views": 197
+  },
+  {
+   "title": "She Lied About Her Age — full video on YouTube",
+   "views": 156
   }
  ],
  "updatedBy": "Brain",
- "version": 268,
+ "version": 269,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -875,20 +879,20 @@
   "subscribers": 401,
   "top48h": [
    {
-    "title": "Chrisean Speaks on Bhad Bhabie Fight and Her Upcoming Baby",
-    "views": 452
+    "title": "Chrisean Speaks From the Hospital — In Her Own Words",
+    "views": 352
    },
    {
-    "title": "She Lied To Us About The Whole Incident",
-    "views": 225
+    "title": "She Lied About Her Age for 9 Months — Judge Made Her Pay $1,298",
+    "views": 197
    },
    {
-    "title": "She Lied To Us About The Whole Incident (Dec 5)",
-    "views": 207
+    "title": "She Lied About Her Age — full video on YouTube",
+    "views": 156
    }
   ],
   "views365d": 82518,
-  "viewsLast48h": 1931,
+  "viewsLast48h": 1622,
   "watchHours": 1130.0,
   "watchHoursGoal": 4000
  }
