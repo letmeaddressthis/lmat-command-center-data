@@ -108,11 +108,11 @@
  ],
  "dataDate": "2026-12-09",
  "digest": [
-  "Subscribers 401 on YouTube Studio",
-  "1,622 views in the last 48 hours",
+  "Subscribers 402 on YouTube Studio",
+  "1,294 views in the last 48 hours",
   "Facebook Page views 32,332 (28d)",
   "3 Reels scheduled today on Instagram",
-  "Tape chapter live Dec 7 at 1 PM"
+  "Receipts live Dec 9 on YouTube"
  ],
  "distribution": {
   "facebook": 11,
@@ -124,7 +124,7 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 1216,
+  "followers": 1218,
   "follows28d": 169,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -261,8 +261,8 @@
    "video": "Chrisean & Blueface - Tape Ch."
   },
   {
-   "note": "Delivered Dec 7 - held for Dec 8 1 PM",
-   "stage": "Packaged",
+   "note": "Published Dec 9 live + thumbnail set",
+   "stage": "Done",
    "video": "Chrisean - Receipts & Jason Lee"
   },
   {
@@ -813,7 +813,7 @@
   "followers": 41,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1176,
+  "likes": 1177,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -835,25 +835,25 @@
   },
   {
    "time": "1:00 PM",
-   "title": "Dec 9 long-form not in Studio yet"
+   "title": "Receipts live on YouTube ✅"
   }
  ],
  "traction": [
   {
    "title": "Chrisean Speaks From the Hospital — In Her Own Words",
-   "views": 352
+   "views": 240
   },
   {
    "title": "She Lied About Her Age for 9 Months — Judge Made Her Pay $1,298",
-   "views": 197
+   "views": 190
   },
   {
-   "title": "She Lied About Her Age — full video on YouTube",
-   "views": 156
+   "title": "The Locker Room Debate — Blaire White",
+   "views": 127
   }
  ],
  "updatedBy": "Brain",
- "version": 269,
+ "version": 270,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -874,25 +874,25 @@
   "hoursGap": 2870.0,
   "started": "Oct 23, 2026",
   "subsGained365d": 381,
-  "subsGap": 599,
+  "subsGap": 598,
   "subscriberGoal": 1000,
-  "subscribers": 401,
+  "subscribers": 402,
   "top48h": [
    {
     "title": "Chrisean Speaks From the Hospital — In Her Own Words",
-    "views": 352
+    "views": 240
    },
    {
     "title": "She Lied About Her Age for 9 Months — Judge Made Her Pay $1,298",
-    "views": 197
+    "views": 190
    },
    {
-    "title": "She Lied About Her Age — full video on YouTube",
-    "views": 156
+    "title": "The Locker Room Debate — Blaire White",
+    "views": 127
    }
   ],
   "views365d": 82518,
-  "viewsLast48h": 1622,
+  "viewsLast48h": 1294,
   "watchHours": 1130.0,
   "watchHoursGoal": 4000
  }
