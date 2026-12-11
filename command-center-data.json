@@ -110,10 +110,10 @@
  "dataDate": "2026-12-10",
  "digest": [
   "Subscribers 980 on YouTube Studio",
-  "Watch hours 5,203.5 in last 365 days",
-  "9,466 views in the last 48 hours",
-  "Facebook Page followers 1,701",
-  "Instagram at 69 posts, 958 followers"
+  "Watch hours 5,203.4 in last 365 days",
+  "9,444 views in the last 48 hours",
+  "Facebook Page followers 1,699",
+  "Instagram at 70 posts, 958 followers"
  ],
  "distribution": {
   "facebook": 11,
@@ -125,7 +125,7 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 1701,
+  "followers": 1699,
   "follows28d": 1216,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -236,7 +236,7 @@
  "instagram": {
   "followers": 958,
   "handle": "@letmeaddressthis",
-  "posts": 69
+  "posts": 70
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @showtimelv26 profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -740,56 +740,56 @@
   "youtube": "2026-12-10"
  },
  "stocks": {
-  "asOf": "Thu Dec 10 intraday",
+  "asOf": "Thu Dec 10 close",
   "items": [
    {
-    "catalyst": "Rejected Bausch $7 takeover bid",
-    "change": "+32.32%",
+    "symbol": "VNDA",
     "name": "Vanda Pharmaceuticals",
-    "price": 5.65,
-    "symbol": "VNDA"
+    "price": 5.62,
+    "change": "+31.50%",
+    "catalyst": "Rejected Bausch $7 takeover bid"
    },
    {
-    "catalyst": "Q2 EPS beat $0.46 vs $0.20 est",
-    "change": "+27.17%",
+    "symbol": "FEIM",
     "name": "Frequency Electronics",
-    "price": 77.24,
-    "symbol": "FEIM"
+    "price": 78.63,
+    "change": "+29.45%",
+    "catalyst": "Q2 EPS beat $0.46 vs $0.20 est"
    },
    {
-    "catalyst": "Tesla battery litigation settled",
-    "change": "+22.14%",
+    "symbol": "MATW",
     "name": "Matthews International",
-    "price": 20.61,
-    "symbol": "MATW"
+    "price": 20.68,
+    "change": "+22.58%",
+    "catalyst": "Tesla battery litigation settled"
    },
    {
-    "catalyst": "Texas Instruments deals via WISeKey",
-    "change": "+21.20%",
+    "symbol": "VKTX",
+    "name": "Viking Therapeutics",
+    "price": 40.39,
+    "change": "+15.57%",
+    "catalyst": "Reported AbbVie takeover interest"
+   },
+   {
+    "symbol": "LCID",
+    "name": "Lucid Group",
+    "price": 2.97,
+    "change": "+15.56%",
+    "catalyst": "Gravity GT-S deliveries begin"
+   },
+   {
+    "symbol": "LAES",
     "name": "SEALSQ",
-    "price": 3.71,
-    "symbol": "LAES"
+    "price": 3.39,
+    "change": "+10.78%",
+    "catalyst": "Texas Instruments deals via WISeKey"
    },
    {
-    "catalyst": "Hong Kong R&D Centre opened",
-    "change": "+8.20%",
-    "name": "XPeng",
-    "price": 8.62,
-    "symbol": "XPEV"
-   },
-   {
-    "catalyst": "Broadcom AI outlook lift",
-    "change": "+4.18%",
-    "name": "Celestica",
-    "price": 210.64,
-    "symbol": "CLS"
-   },
-   {
-    "catalyst": "Q4 EPS beat + $20B buyback",
-    "change": "+3.36%",
-    "name": "Broadcom",
-    "price": 327.0,
-    "symbol": "AVGO"
+    "symbol": "SHAZ",
+    "name": "SharonAI Holdings",
+    "price": 25.77,
+    "change": "+7.58%",
+    "catalyst": "Canaccord Buy initiation, $70 target"
    }
   ]
  },
@@ -818,7 +818,7 @@
   "followers": 43,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1214,
+  "likes": 1223,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -850,15 +850,15 @@
   },
   {
    "title": "Blueface's Tapes Backfire — Chrisean Brings Receipts?",
-   "views": 68
+   "views": 80
   },
   {
    "title": "Chrisean Speaks From the Hospital — In Her Own Words",
-   "views": 67
+   "views": 59
   }
  ],
  "updatedBy": "Brain",
- "version": 275,
+ "version": 276,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -876,7 +876,7 @@
   "channel": "Let Me Address This TV",
   "deadline": "Apr 2027 (YouTube projection)",
   "handle": "@letmeaddressthis",
-  "hoursGap": -1203.5,
+  "hoursGap": -1203.4,
   "started": "Oct 23, 2026",
   "subsGained365d": 401,
   "subsGap": 20,
@@ -889,16 +889,16 @@
    },
    {
     "title": "Blueface's Tapes Backfire — Chrisean Brings Receipts?",
-    "views": 68
+    "views": 80
    },
    {
     "title": "Chrisean Speaks From the Hospital — In Her Own Words",
-    "views": 67
+    "views": 59
    }
   ],
-  "views365d": 91666,
-  "viewsLast48h": 9466,
-  "watchHours": 5203.5,
+  "views365d": 91645,
+  "viewsLast48h": 9444,
+  "watchHours": 5203.4,
   "watchHoursGoal": 4000
  }
 }
