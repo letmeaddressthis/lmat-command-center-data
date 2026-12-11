@@ -112,7 +112,7 @@
   "Subscribers 1,026 on YouTube Studio",
   "Watch hours 5,203.4 in last 365 days",
   "8,223 views in the last 48 hours",
-  "Facebook Page followers 2,197",
+  "Facebook Page followers 2,161",
   "Instagram at 70 posts, 958 followers"
  ],
  "distribution": {
@@ -125,7 +125,7 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 2197,
+  "followers": 2161,
   "follows28d": 1714,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -143,20 +143,20 @@
  "gmail": {
   "items": [
    {
+    "from": "YouTube",
+    "subject": "Video is blocked: Two Men Tested, Neither Is the Father — DNA CHECKED Her"
+   },
+   {
+    "from": "Expedia.com",
+    "subject": "Suitcase ready? 2027’s trending destinations are in"
+   },
+   {
+    "from": "Fiverr",
+    "subject": "You’ve got new messages from Sana Fatima"
+   },
+   {
     "from": "Fiverr",
     "subject": "Great news: Your order is ready"
-   },
-   {
-    "from": "vidIQ",
-    "subject": "You reached 1,000 subscribers"
-   },
-   {
-    "from": "Reddit",
-    "subject": "\"YPP application got rejected\""
-   },
-   {
-    "from": "vidIQ",
-    "subject": "YouTube changed how your titles look on mobile"
    }
   ],
   "unreadCount": 201
@@ -858,7 +858,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 279,
+ "version": 280,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -868,9 +868,9 @@
  ],
  "x": {
   "followers": 12,
-  "following": 28,
+  "following": 29,
   "handle": "ShowtimeLV26",
-  "posts": 41
+  "posts": 46
  },
  "youtube": {
   "channel": "Let Me Address This TV",
