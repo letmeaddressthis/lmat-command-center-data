@@ -49,7 +49,7 @@
   }
  ],
  "calendar": {
-  "date": "Thu Dec 10, 2026",
+  "date": "Fri Dec 11, 2026",
   "items": [
    {
     "time": "10:00 AM",
@@ -107,12 +107,12 @@
    "label": "Publer renewal"
   }
  ],
- "dataDate": "2026-12-10",
+ "dataDate": "2026-12-11",
  "digest": [
-  "Subscribers 980 on YouTube Studio",
+  "Subscribers 1,026 on YouTube Studio",
   "Watch hours 5,203.4 in last 365 days",
-  "9,384 views in the last 48 hours",
-  "Facebook Page followers 1,703",
+  "8,223 views in the last 48 hours",
+  "Facebook Page followers 2,197",
   "Instagram at 70 posts, 958 followers"
  ],
  "distribution": {
@@ -125,8 +125,8 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 1703,
-  "follows28d": 1216,
+  "followers": 2197,
+  "follows28d": 1714,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
   "page": "Let Me Address This TV",
@@ -138,28 +138,28 @@
   },
   "reelsShare": "99.9%",
   "threeSecondViews": 7600,
-  "views28d": 32489
+  "views28d": 31851
  },
  "gmail": {
-  "unreadCount": 201,
   "items": [
    {
-    "from": "Even Realities",
-    "subject": "Inside the Major AI Update for Even G2"
+    "from": "Fiverr",
+    "subject": "Great news: Your order is ready"
    },
    {
     "from": "vidIQ",
-    "subject": "You reached 900 subscribers"
+    "subject": "You reached 1,000 subscribers"
    },
    {
-    "from": "Fiverr",
-    "subject": "Great news! A custom offer, just for you"
+    "from": "Reddit",
+    "subject": "\"YPP application got rejected\""
    },
    {
-    "from": "Fiverr",
-    "subject": "You’ve got new messages from Sana Fatima"
+    "from": "vidIQ",
+    "subject": "YouTube changed how your titles look on mobile"
    }
-  ]
+  ],
+  "unreadCount": 201
  },
  "heatSeek": [
   {
@@ -200,22 +200,22 @@
   }
  ],
  "ideas": {
-  "asOf": "Dec 10, 2026",
+  "asOf": "Dec 11, 2026",
   "items": [
    {
     "source": "BETNetworks",
-    "title": "Adam22 Chrisean Rock Smash or Pass answer",
-    "views": "256K"
+    "title": "Iyanla Vanzant EXPOSES Truth About Healing & Oprah",
+    "views": "612K"
    },
    {
-    "source": "Native Land Pod",
-    "title": "A Message For Judge Judy",
-    "views": "120K"
+    "source": "RealLyfe Productions",
+    "title": "Devin Brown Plea Deal & Yella Beezy",
+    "views": "205K"
    },
    {
-    "source": "Only Black Kids In The Class",
-    "title": "Shaming his job while the iron is missing",
-    "views": "818K"
+    "source": "Egypt and Mike TV",
+    "title": "Rasheeda Frost Finds Out About Infidelity Live",
+    "views": "197K"
    }
   ],
   "keywords": [
@@ -732,64 +732,64 @@
   }
  ],
  "statsAsOf": {
-  "facebook": "2026-12-10",
-  "instagram": "2026-12-10",
-  "personal": "2026-12-10",
-  "tiktok": "2026-12-10",
-  "x": "2026-12-07",
-  "youtube": "2026-12-10"
+  "facebook": "2026-12-11",
+  "instagram": "2026-12-11",
+  "personal": "2026-12-11",
+  "tiktok": "2026-12-11",
+  "x": "2026-12-11",
+  "youtube": "2026-12-11"
  },
  "stocks": {
-  "asOf": "Thu Dec 10 close",
+  "asOf": "Fri Dec 11 intraday",
   "items": [
    {
-    "symbol": "VNDA",
-    "name": "Vanda Pharmaceuticals",
-    "price": 5.62,
-    "change": "+31.50%",
-    "catalyst": "Rejected Bausch $7 takeover bid"
+    "catalyst": "Q1 EPS beat + guidance raise",
+    "change": "+44.01%",
+    "name": "Stitch Fix",
+    "price": 3.2,
+    "symbol": "SFIX"
    },
    {
-    "symbol": "FEIM",
-    "name": "Frequency Electronics",
-    "price": 78.63,
-    "change": "+29.45%",
-    "catalyst": "Q2 EPS beat $0.46 vs $0.20 est"
+    "catalyst": "Oil slide lifts airlines",
+    "change": "+16.27%",
+    "name": "Frontier Group",
+    "price": 9.36,
+    "symbol": "ULCC"
    },
    {
-    "symbol": "MATW",
-    "name": "Matthews International",
-    "price": 20.68,
-    "change": "+22.58%",
-    "catalyst": "Tesla battery litigation settled"
+    "catalyst": "Oil slide lifts airlines",
+    "change": "+14.99%",
+    "name": "JetBlue Airways",
+    "price": 3.68,
+    "symbol": "JBLU"
    },
    {
-    "symbol": "VKTX",
-    "name": "Viking Therapeutics",
-    "price": 40.39,
-    "change": "+15.57%",
-    "catalyst": "Reported AbbVie takeover interest"
+    "catalyst": "Oil slide lifts airlines",
+    "change": "+12.66%",
+    "name": "Alaska Air Group",
+    "price": 39.5,
+    "symbol": "ALK"
    },
    {
-    "symbol": "LCID",
-    "name": "Lucid Group",
-    "price": 2.97,
-    "change": "+15.56%",
-    "catalyst": "Gravity GT-S deliveries begin"
+    "catalyst": "Oil slide lifts airlines",
+    "change": "+10.20%",
+    "name": "United Airlines",
+    "price": 112.57,
+    "symbol": "UAL"
    },
    {
-    "symbol": "LAES",
-    "name": "SEALSQ",
-    "price": 3.39,
-    "change": "+10.78%",
-    "catalyst": "Texas Instruments deals via WISeKey"
+    "catalyst": "First-ever cash dividend approved",
+    "change": "+7.88%",
+    "name": "Baidu",
+    "price": 66.42,
+    "symbol": "BIDU"
    },
    {
-    "symbol": "SHAZ",
-    "name": "SharonAI Holdings",
-    "price": 25.77,
-    "change": "+7.58%",
-    "catalyst": "Canaccord Buy initiation, $70 target"
+    "catalyst": "FDA extends Relacorilant review",
+    "change": "+7.52%",
+    "name": "Corcept Therapeutics",
+    "price": 74.24,
+    "symbol": "CORT"
    }
   ]
  },
@@ -818,7 +818,7 @@
   "followers": 43,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1239,
+  "likes": 1247,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -840,25 +840,25 @@
   },
   {
    "time": "Now",
-   "title": "Subs 980 - 20 to 1,000"
+   "title": "Subs 1,026 - 1,000 goal hit"
   }
  ],
  "traction": [
   {
-   "title": "She Lied About Her Age for 9 Months — Judge Made Her Pay $1,298",
-   "views": 8900
+   "title": "She Lied... Then Got Caught In 4K | Let Me Address This TV",
+   "views": 7700
   },
   {
-   "title": "Blueface's Tapes Backfire — Chrisean Brings Receipts?",
-   "views": 104
+   "title": "Blueface's Tapes Backfire: His Own Words EXPOSED | LMAT",
+   "views": 150
   },
   {
-   "title": "Blueface Drops His Own Tapes — Her Story Falls Apart?",
-   "views": 53
+   "title": "Blueface Drops His Own Tapes While Chrisean Stays Quiet",
+   "views": 49
   }
  ],
  "updatedBy": "Brain",
- "version": 278,
+ "version": 279,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -870,7 +870,7 @@
   "followers": 12,
   "following": 28,
   "handle": "ShowtimeLV26",
-  "posts": 29
+  "posts": 41
  },
  "youtube": {
   "channel": "Let Me Address This TV",
@@ -878,26 +878,26 @@
   "handle": "@letmeaddressthis",
   "hoursGap": -1203.4,
   "started": "Oct 23, 2026",
-  "subsGained365d": 401,
-  "subsGap": 20,
+  "subsGained365d": 980,
+  "subsGap": -26,
   "subscriberGoal": 1000,
-  "subscribers": 980,
+  "subscribers": 1026,
   "top48h": [
    {
-    "title": "She Lied About Her Age for 9 Months — Judge Made Her Pay $1,298",
-    "views": 8900
+    "title": "She Lied... Then Got Caught In 4K | Let Me Address This TV",
+    "views": 7700
    },
    {
-    "title": "Blueface's Tapes Backfire — Chrisean Brings Receipts?",
-    "views": 104
+    "title": "Blueface's Tapes Backfire: His Own Words EXPOSED | LMAT",
+    "views": 150
    },
    {
-    "title": "Blueface Drops His Own Tapes — Her Story Falls Apart?",
-    "views": 53
+    "title": "Blueface Drops His Own Tapes While Chrisean Stays Quiet",
+    "views": 49
    }
   ],
-  "views365d": 91645,
-  "viewsLast48h": 9384,
+  "views365d": 91800,
+  "viewsLast48h": 8223,
   "watchHours": 5203.4,
   "watchHoursGoal": 4000
  }
