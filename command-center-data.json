@@ -111,9 +111,9 @@
  "digest": [
   "Subscribers 980 on YouTube Studio",
   "Watch hours 5,203.5 in last 365 days",
-  "9,561 views in the last 48 hours",
-  "Facebook Page followers 1,717",
-  "Instagram at 68 posts, 958 followers"
+  "9,466 views in the last 48 hours",
+  "Facebook Page followers 1,701",
+  "Instagram at 69 posts, 958 followers"
  ],
  "distribution": {
   "facebook": 11,
@@ -125,7 +125,7 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 1717,
+  "followers": 1701,
   "follows28d": 1216,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -203,19 +203,19 @@
   "asOf": "Dec 10, 2026",
   "items": [
    {
-    "source": "Native Land Pod",
-    "title": "A Message For Judge Judy",
-    "views": "120K"
+    "source": "Nolimitzor_X",
+    "title": "Blueface admits Chrisean Rock was right about him",
+    "views": "115K"
    },
    {
-    "source": "BETNetworks",
-    "title": "Adam22's Chrisean Rock Smash or Pass answer",
-    "views": "256K"
+    "source": "Anton Daniels",
+    "title": "Chrisean Rock recorded saying Blueface is gay",
+    "views": "89K"
    },
    {
-    "source": "Only Black Kids In The Class",
-    "title": "Shaming his job while the iron is missing 😂",
-    "views": "818K"
+    "source": "Chrisean Family",
+    "title": "Chrisean Jr is such a lovely baby",
+    "views": "44K"
    }
   ],
   "keywords": [
@@ -236,7 +236,7 @@
  "instagram": {
   "followers": 958,
   "handle": "@letmeaddressthis",
-  "posts": 68
+  "posts": 69
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @showtimelv26 profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -818,7 +818,7 @@
   "followers": 43,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1193,
+  "likes": 1214,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -849,16 +849,16 @@
    "views": 8900
   },
   {
-   "title": "She Lied About Her Age for 9 Months — Judge Made Her Pay $1,298",
-   "views": 111
+   "title": "Blueface's Tapes Backfire — Chrisean Brings Receipts?",
+   "views": 68
   },
   {
    "title": "Chrisean Speaks From the Hospital — In Her Own Words",
-   "views": 81
+   "views": 67
   }
  ],
  "updatedBy": "Brain",
- "version": 274,
+ "version": 275,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -888,16 +888,16 @@
     "views": 8900
    },
    {
-    "title": "She Lied About Her Age for 9 Months — Judge Made Her Pay $1,298",
-    "views": 111
+    "title": "Blueface's Tapes Backfire — Chrisean Brings Receipts?",
+    "views": 68
    },
    {
     "title": "Chrisean Speaks From the Hospital — In Her Own Words",
-    "views": 81
+    "views": 67
    }
   ],
   "views365d": 91666,
-  "viewsLast48h": 9561,
+  "viewsLast48h": 9466,
   "watchHours": 5203.5,
   "watchHoursGoal": 4000
  }
