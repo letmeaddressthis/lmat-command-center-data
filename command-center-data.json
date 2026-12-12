@@ -109,11 +109,11 @@
  ],
  "dataDate": "2026-12-11",
  "digest": [
-  "Subscribers 1,026 on YouTube Studio",
-  "Watch hours 5,203.4 in last 365 days",
-  "8,223 views in the last 48 hours",
-  "Facebook Page followers 2,169",
-  "Instagram at 72 posts, 958 followers"
+  "Subscribers 1,021 on YouTube Studio",
+  "Watch hours 5,213.9 in last 365 days",
+  "437 views in the last 48 hours",
+  "Facebook Page followers 2,171",
+  "Instagram at 73 posts, 958 followers"
  ],
  "distribution": {
   "facebook": 11,
@@ -125,7 +125,7 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 2169,
+  "followers": 2171,
   "follows28d": 1714,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -143,6 +143,10 @@
  "gmail": {
   "items": [
    {
+    "from": "John Jonas",
+    "subject": "Masterclass Part 6: Can a VA really do that?"
+   },
+   {
     "from": "Fiverr",
     "subject": "Privately rate your recent order"
    },
@@ -153,10 +157,6 @@
    {
     "from": "YouTube",
     "subject": "Video is blocked: Two Men Tested, Neither Is the Father — DNA CHECKED Her"
-   },
-   {
-    "from": "Expedia.com",
-    "subject": "Suitcase ready? 2027’s trending destinations are in"
    }
   ],
   "unreadCount": 201
@@ -203,19 +203,19 @@
   "asOf": "Dec 11, 2026",
   "items": [
    {
+    "source": "Native Land Pod",
+    "title": "A Message For Judge Judy",
+    "views": "120K"
+   },
+   {
     "source": "BETNetworks",
-    "title": "Iyanla Vanzant EXPOSES Truth About Healing & Oprah",
-    "views": "612K"
+    "title": "Adam22's Chrisean Rock Smash or Pass answer",
+    "views": "256K"
    },
    {
-    "source": "RealLyfe Productions",
-    "title": "Devin Brown Plea Deal & Yella Beezy",
-    "views": "205K"
-   },
-   {
-    "source": "Egypt and Mike TV",
-    "title": "Rasheeda Frost Finds Out About Infidelity Live",
-    "views": "197K"
+    "source": "Only Black Kids In The Class",
+    "title": "Shaming his job while the iron is missing",
+    "views": "819K"
    }
   ],
   "keywords": [
@@ -236,7 +236,7 @@
  "instagram": {
   "followers": 958,
   "handle": "@letmeaddressthis",
-  "posts": 72
+  "posts": 73
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @showtimelv26 profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -820,10 +820,10 @@
  },
  "tiktok": {
   "comments": 115,
-  "followers": 43,
+  "followers": 45,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1247,
+  "likes": 1278,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -845,25 +845,25 @@
   },
   {
    "time": "Now",
-   "title": "Subs 1,026 - 1,000 goal hit"
+   "title": "Subs 1,021 - 1,000 goal hit"
   }
  ],
  "traction": [
   {
-   "title": "She Lied... Then Got Caught In 4K | Let Me Address This TV",
-   "views": 7700
+   "title": "Blueface's Tapes Backfire — Chrisean Brings Receipts?",
+   "views": 213
   },
   {
-   "title": "Blueface's Tapes Backfire: His Own Words EXPOSED | LMAT",
-   "views": 150
+   "title": "Blueface Drops His Own Tapes — Her Story Falls Apart?",
+   "views": 38
   },
   {
-   "title": "Blueface Drops His Own Tapes While Chrisean Stays Quiet",
-   "views": 49
+   "title": "She Was Pregnant When She Got Married — Judge Judy",
+   "views": 17
   }
  ],
  "updatedBy": "Brain",
- "version": 282,
+ "version": 283,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -881,29 +881,29 @@
   "channel": "Let Me Address This TV",
   "deadline": "Apr 2027 (YouTube projection)",
   "handle": "@letmeaddressthis",
-  "hoursGap": -1203.4,
+  "hoursGap": -1213.9,
   "started": "Oct 23, 2026",
   "subsGained365d": 980,
-  "subsGap": -26,
+  "subsGap": -21,
   "subscriberGoal": 1000,
-  "subscribers": 1026,
+  "subscribers": 1021,
   "top48h": [
    {
-    "title": "She Lied... Then Got Caught In 4K | Let Me Address This TV",
-    "views": 7700
+    "title": "Blueface's Tapes Backfire — Chrisean Brings Receipts?",
+    "views": 213
    },
    {
-    "title": "Blueface's Tapes Backfire: His Own Words EXPOSED | LMAT",
-    "views": 150
+    "title": "Blueface Drops His Own Tapes — Her Story Falls Apart?",
+    "views": 38
    },
    {
-    "title": "Blueface Drops His Own Tapes While Chrisean Stays Quiet",
-    "views": 49
+    "title": "She Was Pregnant When She Got Married — Judge Judy",
+    "views": 17
    }
   ],
-  "views365d": 91800,
-  "viewsLast48h": 8223,
-  "watchHours": 5203.4,
+  "views365d": 91856,
+  "viewsLast48h": 437,
+  "watchHours": 5213.9,
   "watchHoursGoal": 4000
  }
 }
