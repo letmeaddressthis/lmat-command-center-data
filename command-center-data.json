@@ -111,8 +111,8 @@
  "digest": [
   "Subscribers 1,021 on YouTube Studio",
   "Watch hours 5,213.9 in last 365 days",
-  "437 views in the last 48 hours",
-  "Facebook Page followers 2,171",
+  "429 views in the last 48 hours",
+  "Facebook Page followers 2,172",
   "Instagram at 73 posts, 958 followers"
  ],
  "distribution": {
@@ -125,7 +125,7 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 2171,
+  "followers": 2172,
   "follows28d": 1714,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -147,16 +147,16 @@
     "subject": "Masterclass Part 6: Can a VA really do that?"
    },
    {
+    "from": "Reddit",
+    "subject": "\"HOW TO PROMOTE MY NEW CHANNEL\""
+   },
+   {
     "from": "Fiverr",
     "subject": "Privately rate your recent order"
    },
    {
     "from": "YouTube",
     "subject": "Your dispute has been submitted"
-   },
-   {
-    "from": "YouTube",
-    "subject": "Video is blocked: Two Men Tested, Neither Is the Father — DNA CHECKED Her"
    }
   ],
   "unreadCount": 201
@@ -823,7 +823,7 @@
   "followers": 45,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1278,
+  "likes": 1281,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -851,19 +851,19 @@
  "traction": [
   {
    "title": "Blueface's Tapes Backfire — Chrisean Brings Receipts?",
-   "views": 213
+   "views": 210
   },
   {
    "title": "Blueface Drops His Own Tapes — Her Story Falls Apart?",
-   "views": 38
+   "views": 33
   },
   {
-   "title": "She Was Pregnant When She Got Married — Judge Judy",
-   "views": 17
+   "title": "Chrisean Speaks From the Hospital — In Her Own Words",
+   "views": 16
   }
  ],
  "updatedBy": "Brain",
- "version": 283,
+ "version": 284,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -890,19 +890,19 @@
   "top48h": [
    {
     "title": "Blueface's Tapes Backfire — Chrisean Brings Receipts?",
-    "views": 213
+    "views": 210
    },
    {
     "title": "Blueface Drops His Own Tapes — Her Story Falls Apart?",
-    "views": 38
+    "views": 33
    },
    {
-    "title": "She Was Pregnant When She Got Married — Judge Judy",
-    "views": 17
+    "title": "Chrisean Speaks From the Hospital — In Her Own Words",
+    "views": 16
    }
   ],
   "views365d": 91856,
-  "viewsLast48h": 437,
+  "viewsLast48h": 429,
   "watchHours": 5213.9,
   "watchHoursGoal": 4000
  }
