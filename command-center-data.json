@@ -111,8 +111,8 @@
  "digest": [
   "Subscribers 1,020 on YouTube Studio",
   "Watch hours 5,222.1 in last 365 days",
-  "624 views in the last 48 hours",
-  "Facebook Page followers 2,148",
+  "798 views in the last 48 hours",
+  "Facebook Page followers 2,149",
   "Instagram at 76 posts, 958 followers"
  ],
  "distribution": {
@@ -125,7 +125,7 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 2148,
+  "followers": 2149,
   "follows28d": 1714,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -151,12 +151,12 @@
     "subject": "Cursor is now Grok Build"
    },
    {
-    "from": "Fiverr",
-    "subject": "Privately rate your recent order"
+    "from": "Reddit",
+    "subject": "\"Zero views for over a week\""
    },
    {
     "from": "Fiverr",
-    "subject": "You’ve got new messages from Sana Fatima"
+    "subject": "Privately rate your recent order"
    }
   ],
   "unreadCount": 201
@@ -203,19 +203,19 @@
   "asOf": "Dec 12, 2026",
   "items": [
    {
-    "source": "House of Highlights",
-    "title": "Aquaman TROLLING his old teammate",
-    "views": "4.2M"
+    "source": "BETNetworks",
+    "title": "Iyanla Vanzant EXPOSES Black Men & Love",
+    "views": "614K"
    },
    {
-    "source": "NFL",
-    "title": "got two feet down",
-    "views": "3.4M"
+    "source": "Egypt and Mike TV",
+    "title": "Rasheeda Frost Finds Out Infidelity Live",
+    "views": "197K"
    },
    {
-    "source": "Dr Ethan Kellum",
-    "title": "Rating more shoes on the court 5v5",
-    "views": "7.1M"
+    "source": "RealLyfe Productions",
+    "title": "What Devin Brown 10yr Plea Deal Means",
+    "views": "206K"
    }
   ],
   "keywords": [
@@ -823,7 +823,7 @@
   "followers": 46,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1295,
+  "likes": 1298,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -850,20 +850,20 @@
  ],
  "traction": [
   {
-   "title": "Alyssa Thomas’ EJECTION CHANGED EVERYTHING! 🤯🔥",
-   "views": 251
+   "title": "I'm His Wife Cuz We Live Together — The Panel Said \"No, You're Not\"",
+   "views": 391
   },
   {
-   "title": "The NBA’s Next Superstar Is a WOMAN?! 🔥",
-   "views": 156
+   "title": "Blueface's Tapes Backfire — Chrisean Brings Receipts?",
+   "views": 148
   },
   {
-   "title": "Caitlin Clark Got the BEST of Flau’jae Johnson 😱🔥",
-   "views": 27
+   "title": "\"Do You Want Guidance or Do You Want Resources?\" — The Stepdad Debate",
+   "views": 61
   }
  ],
  "updatedBy": "Brain",
- "version": 290,
+ "version": 291,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -889,20 +889,20 @@
   "subscribers": 1020,
   "top48h": [
    {
-    "title": "Alyssa Thomas’ EJECTION CHANGED EVERYTHING! 🤯🔥",
-    "views": 251
+    "title": "I'm His Wife Cuz We Live Together — The Panel Said \"No, You're Not\"",
+    "views": 391
    },
    {
-    "title": "The NBA’s Next Superstar Is a WOMAN?! 🔥",
-    "views": 156
+    "title": "Blueface's Tapes Backfire — Chrisean Brings Receipts?",
+    "views": 148
    },
    {
-    "title": "Caitlin Clark Got the BEST of Flau’jae Johnson 😱🔥",
-    "views": 27
+    "title": "\"Do You Want Guidance or Do You Want Resources?\" — The Stepdad Debate",
+    "views": 61
    }
   ],
   "views365d": 92038,
-  "viewsLast48h": 624,
+  "viewsLast48h": 798,
   "watchHours": 5222.1,
   "watchHoursGoal": 4000
  }
