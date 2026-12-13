@@ -110,10 +110,10 @@
  "dataDate": "2026-12-13",
  "digest": [
   "Subscribers 1,021 on YouTube Studio",
-  "Watch hours 5,230.5 in last 365 days",
-  "2,155 views in the last 48 hours",
-  "Facebook Page followers 2,138",
-  "Instagram at 76 posts, 958 followers"
+  "Qualified watch hours 748 (Earn, Dec 8)",
+  "2,184 views in the last 48 hours",
+  "Facebook Page followers 2,069",
+  "Instagram at 77 posts, 959 followers"
  ],
  "distribution": {
   "facebook": 11,
@@ -125,7 +125,7 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 2138,
+  "followers": 2069,
   "follows28d": 1714,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -203,19 +203,19 @@
   "asOf": "Dec 13, 2026",
   "items": [
    {
-    "source": "Shannon Sharpe",
-    "title": "Shannon Sharpe Calls Out Katt Williams & Diddy Doc",
-    "views": "1.5M"
+    "source": "BETNetworks",
+    "title": "Adam22's Exes Are Beefing On 'Bad Girls Club'",
+    "views": "256K"
    },
    {
-    "source": "VLADTV",
-    "title": "50 Cent Exposes Diddy: Netflix Doc Details",
-    "views": "2.7M"
+    "source": "Only Black Kids",
+    "title": "Shaming The Only Black Kids In Class",
+    "views": "819K"
    },
    {
-    "source": "Netflix",
-    "title": "Diddy & 50 Cent Feud Explained — Netflix",
-    "views": "2.1M"
+    "source": "Native Land Pod",
+    "title": "A Message For Judge Judy",
+    "views": "120K"
    }
   ],
   "keywords": [
@@ -234,9 +234,9 @@
   ]
  },
  "instagram": {
-  "followers": 958,
+  "followers": 959,
   "handle": "@letmeaddressthis",
-  "posts": 76
+  "posts": 77
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @showtimelv26 profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -823,7 +823,7 @@
   "followers": 46,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1306,
+  "likes": 1308,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -850,20 +850,20 @@
  ],
  "traction": [
   {
-   "title": "Do You Want What You Asked For? 🤔 #LetMeAddressThis #RelationshipTalk #BlackLove",
-   "views": 1001
+   "title": "Do You Want Guidance or Do You Want Resources? — The Stepdad Debate",
+   "views": 1013
   },
   {
-   "title": "I'm His Wife… But He Said He's 'Technically Single' 😳 | LMAT",
-   "views": 849
+   "title": "I'm His Wife Cuz We Live Together — The Panel Said “No, You're Not”",
+   "views": 903
   },
   {
-   "title": "Blueface, The Interview… & The Energy Was OFF 😳 | LMAT Reaction",
-   "views": 103
+   "title": "Blueface's Tapes Backfire — Chrisean Brings Receipts?",
+   "views": 65
   }
  ],
- "updatedBy": "Brain",
- "version": 292,
+ "updatedBy": "Brain 293",
+ "version": 293,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
@@ -881,29 +881,31 @@
   "channel": "Let Me Address This TV",
   "deadline": "Apr 2027 (YouTube projection)",
   "handle": "@letmeaddressthis",
-  "hoursGap": -1230.5,
+  "hoursGap": 3252,
   "started": "Oct 23, 2026",
   "subsGained365d": 980,
-  "subsGap": -21,
+  "subsGap": 0,
   "subscriberGoal": 1000,
   "subscribers": 1021,
   "top48h": [
    {
-    "title": "Do You Want What You Asked For? 🤔 #LetMeAddressThis #RelationshipTalk #BlackLove",
-    "views": 1001
+    "title": "Do You Want Guidance or Do You Want Resources? — The Stepdad Debate",
+    "views": 1013
    },
    {
-    "title": "I'm His Wife… But He Said He's 'Technically Single' 😳 | LMAT",
-    "views": 849
+    "title": "I'm His Wife Cuz We Live Together — The Panel Said “No, You're Not”",
+    "views": 903
    },
    {
-    "title": "Blueface, The Interview… & The Energy Was OFF 😳 | LMAT Reaction",
-    "views": 103
+    "title": "Blueface's Tapes Backfire — Chrisean Brings Receipts?",
+    "views": 65
    }
   ],
-  "views365d": 92783,
-  "viewsLast48h": 2155,
-  "watchHours": 5230.5,
-  "watchHoursGoal": 4000
+  "views365d": 92735,
+  "viewsLast48h": 2184,
+  "watchHours": 748,
+  "watchHoursGoal": 4000,
+  "displayWatchHours365": 5230.5,
+  "qualifiedHoursAsOf": "2026-12-08"
  }
 }
