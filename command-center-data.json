@@ -56,19 +56,19 @@
   "date": "Mon Dec 14, 2026",
   "items": [
    {
-    "time": "9:00 AM",
-    "title": "IG/X staging session with King"
-   },
-   {
     "time": "10:00 AM",
     "title": "LMAT Shoot: Video 1 + Video 2 (office)"
    },
    {
-    "time": "1:00 PM",
-    "title": "Husband Wants Half live - King's upload"
+    "time": "11:00 AM",
+    "title": "Profile share ⏸ paused"
+   },
+   {
+    "time": "7:00 PM",
+    "title": "LMAT Home: Descript edit + YouTube upload"
    }
   ],
-  "tomorrow": "Jaline payday $125 + capacity/pay decision"
+  "tomorrow": "LMAT Shoot: Video 1 + Video 2 (office)"
  },
  "checklist": [
   "## KING",
@@ -113,7 +113,7 @@
   "Partner Program APPLIED Dec 14",
   "Step 2 AdSense in review at Google",
   "Subscribers 1,021 - goal met",
-  "Views 8,512, watch 1,029 hrs (28d)",
+  "Views 43,649, watch 4,649 hrs (28d)",
   "FB Page: facebook.com/LetMeAddressThis",
   "FB Content Monetization: waitlisted",
   "TikTok is now @letmeaddressthis",
@@ -130,7 +130,7 @@
  "facebook": {
   "contentMonetization": "Invite-only - Page is on the waitlist",
   "engagement": 170,
-  "followers": 2072,
+  "followers": 2071,
   "follows28d": 1714,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -147,28 +147,28 @@
   "threeSecondViews": 7600,
   "url": "facebook.com/LetMeAddressThis",
   "username": "LetMeAddressThis",
-  "views28d": 30410
+  "views28d": 29258
  },
  "gmail": {
+  "unreadCount": 201,
   "items": [
    {
     "from": "OnlineJobs.ph",
-    "subject": "Masterclass #7: How to help an OFS build your business for you"
+    "subject": "Reactivate Your Job Post Now"
    },
    {
-    "from": "Reddit",
-    "subject": "\"My videos got stopped.. getting views..\""
+    "from": "Publer",
+    "subject": "Analytics PDF reports for Dec 7, 2026 - Dec 13, 2026"
    },
    {
     "from": "Fiverr",
     "subject": "You’ve got new messages from Muhammad Arif"
    },
    {
-    "from": "Reddit",
-    "subject": "\"Zero views for over a week\""
+    "from": "Fiverr",
+    "subject": "You’ve got new messages from Muhammad Arif"
    }
-  ],
-  "unreadCount": 201
+  ]
  },
  "heatSeek": [
   {
@@ -759,56 +759,56 @@
   "youtube": "2026-12-14"
  },
  "stocks": {
-  "asOf": "Fri Dec 11 close",
+  "asOf": "Mon Dec 14 intraday",
   "items": [
    {
-    "catalyst": "Q1 EPS beat + guidance raise",
-    "change": "+55.41%",
-    "name": "Stitch Fix",
-    "price": 3.45,
-    "symbol": "SFIX"
+    "symbol": "ORKA",
+    "name": "Oruka Therapeutics",
+    "price": 111.22,
+    "change": "+18.23%",
+    "catalyst": "Phase 2a psoriasis Week-52 data"
    },
    {
-    "catalyst": "Oppenheimer keeps Outperform",
-    "change": "+27.36%",
-    "name": "Alumis",
-    "price": 4.19,
-    "symbol": "ALMS"
+    "symbol": "LAES",
+    "name": "SEALSQ Corp",
+    "price": 3.91,
+    "change": "+15.88%",
+    "catalyst": "6-K current report filed"
    },
    {
-    "catalyst": "Oil slide lifts airlines",
-    "change": "+14.69%",
-    "name": "JetBlue Airways",
-    "price": 3.67,
-    "symbol": "JBLU"
+    "symbol": "IQMX",
+    "name": "IQM Quantum Computers",
+    "price": 10.83,
+    "change": "+15.71%",
+    "catalyst": "6-K current report filed"
    },
    {
-    "catalyst": "Citi target raised to $12, Buy",
-    "change": "+14.07%",
-    "name": "Agility Robotics",
-    "price": 10.42,
-    "symbol": "AGLT"
+    "symbol": "SKYD",
+    "name": "Skydance Corporation",
+    "price": 7.84,
+    "change": "+10.98%",
+    "catalyst": "Director insider buy $11M"
    },
    {
-    "catalyst": "Oil slide lifts airlines",
-    "change": "+13.91%",
-    "name": "Frontier Group",
-    "price": 9.17,
-    "symbol": "ULCC"
+    "symbol": "XNDU",
+    "name": "Xanadu Quantum Technologies",
+    "price": 2.66,
+    "change": "+8.59%",
+    "catalyst": "6-K current report filed"
    },
    {
-    "catalyst": "Oil slide lifts airlines",
-    "change": "+11.49%",
-    "name": "Alaska Air Group",
-    "price": 39.09,
-    "symbol": "ALK"
+    "symbol": "LSCC",
+    "name": "Lattice Semiconductor",
+    "price": 160.72,
+    "change": "+7.84%",
+    "catalyst": "BofA upgrade to Neutral, PT $158"
    },
    {
-    "catalyst": "HSBC upgrade to Buy",
-    "change": "+11.00%",
-    "name": "Volaris",
-    "price": 8.58,
-    "symbol": "VLRS"
+    "symbol": "ANRO",
+    "name": "Alto Neuroscience",
+    "price": 31.9,
+    "change": "+7.64%",
+    "catalyst": "Stifel PT raised to $48, Buy"
    }
   ]
  },
@@ -837,7 +837,7 @@
   "followers": 47,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1355,
+  "likes": 1356,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -864,20 +864,20 @@
  ],
  "traction": [
   {
-   "title": "Stepdad Said ‘I Don’t Like You’ to His Wife’s Son 😳💔",
-   "views": 1024
+   "title": "\"Do You Want Guidance or Do You Want Resources?\" — The Stepdad Debate",
+   "views": 1051
   },
   {
-   "title": "Wife Told Her Husband ‘I Don’t Like Your Son’ 😳💔",
-   "views": 960
+   "title": "\"I'm His Wife Cuz We Live Together\" — The Panel Said \"No, You're Not\"",
+   "views": 868
   },
   {
-   "title": "Blueface Said His Son Is Gay… His Response Shocked Everyone 😳",
-   "views": 38
+   "title": "Blueface's Tapes Backfire — Chrisean Brings Receipts?",
+   "views": 23
   }
  ],
  "updatedBy": "Brain",
- "version": 298,
+ "version": 299,
  "waiting": [
   "King's upload click: Husband 1 PM slot",
   "X handle pick: LetMeAddressTV or keep ShowtimeLV26",
@@ -906,23 +906,23 @@
   "subscribers": 1021,
   "top48h": [
    {
-    "title": "Stepdad Said ‘I Don’t Like You’ to His Wife’s Son 😳💔",
-    "views": 1024
+    "title": "\"Do You Want Guidance or Do You Want Resources?\" — The Stepdad Debate",
+    "views": 1051
    },
    {
-    "title": "Wife Told Her Husband ‘I Don’t Like Your Son’ 😳💔",
-    "views": 960
+    "title": "\"I'm His Wife Cuz We Live Together\" — The Panel Said \"No, You're Not\"",
+    "views": 868
    },
    {
-    "title": "Blueface Said His Son Is Gay… His Response Shocked Everyone 😳",
-    "views": 38
+    "title": "Blueface's Tapes Backfire — Chrisean Brings Receipts?",
+    "views": 23
    }
   ],
-  "views28d": 8512,
+  "views28d": 43649,
   "views365d": 94223,
-  "viewsLast48h": 2218,
+  "viewsLast48h": 2118,
   "watchHours": 4000,
-  "watchHours28d": 1029.3,
+  "watchHours28d": 4648.7,
   "watchHoursGoal": 4000,
   "yppStatus": "Applied Dec 14, 2026 - Step 1 Done; Step 2 AdSense (letmeaddressthis@gmail.com) submitted ~7:33 AM PT, Google reviewing; Step 3 channel review pending"
  }
