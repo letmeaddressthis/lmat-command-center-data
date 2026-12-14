@@ -1,91 +1,92 @@
 {
+ "alert": {
+  "active": true,
+  "lines": [
+   "YouTube Partner Program APPLIED",
+   "Dec 14, 2026 - Step 1 Done",
+   "Step 2 AdSense submitted - in review",
+   "Step 3 channel review is next",
+   "Race over: waiting on Google"
+  ],
+  "since": "Dec 14, 2026",
+  "title": "PARTNER PROGRAM: APPLIED"
+ },
  "assistant": {
-  "note": "Pay decided: semi-monthly $125 on the 1st & 15th via Western Union; first payment Tue Dec 15, 2026",
+  "note": "Pay confirmed: $125 semi-monthly via Western Union (the $150 text was King's slip - correction sent + verified Dec 14). First payment Tue Dec 15, 2026",
   "status": "Editor: Jaline Ramos",
   "tasks": [
-   "Real Wife edit - #1 priority",
-   "Cheated Wife edit - #2",
-   "Single Mom Simp edit - #3"
+   "Holliday v. Terrell - DELIVERED Dec 14",
+   "Next: Sutton-Davis edit",
+   "Then: Slade, then Kidnap"
   ]
  },
  "briefings": [
   {
-   "debate": "He signed her birth certificate and raised her from foster care at 9, then at 25 told her he was not her father — DNA says he IS her father",
+   "filmBy": "Today 10 AM - Video 1",
    "inside": [
     "Shoot FIRST today (Video 1)",
-    "Foster-care childhood, Army/Iraq",
-    "Signed birth certificate, named her",
-    "Put her back in foster care",
-    "DNA: he IS her father"
+    "Sprint Day 13 kit - FREEZE verified"
    ],
-   "poll": "He raised her, then said he wasn't her father — DNA proved he is. Can she forgive that, or is some damage permanent?",
-   "runtime": "16:47",
+   "runtime": "16:37",
    "source": {
-    "channel": "Paternity Court",
-    "title": "I Didn't Need You To Throw Me Away! | Muller v. Robinson",
-    "url": "https://www.youtube.com/watch?v=xVFPnikenL0"
+    "channel": "Tonight's Conversation",
+    "title": "He Said He Was Separated... Then She Told the Panel She Was Pregnant",
+    "url": ""
    },
-   "traction": "36,667 views day one (Dec 9) - channel's first new episode since Dec 6, confirmed heat, #1 slot",
-   "video": "Paternity Court - Muller v Robinson"
+   "traction": "159,085 views day one (Dec 13) - confirmed heat, #1 slot",
+   "video": "Tonight's Conversation - Separated / Pregnant"
   },
   {
-   "debate": "She relocated for him; his ex was introduced as a 'cousin' — phone unlocks expose both sides before he proposes on stage",
+   "filmBy": "Today 10 AM - Video 2",
    "inside": [
     "Shoot SECOND today (Video 2)",
-    "Wedding dress waited 5 years",
-    "Ex introduced as a cousin",
-    "Unlock his phone: truth",
-    "Unlock hers: texts with two men"
+    "Sprint Day 13 kit - FREEZE verified"
    ],
-   "poll": "The dress waited 5 years while he hid his ex — then her phone had texts too. Should he still marry her?",
-   "runtime": "18:11",
+   "runtime": "17:42",
    "source": {
-    "channel": "Karamo",
-    "title": "My Wedding Dress Has Waited 5 YEARS, Now Prove You're Done With Your Ex!",
-    "url": "https://www.youtube.com/watch?v=M697WuRnZdY"
+    "channel": "Paternity Court",
+    "title": "Hulet v. Crisp - She Cheated 10 Times!",
+    "url": ""
    },
-   "traction": "69,517 views - evergreen dating accountability, slow-day slot",
-   "video": "Karamo - Wedding Dress 5 Years"
+   "traction": "52.3K views day one (Dec 13) - first new episode since Dec 9",
+   "video": "Paternity Court - Hulet v. Crisp"
   }
  ],
  "calendar": {
-  "date": "Sun Dec 13, 2026",
+  "date": "Mon Dec 14, 2026",
   "items": [
+   {
+    "time": "9:00 AM",
+    "title": "IG/X staging session with King"
+   },
    {
     "time": "10:00 AM",
     "title": "LMAT Shoot: Video 1 + Video 2 (office)"
    },
    {
-    "time": "11:00 AM",
-    "title": "Profile share ⏸ paused"
-   },
-   {
-    "time": "7:00 PM",
-    "title": "LMAT Home: Descript edit + YouTube upload"
+    "time": "1:00 PM",
+    "title": "Husband Wants Half live - King's upload"
    }
   ],
-  "tomorrow": "LMAT Shoot: Video 1 + Video 2 (office)"
+  "tomorrow": "Jaline payday $125 + capacity/pay decision"
  },
  "checklist": [
   "## KING",
-  "Film 2 videos - office",
-  "Profile share - paused",
-  "Send recordings to Jaline",
+  "Stage IG/X posts - 9 AM",
+  "Film 2 videos - office 10 AM",
+  "Upload Husband master - 1 PM slot",
+  "Pick X handle (LetMeAddressTV?)",
   "## ASSISTANT",
-  "Real Wife edit - #1",
-  "Cheated Wife edit - #2",
-  "Single Mom Simp edit - #3",
+  "Holliday v. Terrell - DELIVERED",
+  "Next edit: Sutton-Davis",
+  "Then: Slade, then Kidnap",
   "## BRAIN",
+  "YPP watch: Step 2 flip, Step 3",
   "Feed refresh + traction",
   "Distribution + playlists",
-  "1 PM slot check",
-  "Check Jaline's finished work"
+  "Blueface Vegas prep pack"
  ],
  "countdowns": [
-  {
-   "date": "2026-12-04",
-   "label": "Blueface court - Airport Courthouse"
-  },
   {
    "date": "2026-12-15",
    "label": "Jaline first payment $125"
@@ -96,24 +97,27 @@
   },
   {
    "date": "2026-12-31",
-   "label": "Apply-early target"
+   "label": "Wilson dispute deadline"
   },
   {
-   "date": "2027-04-01",
-   "label": "Partner Program - YouTube projection"
+   "date": "2027-01-10",
+   "label": "Romelus dispute deadline"
   },
   {
    "date": "2027-11-07",
    "label": "Publer renewal"
   }
  ],
- "dataDate": "2026-12-13",
+ "dataDate": "2026-12-14",
  "digest": [
-  "Subscribers 1,021 on YouTube Studio",
-  "Qualified watch hours 748 (Earn, Dec 8)",
-  "2,218 views in the last 48 hours",
-  "Facebook Page followers 2,072",
-  "Instagram at 79 posts, 962 followers"
+  "Partner Program APPLIED Dec 14",
+  "Step 2 AdSense in review at Google",
+  "Subscribers 1,021 - goal met",
+  "Views 8,512, watch 1,029 hrs (28d)",
+  "FB Page: facebook.com/LetMeAddressThis",
+  "FB Content Monetization: waitlisted",
+  "TikTok is now @letmeaddressthis",
+  "Instagram 962 followers"
  ],
  "distribution": {
   "facebook": 11,
@@ -124,6 +128,7 @@
   "youtube": 14
  },
  "facebook": {
+  "contentMonetization": "Invite-only - Page is on the waitlist",
   "engagement": 170,
   "followers": 2072,
   "follows28d": 1714,
@@ -137,7 +142,11 @@
    "todayShare": ""
   },
   "reelsShare": "99.9%",
+  "stars": "2 of 3 criteria - day 5 of 30 at 500+ followers",
+  "subscriptions": "2 of 3 criteria - needs 5,000 followers",
   "threeSecondViews": 7600,
+  "url": "facebook.com/LetMeAddressThis",
+  "username": "LetMeAddressThis",
   "views28d": 30410
  },
  "gmail": {
@@ -238,7 +247,7 @@
   "handle": "@letmeaddressthis",
   "posts": 79
  },
- "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @showtimelv26 profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
+ "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
   "lines": [
    "OpusClip Pro: $87/mo",
@@ -250,6 +259,11 @@
   ]
  },
  "pipeline": [
+  {
+   "note": "Delivered Dec 13, QA clean 13:22 - live today 1 PM, King's upload click",
+   "stage": "Packaged",
+   "video": "Husband Wants Half"
+  },
   {
    "note": "Published Dec 11 live + pin verified",
    "stage": "Done",
@@ -296,8 +310,8 @@
    "video": "Tonight's Conversation - Single Mom Simp"
   },
   {
-   "note": "Filmed Dec 5 - recording in To Edit",
-   "stage": "Filmed",
+   "note": "Jaline edit DELIVERED Dec 14 3:11 AM - QA clean",
+   "stage": "Packaged",
    "video": "Paternity Court - Holliday v Terrell"
   },
   {
@@ -737,12 +751,12 @@
   }
  ],
  "statsAsOf": {
-  "facebook": "2026-12-13",
-  "instagram": "2026-12-13",
+  "facebook": "2026-12-14",
+  "instagram": "2026-12-14",
   "personal": "2026-12-13",
-  "tiktok": "2026-12-13",
+  "tiktok": "2026-12-14",
   "x": "2026-12-11",
-  "youtube": "2026-12-13"
+  "youtube": "2026-12-14"
  },
  "stocks": {
   "asOf": "Fri Dec 11 close",
@@ -801,51 +815,51 @@
  "team": {
   "brain": [
    "1 AM builds + prep packs in Drive",
-   "Scripts page on glasses feed",
+   "YPP application watch (2-hr checks)",
    "Packaging after King's upload",
    "Hourly traction sweeps",
    "Glasses feed refresh"
   ],
   "jaline": [
    "Editor - hired",
-   "Pop the Balloon delivered Dec 3",
-   "Pearl edit next",
+   "Holliday delivered Dec 14",
+   "Next: Sutton-Davis",
    "Pay: $125 on 1st + 15th"
   ],
   "king": [
-   "Film 3 videos - office, 10 AM",
-   "Pop the Balloon live 1 PM",
-   "Send recordings to Jaline"
+   "IG/X staging - 9 AM",
+   "Film 2 videos - office, 10 AM",
+   "Upload Husband master - 1 PM"
   ]
  },
  "tiktok": {
   "comments": 115,
-  "followers": 46,
+  "followers": 47,
   "forYouShare": "97.8%",
-  "handle": "@showtimelv26",
-  "likes": 1347,
+  "handle": "@letmeaddressthis",
+  "likes": 1355,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
   "videoViews60d": "27K"
  },
  "today": [
-  "1. Shoot 2 videos (office) - 10:00 AM",
-  "Profile share paused (King's order)",
-  "3. Send recordings to Jaline - evening"
+  "1. IG/X staging session - 9:00 AM",
+  "2. Shoot 2 videos (office) - 10:00 AM",
+  "3. Husband Wants Half live - 1:00 PM"
  ],
  "todayStatus": [
+  {
+   "time": "9:00 AM",
+   "title": "IG/X staging session"
+  },
   {
    "time": "10:00 AM",
    "title": "Shoot: Video 1 + Video 2 (office)"
   },
   {
-   "time": "11:00 AM",
-   "title": "Profile share paused ⏸"
-  },
-  {
    "time": "Now",
-   "title": "Subs 1,021 - 1,000 goal hit"
+   "title": "YPP applied - Step 2 in review"
   }
  ],
  "traction": [
@@ -862,14 +876,13 @@
    "views": 38
   }
  ],
- "updatedBy": "Brain 297",
- "version": 297,
+ "updatedBy": "Brain",
+ "version": 298,
  "waiting": [
-  "Was Men vs Women filmed Nov 25?",
-  "Carlo time's-up message — send or drop",
-  "Friends-list re-check (tonight's wipe)",
-  "Verify mirror channel phone number",
-  "Sign into ChatGPT - frame download"
+  "King's upload click: Husband 1 PM slot",
+  "X handle pick: LetMeAddressTV or keep ShowtimeLV26",
+  "Romelus dispute outcome - by Jan 10, 2027",
+  "Blaire White appeal - King's call"
  ],
  "x": {
   "followers": 12,
@@ -879,12 +892,14 @@
  },
  "youtube": {
   "channel": "Let Me Address This TV",
-  "deadline": "Apr 2027 (YouTube projection)",
-  "displayWatchHours365": 5187.4,
+  "deadline": "Applied Dec 14, 2026",
+  "displayWatchHours365": 5201.3,
   "handle": "@letmeaddressthis",
-  "hoursGap": 3252,
-  "qualifiedHoursAsOf": "2026-12-08",
+  "hoursGap": 0,
+  "qualifiedHoursAsOf": "2026-12-14",
+  "qualifiedHoursNote": "Floor only: YouTube stopped showing the exact qualified total once the channel crossed 4,000 and applied (Dec 14, 2026). Last exact Earn readout: 748 as of Dec 8, 2026.",
   "started": "Oct 23, 2026",
+  "subsGained28d": 953,
   "subsGained365d": 980,
   "subsGap": 0,
   "subscriberGoal": 1000,
@@ -903,9 +918,12 @@
     "views": 38
    }
   ],
-  "views365d": 92735,
+  "views28d": 8512,
+  "views365d": 94223,
   "viewsLast48h": 2218,
-  "watchHours": 748,
-  "watchHoursGoal": 4000
+  "watchHours": 4000,
+  "watchHours28d": 1029.3,
+  "watchHoursGoal": 4000,
+  "yppStatus": "Applied Dec 14, 2026 - Step 1 Done; Step 2 AdSense (letmeaddressthis@gmail.com) submitted ~7:33 AM PT, Google reviewing; Step 3 channel review pending"
  }
 }
