@@ -112,7 +112,7 @@
   "Subscribers 1,021 on YouTube Studio",
   "Qualified watch hours 748 (Earn, Dec 8)",
   "2,218 views in the last 48 hours",
-  "Facebook Page followers 2,073",
+  "Facebook Page followers 2,072",
   "Instagram at 79 posts, 962 followers"
  ],
  "distribution": {
@@ -125,7 +125,7 @@
  },
  "facebook": {
   "engagement": 170,
-  "followers": 2073,
+  "followers": 2072,
   "follows28d": 1714,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -147,16 +147,16 @@
     "subject": "Masterclass #7: How to help an OFS build your business for you"
    },
    {
+    "from": "Reddit",
+    "subject": "\"My videos got stopped.. getting views..\""
+   },
+   {
     "from": "Fiverr",
     "subject": "You’ve got new messages from Muhammad Arif"
    },
    {
     "from": "Reddit",
     "subject": "\"Zero views for over a week\""
-   },
-   {
-    "from": "Grok Build Team",
-    "subject": "Cursor is now Grok Build"
    }
   ],
   "unreadCount": 201
@@ -823,7 +823,7 @@
   "followers": 46,
   "forYouShare": "97.8%",
   "handle": "@showtimelv26",
-  "likes": 1341,
+  "likes": 1347,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -862,8 +862,8 @@
    "views": 38
   }
  ],
- "updatedBy": "Brain 296",
- "version": 296,
+ "updatedBy": "Brain 297",
+ "version": 297,
  "waiting": [
   "Was Men vs Women filmed Nov 25?",
   "Carlo time's-up message — send or drop",
