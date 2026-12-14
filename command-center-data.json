@@ -762,53 +762,53 @@
   "asOf": "Mon Dec 14 intraday",
   "items": [
    {
+    "symbol": "IQMX",
+    "name": "IQM Quantum Computers",
+    "price": 11.36,
+    "change": "+21.37%",
+    "catalyst": "6-K current report filed"
+   },
+   {
     "symbol": "ORKA",
     "name": "Oruka Therapeutics",
-    "price": 111.22,
-    "change": "+18.23%",
+    "price": 111.29,
+    "change": "+18.31%",
     "catalyst": "Phase 2a psoriasis Week-52 data"
    },
    {
     "symbol": "LAES",
     "name": "SEALSQ Corp",
-    "price": 3.91,
-    "change": "+15.88%",
-    "catalyst": "6-K current report filed"
-   },
-   {
-    "symbol": "IQMX",
-    "name": "IQM Quantum Computers",
-    "price": 10.83,
-    "change": "+15.71%",
+    "price": 3.97,
+    "change": "+17.64%",
     "catalyst": "6-K current report filed"
    },
    {
     "symbol": "SKYD",
     "name": "Skydance Corporation",
-    "price": 7.84,
-    "change": "+10.98%",
-    "catalyst": "Director insider buy $11M"
+    "price": 7.8,
+    "change": "+10.41%",
+    "catalyst": "Director insider buy $4.2M"
+   },
+   {
+    "symbol": "BHF",
+    "name": "Brighthouse Financial",
+    "price": 29.59,
+    "change": "+10.27%",
+    "catalyst": "8-K officer change"
    },
    {
     "symbol": "XNDU",
     "name": "Xanadu Quantum Technologies",
-    "price": 2.66,
-    "change": "+8.59%",
+    "price": 2.65,
+    "change": "+8.55%",
     "catalyst": "6-K current report filed"
    },
    {
-    "symbol": "LSCC",
-    "name": "Lattice Semiconductor",
-    "price": 160.72,
-    "change": "+7.84%",
-    "catalyst": "BofA upgrade to Neutral, PT $158"
-   },
-   {
-    "symbol": "ANRO",
-    "name": "Alto Neuroscience",
-    "price": 31.9,
-    "change": "+7.64%",
-    "catalyst": "Stifel PT raised to $48, Buy"
+    "symbol": "LNC",
+    "name": "Lincoln National",
+    "price": 37.0,
+    "change": "+8.12%",
+    "catalyst": "8-K officer change"
    }
   ]
  },
@@ -837,7 +837,7 @@
   "followers": 47,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1356,
+  "likes": 1361,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -864,20 +864,20 @@
  ],
  "traction": [
   {
-   "title": "\"Do You Want Guidance or Do You Want Resources?\" — The Stepdad Debate",
+   "title": "Guidance, Leadership, And The Reality Of The Blessing — LMAT Season 3 Ep 8",
    "views": 1051
   },
   {
-   "title": "\"I'm His Wife Cuz We Live Together\" — The Panel Said \"No, You're Not\"",
-   "views": 868
+   "title": "Wife Tried to Shame His Masculinity—Until the Truth Turned the Tables | LMAT S3E7",
+   "views": 836
   },
   {
-   "title": "Blueface's Tapes Backfire — Chrisean Brings Receipts?",
-   "views": 23
+   "title": "Judge Judy Said The Man Didn’t Stand A Chance — Let Me Address This S2 E14",
+   "views": 19
   }
  ],
  "updatedBy": "Brain",
- "version": 299,
+ "version": 300,
  "waiting": [
   "King's upload click: Husband 1 PM slot",
   "X handle pick: LetMeAddressTV or keep ShowtimeLV26",
@@ -906,21 +906,21 @@
   "subscribers": 1021,
   "top48h": [
    {
-    "title": "\"Do You Want Guidance or Do You Want Resources?\" — The Stepdad Debate",
+    "title": "Guidance, Leadership, And The Reality Of The Blessing — LMAT Season 3 Ep 8",
     "views": 1051
    },
    {
-    "title": "\"I'm His Wife Cuz We Live Together\" — The Panel Said \"No, You're Not\"",
-    "views": 868
+    "title": "Wife Tried to Shame His Masculinity—Until the Truth Turned the Tables | LMAT S3E7",
+    "views": 836
    },
    {
-    "title": "Blueface's Tapes Backfire — Chrisean Brings Receipts?",
-    "views": 23
+    "title": "Judge Judy Said The Man Didn’t Stand A Chance — Let Me Address This S2 E14",
+    "views": 19
    }
   ],
   "views28d": 43649,
-  "views365d": 94223,
-  "viewsLast48h": 2118,
+  "views365d": 94216,
+  "viewsLast48h": 2076,
   "watchHours": 4000,
   "watchHours28d": 4648.7,
   "watchHoursGoal": 4000,
