@@ -157,11 +157,11 @@
    },
    {
     "from": "Fiverr",
-    "subject": "Reminder to privately rate your recent order"
+    "subject": "You’ve got new messages from Sana Fatima"
    },
    {
-    "from": "Reddit",
-    "subject": "\"my animation channel was rejected for monetization\""
+    "from": "Fiverr",
+    "subject": "Reminder to privately rate your recent order"
    }
   ],
   "unreadCount": 201
@@ -764,53 +764,53 @@
   "asOf": "Tue Dec 15 intraday",
   "items": [
    {
-    "symbol": "XNDU",
-    "name": "Xanadu Quantum Technologies",
-    "price": 3.08,
-    "change": "+17.37%",
-    "catalyst": "6-K current report filed"
-   },
-   {
-    "symbol": "LAES",
-    "name": "SEALSQ Corp",
-    "price": 4.64,
-    "change": "+16.75%",
-    "catalyst": "Form 4 insider sale"
-   },
-   {
-    "symbol": "RLAY",
+    "catalyst": "8-K material event",
+    "change": "+15.36%",
     "name": "Relay Therapeutics",
-    "price": 22.68,
-    "change": "+15.83%",
-    "catalyst": "8-K material event"
+    "price": 22.59,
+    "symbol": "RLAY"
    },
    {
-    "symbol": "ORCL",
-    "name": "Oracle",
-    "price": 109.62,
-    "change": "+11.18%",
-    "catalyst": "EPS beat + revenue beat"
-   },
-   {
-    "symbol": "OCUL",
-    "name": "Ocular Therapeutix",
-    "price": 5.76,
-    "change": "+10.04%",
-    "catalyst": "Stifel initiated Buy, $31 target"
-   },
-   {
-    "symbol": "NET",
+    "catalyst": "$8.6B AI deal + 8-K agreement",
+    "change": "+11.82%",
     "name": "Cloudflare",
-    "price": 341.98,
-    "change": "+9.77%",
-    "catalyst": "8-K material agreement"
+    "price": 348.38,
+    "symbol": "NET"
    },
    {
-    "symbol": "LMND",
+    "catalyst": "6-K current report filed",
+    "change": "+11.31%",
+    "name": "Abivax",
+    "price": 79.33,
+    "symbol": "ABVX"
+   },
+   {
+    "catalyst": "EPS beat + revenue beat",
+    "change": "+10.50%",
+    "name": "Oracle",
+    "price": 108.95,
+    "symbol": "ORCL"
+   },
+   {
+    "catalyst": "Director insider buy",
+    "change": "+8.13%",
+    "name": "Celcuity",
+    "price": 66.22,
+    "symbol": "CELC"
+   },
+   {
+    "catalyst": "8-K material event",
+    "change": "+7.94%",
+    "name": "Elmet Group",
+    "price": 18.63,
+    "symbol": "ELMT"
+   },
+   {
+    "catalyst": "President insider buy $1M",
+    "change": "+7.43%",
     "name": "Lemonade",
-    "price": 37.45,
-    "change": "+7.49%",
-    "catalyst": "KBW upgrade to Outperform"
+    "price": 37.43,
+    "symbol": "LMND"
    }
   ]
  },
@@ -879,7 +879,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 305,
+ "version": 306,
  "waiting": [
   "X handle pick: LetMeAddressTV or keep ShowtimeLV26",
   "Romelus dispute outcome - by Jan 10, 2027",
