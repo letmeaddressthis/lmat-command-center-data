@@ -15,9 +15,10 @@
   "note": "Pay sent: King paid Jaline $125 via Western Union on Dec 14, 2026 - a day ahead of the Dec 15 payday (the $150 text was King's slip - correction sent + verified Dec 14). $125 semi-monthly.",
   "status": "Editor: Jaline Ramos",
   "tasks": [
+   "Leave Husband - DELIVERED Dec 14",
    "Holliday v. Terrell - DELIVERED Dec 14",
-   "Next: Leave Husband edit",
-   "Then: Kidnap, Slade, Sutton-Davis"
+   "Next: Gregory edit",
+   "Then: Kidnap, Sutton-Davis, Slade"
   ]
  },
  "briefings": [
@@ -53,7 +54,7 @@
   }
  ],
  "calendar": {
-  "date": "Mon Dec 14, 2026",
+  "date": "Tue Dec 15, 2026",
   "items": [
    {
     "time": "10:00 AM",
@@ -72,19 +73,17 @@
  },
  "checklist": [
   "## KING",
-  "Stage IG/X posts - 9 AM",
   "Film 2 videos - office 10 AM",
-  "Upload Husband master - 1 PM slot",
-  "Pick X handle (LetMeAddressTV?)",
+  "Send recordings to Jaline",
+  "Fix IG captions by 12:15 PM",
   "## ASSISTANT",
-  "Holliday v. Terrell - DELIVERED",
-  "Next edit: Sutton-Davis",
-  "Then: Slade, then Kidnap",
+  "Next edit: Gregory",
+  "Then: Kidnap",
+  "Then: Sutton-Davis, Slade",
   "## BRAIN",
   "YPP watch: Step 2 flip, Step 3",
   "Feed refresh + traction",
-  "Distribution + playlists",
-  "Blueface Vegas prep pack",
+  "Jaline update ~5 PM PT",
   "Check Jaline's finished work"
  ],
  "countdowns": [
@@ -105,7 +104,7 @@
    "label": "Publer renewal"
   }
  ],
- "dataDate": "2026-12-14",
+ "dataDate": "2026-12-15",
  "digest": [
   "Partner Program APPLIED Dec 14",
   "Step 2 AdSense in review at Google",
@@ -114,7 +113,7 @@
   "FB Page: facebook.com/LetMeAddressThis",
   "FB Content Monetization: waitlisted",
   "TikTok is now @letmeaddressthis",
-  "Instagram 962 followers"
+  "Instagram 961 followers"
  ],
  "distribution": {
   "facebook": 11,
@@ -127,7 +126,7 @@
  "facebook": {
   "contentMonetization": "Invite-only - Page is on the waitlist",
   "engagement": 170,
-  "followers": 2071,
+  "followers": 2067,
   "follows28d": 1714,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -144,7 +143,7 @@
   "threeSecondViews": 7600,
   "url": "facebook.com/LetMeAddressThis",
   "username": "LetMeAddressThis",
-  "views28d": 29258
+  "views28d": 28700
  },
  "gmail": {
   "items": [
@@ -157,50 +156,56 @@
     "subject": "Analytics PDF reports for Dec 7, 2026 - Dec 13, 2026"
    },
    {
-    "from": "Reddit",
-    "subject": "\"my animation channel was rejected for monetization\""
-   },
-   {
     "from": "Fiverr",
     "subject": "Reminder to privately rate your recent order"
+   },
+   {
+    "from": "Reddit",
+    "subject": "\"my animation channel was rejected for monetization\""
    }
   ],
   "unreadCount": 201
  },
  "heatSeek": [
   {
-   "age": "Dec 10",
-   "signal": "470,232 views - confirmed heat, debate floor fail",
+   "age": "Dec 15",
+   "signal": "1,353,021 views - confirmed heat, debate floor fail",
    "source": "Pop the Balloon",
    "story": "Pop the Balloon Ep 133 heat"
   },
   {
-   "age": "Dec 10",
-   "signal": "98,793 views - held on runtime 8:39",
+   "age": "Dec 15",
+   "signal": "104,787 views - held on runtime 8:39",
    "source": "Paternity Court",
    "story": "Caldwell v Fortson short case"
   },
   {
-   "age": "Dec 10",
-   "signal": "60,267 views - decelerating",
+   "age": "Dec 15",
+   "signal": "46,431 views - decelerating, prune review Dec 16",
+   "source": "Karamo",
+   "story": "Karamo baby-girl father denial"
+  },
+  {
+   "age": "Dec 15",
+   "signal": "34,241 views - decelerating, source blocked",
+   "source": "DSH",
+   "story": "DSH anti-feminist vs feminists"
+  },
+  {
+   "age": "Dec 15",
+   "signal": "9,733 views - lead case needs isolation",
    "source": "Cutlers Court",
-   "story": "Cutlers Court sugar-daddy case"
+   "story": "Cutlers Court third DNA test case"
   },
   {
-   "age": "Dec 10",
-   "signal": "20,171 views - comments igniting, views flat",
-   "source": "Kendra G",
-   "story": "Kendra G mom to 6 segment"
-  },
-  {
-   "age": "Dec 10",
-   "signal": "8,930 views - lead case needs isolation",
+   "age": "Dec 15",
+   "signal": "1,640 views - flat at micro scale",
    "source": "Cutlers Court",
-   "story": "Cutlers Court fish/control case"
+   "story": "Cutlers Court trust/money single"
   },
   {
-   "age": "Dec 10",
-   "signal": "158,987 views - first court bench",
+   "age": "Dec 15",
+   "signal": "161,927 views - first court bench",
    "source": "Paternity Court",
    "story": "Paternity bench: Kiesel v Kiesel"
   }
@@ -240,7 +245,7 @@
   ]
  },
  "instagram": {
-  "followers": 962,
+  "followers": 961,
   "handle": "@letmeaddressthis",
   "posts": 79
  },
@@ -312,8 +317,8 @@
    "video": "Paternity Court - Holliday v Terrell"
   },
   {
-   "note": "Recording in To Edit Dec 4",
-   "stage": "Filmed",
+   "note": "Jaline edit DELIVERED Dec 14 8:48 PM - 21:31, 3 thumbnails, 2 Shorts, QA clean",
+   "stage": "Packaged",
    "video": "Tonight's Conversation - Left Husband"
   },
   {
@@ -748,64 +753,64 @@
   }
  ],
  "statsAsOf": {
-  "facebook": "2026-12-14",
-  "instagram": "2026-12-14",
+  "facebook": "2026-12-15",
+  "instagram": "2026-12-15",
   "personal": "2026-12-13",
   "tiktok": "2026-12-14",
   "x": "2026-12-11",
   "youtube": "2026-12-14"
  },
  "stocks": {
-  "asOf": "Mon Dec 14 close",
+  "asOf": "Tue Dec 15 intraday",
   "items": [
    {
-    "catalyst": "6-K current report filed",
-    "change": "+20.19%",
-    "name": "IQM Quantum Computers",
-    "price": 11.25,
-    "symbol": "IQMX"
+    "symbol": "XNDU",
+    "name": "Xanadu Quantum Technologies",
+    "price": 3.08,
+    "change": "+17.37%",
+    "catalyst": "6-K current report filed"
    },
    {
-    "catalyst": "6-K current report filed",
-    "change": "+17.80%",
+    "symbol": "LAES",
     "name": "SEALSQ Corp",
-    "price": 3.97,
-    "symbol": "LAES"
+    "price": 4.64,
+    "change": "+16.75%",
+    "catalyst": "Form 4 insider sale"
    },
    {
-    "catalyst": "8-K material event",
-    "change": "+16.26%",
-    "name": "Oruka Therapeutics",
-    "price": 109.37,
-    "symbol": "ORKA"
+    "symbol": "RLAY",
+    "name": "Relay Therapeutics",
+    "price": 22.68,
+    "change": "+15.83%",
+    "catalyst": "8-K material event"
    },
    {
-    "catalyst": "Form 4 insider sale",
-    "change": "+13.99%",
-    "name": "Alamar Biosciences",
-    "price": 28.03,
-    "symbol": "ALMR"
+    "symbol": "ORCL",
+    "name": "Oracle",
+    "price": 109.62,
+    "change": "+11.18%",
+    "catalyst": "EPS beat + revenue beat"
    },
    {
-    "catalyst": "Form 4 insider sale",
-    "change": "+13.31%",
-    "name": "Universal Technical Institute",
-    "price": 24.86,
-    "symbol": "UTI"
+    "symbol": "OCUL",
+    "name": "Ocular Therapeutix",
+    "price": 5.76,
+    "change": "+10.04%",
+    "catalyst": "Stifel initiated Buy, $31 target"
    },
    {
-    "catalyst": "8-K Reg FD disclosure",
-    "change": "+10.57%",
-    "name": "City Therapeutics",
-    "price": 26.68,
-    "symbol": "CTY"
+    "symbol": "NET",
+    "name": "Cloudflare",
+    "price": 341.98,
+    "change": "+9.77%",
+    "catalyst": "8-K material agreement"
    },
    {
-    "catalyst": "JPMorgan target cut, Overweight kept",
-    "change": "+10.30%",
-    "name": "X-Energy",
-    "price": 8.57,
-    "symbol": "XE"
+    "symbol": "LMND",
+    "name": "Lemonade",
+    "price": 37.45,
+    "change": "+7.49%",
+    "catalyst": "KBW upgrade to Outperform"
    }
   ]
  },
@@ -841,15 +846,11 @@
   "videoViews60d": "27K"
  },
  "today": [
-  "1. IG/X staging session - 9:00 AM",
-  "2. Shoot 2 videos (office) - 10:00 AM",
-  "3. Husband Wants Half live - 1:00 PM"
+  "1. Shoot 2 videos (office) - 10:00 AM",
+  "2. IG captions fix - before 12:15 PM",
+  "3. Descript edit + upload - 7:00 PM"
  ],
  "todayStatus": [
-  {
-   "time": "9:00 AM",
-   "title": "IG/X staging session"
-  },
   {
    "time": "10:00 AM",
    "title": "Shoot: Video 1 + Video 2 (office)"
@@ -857,6 +858,10 @@
   {
    "time": "Now",
    "title": "YPP applied - Step 2 in review"
+  },
+  {
+   "time": "Today",
+   "title": "Dec 15 builds ready in SHOOT FIRST"
   }
  ],
  "traction": [
@@ -874,7 +879,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 304,
+ "version": 305,
  "waiting": [
   "X handle pick: LetMeAddressTV or keep ShowtimeLV26",
   "Romelus dispute outcome - by Jan 10, 2027",
