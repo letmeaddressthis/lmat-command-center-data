@@ -12,7 +12,7 @@
   "title": "PARTNER PROGRAM: APPLIED"
  },
  "assistant": {
-  "note": "Pay confirmed: $125 semi-monthly via Western Union (the $150 text was King's slip - correction sent + verified Dec 14). First payment Tue Dec 15, 2026",
+  "note": "Pay sent: King paid Jaline $125 via Western Union on Dec 14, 2026 - a day ahead of the Dec 15 payday (the $150 text was King's slip - correction sent + verified Dec 14). $125 semi-monthly.",
   "status": "Editor: Jaline Ramos",
   "tasks": [
    "Holliday v. Terrell - DELIVERED Dec 14",
@@ -84,13 +84,10 @@
   "YPP watch: Step 2 flip, Step 3",
   "Feed refresh + traction",
   "Distribution + playlists",
-  "Blueface Vegas prep pack"
+  "Blueface Vegas prep pack",
+  "Check Jaline's finished work"
  ],
  "countdowns": [
-  {
-   "date": "2026-12-15",
-   "label": "Jaline first payment $125"
-  },
   {
    "date": "2026-12-26",
    "label": "OpusClip payment"
@@ -130,7 +127,7 @@
  "facebook": {
   "contentMonetization": "Invite-only - Page is on the waitlist",
   "engagement": 170,
-  "followers": 2070,
+  "followers": 2071,
   "follows28d": 1714,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -160,12 +157,12 @@
     "subject": "Analytics PDF reports for Dec 7, 2026 - Dec 13, 2026"
    },
    {
-    "from": "Fiverr",
-    "subject": "Reminder to privately rate your recent order"
+    "from": "Reddit",
+    "subject": "\"my animation channel was rejected for monetization\""
    },
    {
     "from": "Fiverr",
-    "subject": "You’ve got new messages from Muhammad Arif"
+    "subject": "Reminder to privately rate your recent order"
    }
   ],
   "unreadCount": 201
@@ -877,7 +874,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 303,
+ "version": 304,
  "waiting": [
   "X handle pick: LetMeAddressTV or keep ShowtimeLV26",
   "Romelus dispute outcome - by Jan 10, 2027",
