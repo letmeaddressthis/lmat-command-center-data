@@ -156,12 +156,12 @@
     "subject": "Analytics PDF reports for Dec 7, 2026 - Dec 13, 2026"
    },
    {
-    "from": "Fiverr",
-    "subject": "You’ve got new messages from Sana Fatima"
+    "from": "Expedia.com",
+    "subject": "Flights under $200. Ready to go?"
    },
    {
     "from": "Fiverr",
-    "subject": "Reminder to privately rate your recent order"
+    "subject": "You’ve got new messages from Sana Fatima"
    }
   ],
   "unreadCount": 201
@@ -247,7 +247,7 @@
  "instagram": {
   "followers": 961,
   "handle": "@letmeaddressthis",
-  "posts": 79
+  "posts": 80
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -761,56 +761,56 @@
   "youtube": "2026-12-14"
  },
  "stocks": {
-  "asOf": "Tue Dec 15 intraday",
+  "asOf": "Tue Dec 15 close",
   "items": [
    {
-    "catalyst": "8-K material event",
-    "change": "+15.36%",
+    "catalyst": "Q3 revenue beat + $45M cost cuts",
+    "change": "+18.63%",
+    "name": "Dave & Buster's",
+    "price": 6.05,
+    "symbol": "PLAY"
+   },
+   {
+    "catalyst": "Vascular anomaly trial data",
+    "change": "+16.30%",
     "name": "Relay Therapeutics",
-    "price": 22.59,
+    "price": 22.77,
     "symbol": "RLAY"
    },
    {
-    "catalyst": "$8.6B AI deal + 8-K agreement",
-    "change": "+11.82%",
-    "name": "Cloudflare",
-    "price": 348.38,
-    "symbol": "NET"
+    "catalyst": "Rival Absci data + Citi Buy $175 PT",
+    "change": "+14.31%",
+    "name": "Veradermics",
+    "price": 147.17,
+    "symbol": "MANE"
    },
    {
-    "catalyst": "6-K current report filed",
-    "change": "+11.31%",
+    "catalyst": "Earnings report",
+    "change": "+11.90%",
     "name": "Abivax",
-    "price": 79.33,
+    "price": 79.78,
     "symbol": "ABVX"
    },
    {
     "catalyst": "EPS beat + revenue beat",
-    "change": "+10.50%",
+    "change": "+10.90%",
     "name": "Oracle",
-    "price": 108.95,
+    "price": 109.36,
     "symbol": "ORCL"
    },
    {
-    "catalyst": "Director insider buy",
-    "change": "+8.13%",
+    "catalyst": "$8.6B AI deal",
+    "change": "+9.80%",
+    "name": "Cloudflare",
+    "price": 342.13,
+    "symbol": "NET"
+   },
+   {
+    "catalyst": "Phase 3 trial data + insider buy",
+    "change": "+7.07%",
     "name": "Celcuity",
-    "price": 66.22,
+    "price": 65.57,
     "symbol": "CELC"
-   },
-   {
-    "catalyst": "8-K material event",
-    "change": "+7.94%",
-    "name": "Elmet Group",
-    "price": 18.63,
-    "symbol": "ELMT"
-   },
-   {
-    "catalyst": "President insider buy $1M",
-    "change": "+7.43%",
-    "name": "Lemonade",
-    "price": 37.43,
-    "symbol": "LMND"
    }
   ]
  },
@@ -879,7 +879,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 306,
+ "version": 307,
  "waiting": [
   "X handle pick: LetMeAddressTV or keep ShowtimeLV26",
   "Romelus dispute outcome - by Jan 10, 2027",
