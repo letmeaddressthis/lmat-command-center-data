@@ -247,7 +247,7 @@
  "instagram": {
   "followers": 961,
   "handle": "@letmeaddressthis",
-  "posts": 80
+  "posts": 81
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -879,7 +879,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 307,
+ "version": 308,
  "waiting": [
   "X handle pick: LetMeAddressTV or keep ShowtimeLV26",
   "Romelus dispute outcome - by Jan 10, 2027",
