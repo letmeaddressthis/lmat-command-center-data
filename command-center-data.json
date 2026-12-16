@@ -15,10 +15,10 @@
   "note": "Pay sent: King paid Jaline $125 via Western Union on Dec 14, 2026 - a day ahead of the Dec 15 payday (the $150 text was King's slip - correction sent + verified Dec 14). $125 semi-monthly.",
   "status": "Editor: Jaline Ramos",
   "tasks": [
-   "Leave Husband - DELIVERED Dec 14",
-   "Holliday v. Terrell - DELIVERED Dec 14",
-   "Next: Gregory edit",
-   "Then: Kidnap, Sutton-Davis, Slade"
+   "Gregory - DELIVERED Dec 15",
+   "Fix: Gregory PREVIEW caption",
+   "Next: Kidnap edit",
+   "Then: Sutton-Davis, Slade"
   ]
  },
  "briefings": [
@@ -54,7 +54,7 @@
   }
  ],
  "calendar": {
-  "date": "Tue Dec 15, 2026",
+  "date": "Wed Dec 16, 2026",
   "items": [
    {
     "time": "10:00 AM",
@@ -75,10 +75,10 @@
   "## KING",
   "Film 2 videos - office 10 AM",
   "Send recordings to Jaline",
-  "Fix IG captions by 12:15 PM",
+  "Verify IG captions by 12:15 PM",
   "## ASSISTANT",
-  "Next edit: Gregory",
-  "Then: Kidnap",
+  "Fix Gregory PREVIEW caption",
+  "Next edit: Kidnap",
   "Then: Sutton-Davis, Slade",
   "## BRAIN",
   "YPP watch: Step 2 flip, Step 3",
@@ -104,13 +104,13 @@
    "label": "Publer renewal"
   }
  ],
- "dataDate": "2026-12-15",
+ "dataDate": "2026-12-16",
  "digest": [
+  "Gregory edit delivered Dec 15",
   "Leave Husband published Dec 15",
   "Partner Program APPLIED Dec 14",
   "Step 2 AdSense in review at Google",
   "Subscribers 1,021 - goal met",
-  "Views 43,649, watch 4,649 hrs (28d)",
   "FB Page: facebook.com/LetMeAddressThis",
   "FB Content Monetization: waitlisted",
   "Instagram 961 followers"
@@ -126,7 +126,7 @@
  "facebook": {
   "contentMonetization": "Invite-only - Page is on the waitlist",
   "engagement": 170,
-  "followers": 2064,
+  "followers": 2059,
   "follows28d": 1714,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -143,13 +143,14 @@
   "threeSecondViews": 7600,
   "url": "facebook.com/LetMeAddressThis",
   "username": "LetMeAddressThis",
-  "views28d": 28700
+  "views28d": 28704
  },
  "gmail": {
+  "unreadCount": 201,
   "items": [
    {
-    "from": "OnlineJobs.ph",
-    "subject": "Masterclass Part 8: How to find great VAs with 90% less effort"
+    "from": "OpusClip",
+    "subject": "We rebuilt AI Producer, here are 150 free credits to try it"
    },
    {
     "from": "Reddit",
@@ -163,8 +164,7 @@
     "from": "Expedia.com",
     "subject": "Flights under $200. Ready to go?"
    }
-  ],
-  "unreadCount": 201
+  ]
  },
  "heatSeek": [
   {
@@ -753,64 +753,64 @@
   }
  ],
  "statsAsOf": {
-  "facebook": "2026-12-15",
-  "instagram": "2026-12-15",
+  "facebook": "2026-12-16",
+  "instagram": "2026-12-16",
   "personal": "2026-12-13",
   "tiktok": "2026-12-14",
   "x": "2026-12-11",
   "youtube": "2026-12-14"
  },
  "stocks": {
-  "asOf": "Tue Dec 15 close",
+  "asOf": "Wed Dec 16 intraday",
   "items": [
    {
-    "catalyst": "Q3 revenue beat + $45M cost cuts",
-    "change": "+18.63%",
-    "name": "Dave & Buster's",
-    "price": 6.05,
-    "symbol": "PLAY"
+    "symbol": "XENE",
+    "name": "Xenon Pharmaceuticals",
+    "price": 53.33,
+    "change": "+25.97%",
+    "catalyst": "Phase 3 depression trial met endpoint"
    },
    {
-    "catalyst": "Vascular anomaly trial data",
-    "change": "+16.50%",
-    "name": "Relay Therapeutics",
-    "price": 22.81,
-    "symbol": "RLAY"
+    "symbol": "ALKS",
+    "name": "Alkermes",
+    "price": 63.45,
+    "change": "+18.84%",
+    "catalyst": "Phase 2 sleep drug met goals"
    },
    {
-    "catalyst": "Rival Absci data + Citi Buy $175 PT",
-    "change": "+14.31%",
-    "name": "Veradermics",
-    "price": 147.17,
-    "symbol": "MANE"
+    "symbol": "FRVO",
+    "name": "Fervo Energy",
+    "price": 16.01,
+    "change": "+18.59%",
+    "catalyst": "$4.8B DOE loan commitment"
    },
    {
-    "catalyst": "8-K material event filing",
-    "change": "+11.01%",
-    "name": "The Elmet Group",
-    "price": 19.16,
-    "symbol": "ELMT"
+    "symbol": "WOR",
+    "name": "Worthington Enterprises",
+    "price": 62.0,
+    "change": "+14.35%",
+    "catalyst": "EPS beat $0.90 vs $0.71 + rev beat"
    },
    {
-    "catalyst": "$8.6B AI deal + material agreement",
-    "change": "+10.27%",
-    "name": "Cloudflare",
-    "price": 343.54,
-    "symbol": "NET"
+    "symbol": "EXK",
+    "name": "Endeavour Silver",
+    "price": 7.63,
+    "change": "+13.88%",
+    "catalyst": "$2.6B First Majestic deal, 32% premium"
    },
    {
-    "catalyst": "EPS beat $2.04 vs $1.89 + rev beat",
-    "change": "+9.86%",
-    "name": "Oracle",
-    "price": 108.32,
-    "symbol": "ORCL"
+    "symbol": "JBL",
+    "name": "Jabil",
+    "price": 269.56,
+    "change": "+13.47%",
+    "catalyst": "EPS beat $4.96 vs $4.05 + rev beat"
    },
    {
-    "catalyst": "KBW upgrade to Outperform, PT $48",
-    "change": "+8.52%",
-    "name": "Lemonade",
-    "price": 37.81,
-    "symbol": "LMND"
+    "symbol": "CBRS",
+    "name": "Cerebras Systems",
+    "price": 118.93,
+    "change": "+9.14%",
+    "catalyst": "Susquehanna Positive init, $150 PT"
    }
   ]
  },
@@ -847,7 +847,7 @@
  },
  "today": [
   "1. Shoot 2 videos (office) - 10:00 AM",
-  "2. IG captions fix - before 12:15 PM",
+  "2. IG captions verify - before 12:15 PM",
   "3. Descript edit + upload - 7:00 PM"
  ],
  "todayStatus": [
@@ -861,7 +861,7 @@
   },
   {
    "time": "Today",
-   "title": "Dec 15 builds ready in SHOOT FIRST"
+   "title": "Dec 16 builds ready in SHOOT FIRST"
   }
  ],
  "traction": [
@@ -879,7 +879,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 311,
+ "version": 312,
  "waiting": [
   "X handle pick: LetMeAddressTV or keep ShowtimeLV26",
   "Romelus dispute outcome - by Jan 10, 2027",
