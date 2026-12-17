@@ -109,7 +109,7 @@
   "Gregory edit delivered Dec 15",
   "Leave Husband published Dec 15",
   "Partner Program APPLIED Dec 14",
-  "Step 2 AdSense in review at Google",
+  "YPP Step 2 Done - review is next",
   "Subscribers 1,021 - goal met",
   "FB Page: facebook.com/LetMeAddressThis",
   "FB Content Monetization: waitlisted",
@@ -247,7 +247,7 @@
  "instagram": {
   "followers": 961,
   "handle": "@letmeaddressthis",
-  "posts": 84
+  "posts": 87
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -857,7 +857,7 @@
   },
   {
    "time": "Now",
-   "title": "YPP applied - Step 2 in review"
+   "title": "YPP Step 2 Done - Step 3 next"
   },
   {
    "time": "Today",
@@ -879,7 +879,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 315,
+ "version": 316,
  "waiting": [
   "X handle pick: LetMeAddressTV or keep ShowtimeLV26",
   "Romelus dispute outcome - by Jan 10, 2027",
@@ -925,6 +925,6 @@
   "watchHours": 4000,
   "watchHours28d": 4648.7,
   "watchHoursGoal": 4000,
-  "yppStatus": "Applied Dec 14, 2026 - Step 1 Done; Step 2 AdSense (letmeaddressthis@gmail.com) submitted ~7:33 AM PT, Google reviewing; Step 3 channel review pending"
+  "yppStatus": "Applied Dec 14, 2026 - Step 1 Done; Step 2 AdSense Done (verified Dec 16, 2026); Step 3 channel review not started"
  }
 }
