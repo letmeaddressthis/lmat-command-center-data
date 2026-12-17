@@ -247,7 +247,7 @@
  "instagram": {
   "followers": 961,
   "handle": "@letmeaddressthis",
-  "posts": 83
+  "posts": 84
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -756,9 +756,9 @@
   "facebook": "2026-12-16",
   "instagram": "2026-12-16",
   "personal": "2026-12-13",
-  "tiktok": "2026-12-14",
+  "tiktok": "2026-12-16",
   "x": "2026-12-11",
-  "youtube": "2026-12-14"
+  "youtube": "2026-12-16"
  },
  "stocks": {
   "asOf": "Wed Dec 16 close",
@@ -836,10 +836,10 @@
  },
  "tiktok": {
   "comments": 115,
-  "followers": 47,
+  "followers": 48,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1363,
+  "likes": 1431,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -866,20 +866,20 @@
  ],
  "traction": [
   {
-   "title": "Stepdad Had To Handle My Hard-Headed Lil Brother!",
-   "views": 1000
+   "title": "\"I'm His Wife Cuz We Live Together\" — The Panel Said \"No, You're Not\" | LMAT",
+   "views": 16
   },
   {
-   "title": "My Wife Was Having NONE Of That",
-   "views": 808
+   "title": "Woman LASHES OUT After Hearing the Truth About Her \"Husband\" | LMAT",
+   "views": 9
   },
   {
-   "title": "Judge Judy Gets Fed Up: You Know What? I DON'T CARE!",
-   "views": 23
+   "title": "He Married a Single Mom and Regrets It... The Panel Breaks Down Why | LMAT",
+   "views": 9
   }
  ],
  "updatedBy": "Brain",
- "version": 314,
+ "version": 315,
  "waiting": [
   "X handle pick: LetMeAddressTV or keep ShowtimeLV26",
   "Romelus dispute outcome - by Jan 10, 2027",
@@ -907,21 +907,21 @@
   "subscribers": 1021,
   "top48h": [
    {
-    "title": "Stepdad Had To Handle My Hard-Headed Lil Brother!",
-    "views": 1000
+    "title": "\"I'm His Wife Cuz We Live Together\" — The Panel Said \"No, You're Not\" | LMAT",
+    "views": 16
    },
    {
-    "title": "My Wife Was Having NONE Of That",
-    "views": 808
+    "title": "Woman LASHES OUT After Hearing the Truth About Her \"Husband\" | LMAT",
+    "views": 9
    },
    {
-    "title": "Judge Judy Gets Fed Up: You Know What? I DON'T CARE!",
-    "views": 23
+    "title": "He Married a Single Mom and Regrets It... The Panel Breaks Down Why | LMAT",
+    "views": 9
    }
   ],
   "views28d": 43649,
-  "views365d": 94216,
-  "viewsLast48h": 2050,
+  "views365d": 94400,
+  "viewsLast48h": 135,
   "watchHours": 4000,
   "watchHours28d": 4648.7,
   "watchHoursGoal": 4000,
