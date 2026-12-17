@@ -149,6 +149,10 @@
   "unreadCount": 201,
   "items": [
    {
+    "from": "Even Realities",
+    "subject": "A Gift for Better Days"
+   },
+   {
     "from": "OpusClip",
     "subject": "We rebuilt AI Producer, here are 150 free credits to try it"
    },
@@ -159,10 +163,6 @@
    {
     "from": "YouTube",
     "subject": "Your dispute has been reviewed: \"Two Men Tested, Neither Is the Father — DNA CHECKED Her\""
-   },
-   {
-    "from": "Reddit",
-    "subject": "\"Is it realistic to get monetized with YouTube Shorts in 7 weeks?\""
    }
   ]
  },
@@ -879,7 +879,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 316,
+ "version": 317,
  "waiting": [
   "X handle pick: LetMeAddressTV or keep ShowtimeLV26",
   "Romelus dispute outcome - by Jan 10, 2027",
