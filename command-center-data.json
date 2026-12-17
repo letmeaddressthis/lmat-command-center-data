@@ -15,9 +15,8 @@
   "note": "Pay sent: King paid Jaline $125 via Western Union on Dec 14, 2026 - a day ahead of the Dec 15 payday (the $150 text was King's slip - correction sent + verified Dec 14). $125 semi-monthly.",
   "status": "Editor: Jaline Ramos",
   "tasks": [
-   "Gregory - DELIVERED Dec 15",
-   "Fix: Gregory PREVIEW caption",
-   "Next: Kidnap edit",
+   "Kidnap - DELIVERED Dec 16",
+   "Now editing: Business on Blast",
    "Then: Sutton-Davis, Slade"
   ]
  },
@@ -26,35 +25,35 @@
    "filmBy": "Today 10 AM - Video 1",
    "inside": [
     "Shoot FIRST today (Video 1)",
-    "Sprint Day 13 kit - FREEZE verified"
+    "Sprint Day 16 kit - FREEZE verified"
    ],
-   "runtime": "16:37",
+   "runtime": "26:03",
    "source": {
     "channel": "Tonight's Conversation",
-    "title": "He Said He Was Separated... Then She Told the Panel She Was Pregnant",
+    "title": "His Sister Asked How His Wife Could Forgive Him… Then the Wife Stood Up",
     "url": ""
    },
-   "traction": "159,085 views day one (Dec 13) - confirmed heat, #1 slot",
-   "video": "Tonight's Conversation - Separated / Pregnant"
+   "traction": "68,832 views day one (Dec 16) - confirmed heat, #1 slot",
+   "video": "Tonight's Conversation - Forgive Him"
   },
   {
    "filmBy": "Today 10 AM - Video 2",
    "inside": [
     "Shoot SECOND today (Video 2)",
-    "Sprint Day 13 kit - FREEZE verified"
+    "Sprint Day 16 kit - FREEZE verified"
    ],
-   "runtime": "17:42",
+   "runtime": "27:15",
    "source": {
     "channel": "Paternity Court",
-    "title": "Hulet v. Crisp - She Cheated 10 Times!",
+    "title": "McDaniel v. Wells",
     "url": ""
    },
-   "traction": "52.3K views day one (Dec 13) - first new episode since Dec 9",
-   "video": "Paternity Court - Hulet v. Crisp"
+   "traction": "30,416 views day one (Dec 16) - first new PC episode since Dec 13",
+   "video": "Paternity Court - McDaniel v. Wells"
   }
  ],
  "calendar": {
-  "date": "Wed Dec 16, 2026",
+  "date": "Thu Dec 17, 2026",
   "items": [
    {
     "time": "10:00 AM",
@@ -73,15 +72,13 @@
  },
  "checklist": [
   "## KING",
-  "Film 2 videos - office 10 AM",
+  "Film TC Forgive + McDaniel",
   "Send recordings to Jaline",
-  "Verify IG captions by 12:15 PM",
   "## ASSISTANT",
-  "Fix Gregory PREVIEW caption",
-  "Next edit: Kidnap",
+  "Edit: Business on Blast",
   "Then: Sutton-Davis, Slade",
   "## BRAIN",
-  "YPP watch: Step 2 flip, Step 3",
+  "YPP watch: Step 3 start",
   "Feed refresh + traction",
   "Jaline update ~5 PM PT",
   "Check Jaline's finished work"
@@ -104,16 +101,13 @@
    "label": "Publer renewal"
   }
  ],
- "dataDate": "2026-12-16",
+ "dataDate": "2026-12-17",
  "digest": [
-  "Gregory edit delivered Dec 15",
-  "Leave Husband published Dec 15",
+  "Kidnap edit delivered Dec 16",
   "Partner Program APPLIED Dec 14",
   "YPP Step 2 Done - review is next",
-  "Subscribers 1,021 - goal met",
-  "FB Page: facebook.com/LetMeAddressThis",
-  "FB Content Monetization: waitlisted",
-  "Instagram 961 followers"
+  "Subscribers 1,020 - goal met",
+  "Instagram 962 followers"
  ],
  "distribution": {
   "facebook": 11,
@@ -126,7 +120,7 @@
  "facebook": {
   "contentMonetization": "Invite-only - Page is on the waitlist",
   "engagement": 170,
-  "followers": 2059,
+  "followers": 2057,
   "follows28d": 1714,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -143,7 +137,7 @@
   "threeSecondViews": 7600,
   "url": "facebook.com/LetMeAddressThis",
   "username": "LetMeAddressThis",
-  "views28d": 28704
+  "views28d": 28769
  },
  "gmail": {
   "items": [
@@ -168,8 +162,8 @@
  },
  "heatSeek": [
   {
-   "age": "Dec 15",
-   "signal": "1,353,021 views - confirmed heat, debate floor fail",
+   "age": "Dec 17",
+   "signal": "1,489,319 views - confirmed heat, debate floor fail",
    "source": "Pop the Balloon",
    "story": "Pop the Balloon Ep 133 heat"
   },
@@ -186,14 +180,14 @@
    "story": "Karamo baby-girl father denial"
   },
   {
-   "age": "Dec 15",
-   "signal": "34,241 views - decelerating, source blocked",
+   "age": "Dec 17",
+   "signal": "37,193 views - decelerating, prune review Dec 18",
    "source": "DSH",
    "story": "DSH anti-feminist vs feminists"
   },
   {
-   "age": "Dec 15",
-   "signal": "9,733 views - lead case needs isolation",
+   "age": "Dec 17",
+   "signal": "25,660 views - decelerating",
    "source": "Cutlers Court",
    "story": "Cutlers Court third DNA test case"
   },
@@ -204,29 +198,35 @@
    "story": "Cutlers Court trust/money single"
   },
   {
-   "age": "Dec 15",
-   "signal": "161,927 views - first court bench",
+   "age": "Dec 17",
+   "signal": "162,834 views - first court bench",
    "source": "Paternity Court",
    "story": "Paternity bench: Kiesel v Kiesel"
+  },
+  {
+   "age": "Dec 17",
+   "signal": "159,224 views - court bench",
+   "source": "Paternity Court",
+   "story": "Paternity bench: Anderson case"
   }
  ],
  "ideas": {
-  "asOf": "Dec 13, 2026",
+  "asOf": "Dec 17, 2026",
   "items": [
    {
-    "source": "Club Shay Shay",
-    "title": "Ice Cube & Mike Epps on Last Friday",
-    "views": "4.1M"
+    "source": "BETNetworks",
+    "title": "Iyanla Calls Out Toxic Marriage Patterns",
+    "views": "618K"
    },
    {
-    "source": "Listen and Laugh",
-    "title": "Katt Williams Talks About His Nine Lives",
-    "views": "6.4M"
+    "source": "THE BIG FACTS NETWORK",
+    "title": "Marriage Is a Contract or a Covenant?",
+    "views": "248K"
    },
    {
-    "source": "ALL URBAN CENTRAL",
-    "title": "Katt Williams Responds To Steve Harvey",
-    "views": "2.5M"
+    "source": "On Par with Maury",
+    "title": "Nick Cannon's Father Taught Him How To Cheat?",
+    "views": "384K"
    }
   ],
   "keywords": [
@@ -245,7 +245,7 @@
   ]
  },
  "instagram": {
-  "followers": 961,
+  "followers": 962,
   "handle": "@letmeaddressthis",
   "posts": 87
  },
@@ -261,6 +261,16 @@
   ]
  },
  "pipeline": [
+  {
+   "note": "Jaline re-editing fresh from raw Dec 16 night",
+   "stage": "Editing",
+   "video": "Business on Blast"
+  },
+  {
+   "note": "Delivered by Jaline Dec 16 - scheduled Dec 18 1 PM PT",
+   "stage": "Packaged",
+   "video": "Cutlers Court - Kidnap"
+  },
   {
    "note": "Published Dec 14 - Public as He Cheated, She Filed - and He Wants HALF of Everything?!",
    "stage": "Done",
@@ -753,64 +763,64 @@
   }
  ],
  "statsAsOf": {
-  "facebook": "2026-12-16",
-  "instagram": "2026-12-16",
+  "facebook": "2026-12-17",
+  "instagram": "2026-12-17",
   "personal": "2026-12-13",
-  "tiktok": "2026-12-16",
+  "tiktok": "2026-12-17",
   "x": "2026-12-11",
-  "youtube": "2026-12-16"
+  "youtube": "2026-12-17"
  },
  "stocks": {
-  "asOf": "Wed Dec 16 close",
+  "asOf": "Thu Dec 17 intraday",
   "items": [
    {
-    "catalyst": "Phase 2 sleep drug met goals",
-    "change": "+27.20%",
-    "name": "Alkermes",
-    "price": 67.91,
-    "symbol": "ALKS"
+    "catalyst": "EPS beat $0.35 vs $0.22 + record sales",
+    "change": "+61.86%",
+    "name": "Optical Cable",
+    "price": 13.03,
+    "symbol": "OCC"
    },
    {
-    "catalyst": "Phase 3 depression trial met endpoint",
-    "change": "+24.88%",
-    "name": "Xenon Pharmaceuticals",
-    "price": 52.86,
-    "symbol": "XENE"
+    "catalyst": "Sells Hetronic unit for $100M",
+    "change": "+42.86%",
+    "name": "Methode Electronics",
+    "price": 8.1,
+    "symbol": "MEI"
    },
    {
-    "catalyst": "$4.8B DOE loan commitment",
-    "change": "+22.59%",
-    "name": "Fervo Energy",
-    "price": 16.55,
-    "symbol": "FRVO"
+    "catalyst": "$600M Micron deal, $200M stake",
+    "change": "+35.21%",
+    "name": "Wolfspeed",
+    "price": 29.26,
+    "symbol": "WOLF"
    },
    {
-    "catalyst": "EPS beat $4.96 vs $4.05 + rev beat",
-    "change": "+20.99%",
-    "name": "Jabil",
-    "price": 287.42,
-    "symbol": "JBL"
+    "catalyst": "Phase 2 cancer vaccine met endpoint",
+    "change": "+21.83%",
+    "name": "Moderna",
+    "price": 269.05,
+    "symbol": "MRNA"
    },
    {
-    "catalyst": "EPS beat $0.90 vs $0.71 + rev beat",
-    "change": "+19.61%",
-    "name": "Worthington Enterprises",
-    "price": 64.95,
-    "symbol": "WOR"
+    "catalyst": "HC Wainwright reiterates Buy, $25 target",
+    "change": "+21.47%",
+    "name": "Kyverna Therapeutics",
+    "price": 6.03,
+    "symbol": "KYTX"
    },
    {
-    "catalyst": "Susquehanna initiated Positive, $150 target",
-    "change": "+17.11%",
-    "name": "Cerebras Systems",
-    "price": 127.61,
-    "symbol": "CBRS"
+    "catalyst": "Citi target raise + $300M orders",
+    "change": "+21.37%",
+    "name": "Agility Robotics",
+    "price": 12.48,
+    "symbol": "AGLT"
    },
    {
-    "catalyst": "$2.6B First Majestic deal, 32% premium",
-    "change": "+16.27%",
-    "name": "Endeavour Silver",
-    "price": 7.79,
-    "symbol": "EXK"
+    "catalyst": "Q3 EPS + revenue beat",
+    "change": "+14.36%",
+    "name": "CarMax",
+    "price": 56.52,
+    "symbol": "KMX"
    }
   ]
  },
@@ -824,8 +834,8 @@
   ],
   "jaline": [
    "Editor - hired",
-   "Holliday delivered Dec 14",
-   "Next: Sutton-Davis",
+   "Kidnap delivered Dec 16",
+   "Now: Business on Blast",
    "Pay: $125 on 1st + 15th"
   ],
   "king": [
@@ -836,10 +846,10 @@
  },
  "tiktok": {
   "comments": 115,
-  "followers": 48,
+  "followers": 47,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1431,
+  "likes": 1442,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -847,13 +857,13 @@
  },
  "today": [
   "1. Shoot 2 videos (office) - 10:00 AM",
-  "2. IG captions verify - before 12:15 PM",
+  "2. Dec 17 pair publishes - 1:00 PM",
   "3. Descript edit + upload - 7:00 PM"
  ],
  "todayStatus": [
   {
    "time": "10:00 AM",
-   "title": "Shoot: Video 1 + Video 2 (office)"
+   "title": "Shoot: TC Forgive + McDaniel"
   },
   {
    "time": "Now",
@@ -861,28 +871,28 @@
   },
   {
    "time": "Today",
-   "title": "Dec 16 builds ready in SHOOT FIRST"
+   "title": "Dec 17 builds ready in SHOOT FIRST"
   }
  ],
  "traction": [
   {
-   "title": "\"I'm His Wife Cuz We Live Together\" — The Panel Said \"No, You're Not\" | LMAT",
-   "views": 16
+   "title": "Did You Put That in Your VOWS?!",
+   "views": 348
   },
   {
-   "title": "Woman LASHES OUT After Hearing the Truth About Her \"Husband\" | LMAT",
-   "views": 9
+   "title": "He Hid His Job Loss Before the Wedding",
+   "views": 12
   },
   {
-   "title": "He Married a Single Mom and Regrets It... The Panel Breaks Down Why | LMAT",
+   "title": "She's Married — Her Fiancé Doesn't Know",
    "views": 9
   }
  ],
  "updatedBy": "Brain",
- "version": 318,
+ "version": 319,
  "waiting": [
-  "X handle pick: LetMeAddressTV or keep ShowtimeLV26",
-  "Romelus dispute outcome - by Jan 10, 2027",
+  "X handle: LetMeAddressTV or ShowtimeLV26",
+  "Romelus + Holliday appeal - King's call",
   "Blaire White appeal - King's call"
  ],
  "x": {
@@ -900,28 +910,28 @@
   "qualifiedHoursAsOf": "2026-12-14",
   "qualifiedHoursNote": "Floor only: YouTube stopped showing the exact qualified total once the channel crossed 4,000 and applied (Dec 14, 2026). Last exact Earn readout: 748 as of Dec 8, 2026.",
   "started": "Oct 23, 2026",
-  "subsGained28d": 953,
+  "subsGained28d": 952,
   "subsGained365d": 980,
   "subsGap": 0,
   "subscriberGoal": 1000,
-  "subscribers": 1021,
+  "subscribers": 1020,
   "top48h": [
    {
-    "title": "\"I'm His Wife Cuz We Live Together\" — The Panel Said \"No, You're Not\" | LMAT",
-    "views": 16
+    "title": "Did You Put That in Your VOWS?!",
+    "views": 348
    },
    {
-    "title": "Woman LASHES OUT After Hearing the Truth About Her \"Husband\" | LMAT",
-    "views": 9
+    "title": "He Hid His Job Loss Before the Wedding",
+    "views": 12
    },
    {
-    "title": "He Married a Single Mom and Regrets It... The Panel Breaks Down Why | LMAT",
+    "title": "She's Married — Her Fiancé Doesn't Know",
     "views": 9
    }
   ],
   "views28d": 43649,
   "views365d": 94400,
-  "viewsLast48h": 135,
+  "viewsLast48h": 474,
   "watchHours": 4000,
   "watchHours28d": 4648.7,
   "watchHoursGoal": 4000,
