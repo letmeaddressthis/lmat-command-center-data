@@ -126,7 +126,7 @@
  "facebook": {
   "contentMonetization": "Invite-only - Page is on the waitlist",
   "engagement": 170,
-  "followers": 2058,
+  "followers": 2059,
   "follows28d": 1714,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -146,7 +146,6 @@
   "views28d": 28704
  },
  "gmail": {
-  "unreadCount": 201,
   "items": [
    {
     "from": "Even Realities",
@@ -157,14 +156,15 @@
     "subject": "We rebuilt AI Producer, here are 150 free credits to try it"
    },
    {
-    "from": "YouTube",
-    "subject": "Your dispute has been reviewed: \"Four Men Claimed Her Baby — DNA CHECKED Every One of Them\""
+    "from": "Reddit",
+    "subject": "\"Starting a Brand New YouTube Channel in 2026 – What Mistakes Should I Avoi...\""
    },
    {
     "from": "YouTube",
-    "subject": "Your dispute has been reviewed: \"Two Men Tested, Neither Is the Father — DNA CHECKED Her\""
+    "subject": "Your dispute has been reviewed: \"Four Men Claimed Her Baby — DNA CHECKED Every One of Them\""
    }
-  ]
+  ],
+  "unreadCount": 201
  },
  "heatSeek": [
   {
@@ -764,53 +764,53 @@
   "asOf": "Wed Dec 16 close",
   "items": [
    {
-    "symbol": "ALKS",
+    "catalyst": "Phase 2 sleep drug met goals",
+    "change": "+27.20%",
     "name": "Alkermes",
     "price": 67.91,
-    "change": "+27.20%",
-    "catalyst": "Phase 2 sleep drug met goals"
+    "symbol": "ALKS"
    },
    {
-    "symbol": "XENE",
+    "catalyst": "Phase 3 depression trial met endpoint",
+    "change": "+24.88%",
     "name": "Xenon Pharmaceuticals",
     "price": 52.86,
-    "change": "+24.88%",
-    "catalyst": "Phase 3 depression trial met endpoint"
+    "symbol": "XENE"
    },
    {
-    "symbol": "FRVO",
+    "catalyst": "$4.8B DOE loan commitment",
+    "change": "+22.59%",
     "name": "Fervo Energy",
     "price": 16.55,
-    "change": "+22.59%",
-    "catalyst": "$4.8B DOE loan commitment"
+    "symbol": "FRVO"
    },
    {
-    "symbol": "JBL",
+    "catalyst": "EPS beat $4.96 vs $4.05 + rev beat",
+    "change": "+20.99%",
     "name": "Jabil",
     "price": 287.42,
-    "change": "+20.99%",
-    "catalyst": "EPS beat $4.96 vs $4.05 + rev beat"
+    "symbol": "JBL"
    },
    {
-    "symbol": "WOR",
+    "catalyst": "EPS beat $0.90 vs $0.71 + rev beat",
+    "change": "+19.61%",
     "name": "Worthington Enterprises",
     "price": 64.95,
-    "change": "+19.61%",
-    "catalyst": "EPS beat $0.90 vs $0.71 + rev beat"
+    "symbol": "WOR"
    },
    {
-    "symbol": "CBRS",
+    "catalyst": "Susquehanna initiated Positive, $150 target",
+    "change": "+17.11%",
     "name": "Cerebras Systems",
     "price": 127.61,
-    "change": "+17.11%",
-    "catalyst": "Susquehanna initiated Positive, $150 target"
+    "symbol": "CBRS"
    },
    {
-    "symbol": "EXK",
+    "catalyst": "$2.6B First Majestic deal, 32% premium",
+    "change": "+16.27%",
     "name": "Endeavour Silver",
     "price": 7.79,
-    "change": "+16.27%",
-    "catalyst": "$2.6B First Majestic deal, 32% premium"
+    "symbol": "EXK"
    }
   ]
  },
@@ -879,7 +879,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 317,
+ "version": 318,
  "waiting": [
   "X handle pick: LetMeAddressTV or keep ShowtimeLV26",
   "Romelus dispute outcome - by Jan 10, 2027",
