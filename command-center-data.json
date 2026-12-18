@@ -107,7 +107,7 @@
   "Partner Program APPLIED Dec 14",
   "YPP Step 2 Done - review is next",
   "Subscribers 1,020 - goal met",
-  "Instagram 962 followers"
+  "Instagram 963 followers"
  ],
  "distribution": {
   "facebook": 11,
@@ -151,12 +151,12 @@
     "subject": "We rebuilt AI Producer, here are 150 free credits to try it"
    },
    {
-    "from": "Expedia.com",
-    "subject": "Don’t miss hotel deals under $150"
+    "from": "Grok Bot",
+    "subject": "Give your wallet a year-end check-up"
    },
    {
-    "from": "Reddit",
-    "subject": "\"Starting a Brand New YouTube Channel in 2026 – What Mistakes Should I Avoi...\""
+    "from": "Expedia.com",
+    "subject": "Don’t miss hotel deals under $150"
    }
   ]
  },
@@ -214,19 +214,19 @@
   "asOf": "Dec 17, 2026",
   "items": [
    {
-    "source": "Club Shay Shay",
-    "title": "Ice Cube & Mike Epps Got Real About Their Fallouts",
-    "views": "4.2M"
+    "source": "BETNetworks",
+    "title": "Iyanla Fix My Life: Aubrey O'Day Talks 'Fame' 'Love' & 'Danity Kane'",
+    "views": "618K"
    },
    {
-    "source": "Listen and Laugh",
-    "title": "Katt Williams Talks About His Nine Lives",
-    "views": "6.5M"
+    "source": "Rickey Smiley",
+    "title": "How Druski Became The GOAT of Comedy",
+    "views": "356K"
    },
    {
-    "source": "ALL URBAN CENTRAL",
-    "title": "Katt Williams Responds to Kevin Hart & Cedric",
-    "views": "2.5M"
+    "source": "THE BIG FACTS NETWORK",
+    "title": "PERSPECTIVES with Bank",
+    "views": "249K"
    }
   ],
   "keywords": [
@@ -245,9 +245,9 @@
   ]
  },
  "instagram": {
-  "followers": 962,
+  "followers": 963,
   "handle": "@letmeaddressthis",
-  "posts": 88
+  "posts": 89
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -849,7 +849,7 @@
   "followers": 47,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1451,
+  "likes": 1452,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -876,20 +876,20 @@
  ],
  "traction": [
   {
-   "title": "Did You Put That in Your VOWS?!",
-   "views": 399
+   "title": "Did You Put Hands On ...?",
+   "views": 452
   },
   {
-   "title": "He Hid His Job Loss Before the Wedding",
+   "title": "He Hid A Whole Family For 16 Years",
    "views": 12
   },
   {
-   "title": "She's Married — Her Fiancé Doesn't Know",
+   "title": "She's Married… But Living With Another Man?! 👀",
    "views": 9
   }
  ],
  "updatedBy": "Brain",
- "version": 321,
+ "version": 322,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
@@ -917,21 +917,21 @@
   "subscribers": 1020,
   "top48h": [
    {
-    "title": "Did You Put That in Your VOWS?!",
-    "views": 399
+    "title": "Did You Put Hands On ...?",
+    "views": 452
    },
    {
-    "title": "He Hid His Job Loss Before the Wedding",
+    "title": "He Hid A Whole Family For 16 Years",
     "views": 12
    },
    {
-    "title": "She's Married — Her Fiancé Doesn't Know",
+    "title": "She's Married… But Living With Another Man?! 👀",
     "views": 9
    }
   ],
   "views28d": 43649,
   "views365d": 94400,
-  "viewsLast48h": 520,
+  "viewsLast48h": 567,
   "watchHours": 4000,
   "watchHours28d": 4648.7,
   "watchHoursGoal": 4000,
