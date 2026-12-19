@@ -104,11 +104,11 @@
  ],
  "dataDate": "2026-12-18",
  "digest": [
+  "Kidnap published Dec 18 5 PM",
   "Other Family published Dec 18",
   "Business on Blast delivered Dec 17",
   "Partner Program APPLIED Dec 14",
-  "Subscribers 1,020 - goal met",
-  "Instagram 964 followers"
+  "Subscribers 1,020 - goal met"
  ],
  "distribution": {
   "facebook": 11,
@@ -215,19 +215,19 @@
   "asOf": "Dec 18, 2026",
   "items": [
    {
-    "source": "BETNetworks",
-    "title": "Iyanla: Fix My Life - Oprah & Iyanla: 'I'm Trying to Put the Pieces Together' | OWN",
-    "views": "619K"
+    "source": "Club Shay Shay",
+    "title": "Ice Cube & Mike Epps On Friday, Katt Williams, Diddy & JLo | CLUB SHAY SHAY",
+    "views": "4.2M"
    },
    {
-    "source": "THE BIG FACTS NETWORK",
-    "title": "PERSPEKTIVES W/ BIG BANK FEAT. DR. CHEYENNE BRYANT",
-    "views": "249K"
+    "source": "Listen and Laugh",
+    "title": "Katt Williams Talks About His Nine Lives",
+    "views": "6.6M"
    },
    {
-    "source": "Rickey Smiley",
-    "title": "How Druski Went From Internet Comedian to Super Bowl Commercial Star | Rickey Smiley",
-    "views": "360K"
+    "source": "ALL URBAN CENTRAL",
+    "title": "Katt Williams RESPONDS To Being ROASTED On The Internet!",
+    "views": "2.5M"
    }
   ],
   "keywords": [
@@ -248,7 +248,7 @@
  "instagram": {
   "followers": 964,
   "handle": "@letmeaddressthis",
-  "posts": 92
+  "posts": 93
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -273,8 +273,8 @@
    "video": "Business on Blast"
   },
   {
-   "note": "Delivered by Jaline Dec 16 - scheduled Dec 18 5:00 PM PT",
-   "stage": "Packaged",
+   "note": "Published Dec 18 5:00 PM PT - locals clock slot",
+   "stage": "Done",
    "video": "Cutlers Court - Kidnap"
   },
   {
@@ -852,10 +852,10 @@
  },
  "tiktok": {
   "comments": 115,
-  "followers": 50,
+  "followers": 51,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1515,
+  "likes": 1518,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -877,7 +877,7 @@
   },
   {
    "time": "Today",
-   "title": "Dec 18 pair: Other Family + Kidnap"
+   "title": "Dec 18 pair live: Other Family + Kidnap"
   }
  ],
  "traction": [
@@ -886,16 +886,16 @@
    "views": 901
   },
   {
-   "title": "He Hid His Job Loss for 3 Months - Then She Found Out!",
-   "views": 13
+   "title": "She Begged Her Man for Intimacy — While Cheating on Him for Two Years?",
+   "views": 9
   },
   {
-   "title": "She Begged Him to Stay - But He Still Left",
+   "title": "He Hid His Job Loss Before the Wedding — Did She Love Him or What He Provided?",
    "views": 9
   }
  ],
  "updatedBy": "Brain",
- "version": 327,
+ "version": 328,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
@@ -927,17 +927,17 @@
     "views": 901
    },
    {
-    "title": "He Hid His Job Loss for 3 Months - Then She Found Out!",
-    "views": 13
+    "title": "She Begged Her Man for Intimacy — While Cheating on Him for Two Years?",
+    "views": 9
    },
    {
-    "title": "She Begged Him to Stay - But He Still Left",
+    "title": "He Hid His Job Loss Before the Wedding — Did She Love Him or What He Provided?",
     "views": 9
    }
   ],
   "views28d": 43649,
   "views365d": 95186,
-  "viewsLast48h": 996,
+  "viewsLast48h": 992,
   "watchHours": 4000,
   "watchHours28d": 4648.7,
   "watchHoursGoal": 4000,
