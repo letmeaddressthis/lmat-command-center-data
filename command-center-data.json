@@ -53,7 +53,7 @@
   }
  ],
  "calendar": {
-  "date": "Fri Dec 18, 2026",
+  "date": "Sat Dec 19, 2026",
   "items": [
    {
     "time": "10:00 AM",
@@ -72,9 +72,10 @@
  },
  "checklist": [
   "## KING",
-  "Film TC extortion - #08",
-  "Film Divorce Ct Rodgers - #09",
-  "Send recordings to Jaline",
+  "Film Memphis Q4 - #01",
+  "Film Memphis Q5 - #02",
+  "Film TC Amazing Husband - #03",
+  "Load Abuse in Studio",
   "## ASSISTANT",
   "Edit: Sutton-Davis",
   "Then: Slade",
@@ -102,11 +103,11 @@
    "label": "Publer renewal"
   }
  ],
- "dataDate": "2026-12-18",
+ "dataDate": "2026-12-19",
  "digest": [
-  "Kidnap published Dec 18 5 PM",
-  "Other Family published Dec 18",
-  "Business on Blast delivered Dec 17",
+  "Business on Blast sched Dec 19 11:30 AM",
+  "Dec 19 slate: Memphis Q4, Q5, Amazing Husband",
+  "Abuse edit done - awaiting King's load",
   "Partner Program APPLIED Dec 14",
   "Subscribers 1,020 - goal met"
  ],
@@ -121,7 +122,7 @@
  "facebook": {
   "contentMonetization": "Invite-only - Page is on the waitlist",
   "engagement": 170,
-  "followers": 2049,
+  "followers": 2046,
   "follows28d": 1714,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -138,7 +139,7 @@
   "threeSecondViews": 7600,
   "url": "facebook.com/LetMeAddressThis",
   "username": "LetMeAddressThis",
-  "views28d": 28386
+  "views28d": 28986
  },
  "gmail": {
   "items": [
@@ -148,15 +149,15 @@
    },
    {
     "from": "Even Realities",
-    "subject": "A Gift for Better Days"
+    "subject": "Be in the Moment: Connecting Across Languages and Cultures"
+   },
+   {
+    "from": "Reddit",
+    "subject": "\"Literally no impressions after a month of original content\""
    },
    {
     "from": "Fiverr",
     "subject": "Reminder to privately rate your recent order"
-   },
-   {
-    "from": "Reddit",
-    "subject": "\"20 days, 3 videos, 146k views, 1.2k subs, 4.1k watch hours. Here's how I d...\""
    }
   ],
   "unreadCount": 201
@@ -212,21 +213,21 @@
   }
  ],
  "ideas": {
-  "asOf": "Dec 18, 2026",
+  "asOf": "Dec 19, 2026",
   "items": [
    {
     "source": "Club Shay Shay",
-    "title": "Ice Cube & Mike Epps On Friday, New Movie & Dave Chappelle's Surprise Visit | CLUB SHAY SHAY",
+    "title": "Ice Cube & Mike Epps EXPOSE Shannon Sharpe — 'We Lost All Respect For You!'",
     "views": "4.2M"
    },
    {
     "source": "Listen and Laugh",
-    "title": "Katt Williams Talks Club Shay Shay Interview, Calls Out The Comedy Elite",
+    "title": "Katt Williams Talks About His Nine Lives",
     "views": "6.6M"
    },
    {
     "source": "ALL URBAN CENTRAL",
-    "title": "Katt Williams RESPONDS To DL Hughley & Steve Harvey's Criticism Of Club Shay Shay Interview!",
+    "title": "Katt Williams RESPONDS To Steve Harvey's Comment About Him Being Jealous!",
     "views": "2.5M"
    }
   ],
@@ -246,7 +247,7 @@
   ]
  },
  "instagram": {
-  "followers": 964,
+  "followers": 962,
   "handle": "@letmeaddressthis",
   "posts": 93
  },
@@ -268,7 +269,7 @@
    "video": "Other Family"
   },
   {
-   "note": "Delivered by Jaline Dec 17 night - QA clean",
+   "note": "Scheduled Dec 19 11:30 AM PT in Studio - locals clock slot",
    "stage": "Packaged",
    "video": "Business on Blast"
   },
@@ -769,12 +770,12 @@
   }
  ],
  "statsAsOf": {
-  "facebook": "2026-12-18",
-  "instagram": "2026-12-18",
+  "facebook": "2026-12-19",
+  "instagram": "2026-12-19",
   "personal": "2026-12-18",
-  "tiktok": "2026-12-18",
+  "tiktok": "2026-12-19",
   "x": "2026-12-11",
-  "youtube": "2026-12-18"
+  "youtube": "2026-12-19"
  },
  "stocks": {
   "asOf": "Fri Dec 18 close",
@@ -852,24 +853,24 @@
  },
  "tiktok": {
   "comments": 115,
-  "followers": 51,
+  "followers": 52,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1523,
+  "likes": 1570,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
   "videoViews60d": "27K"
  },
  "today": [
-  "1. Shoot 2 videos (office) - 10:00 AM",
-  "2. Dec 18 pair publishes - locals clock test",
+  "1. Shoot 3 videos (office) - 10:00 AM",
+  "2. Business on Blast publishes - 11:30 AM",
   "3. Descript edit + upload - 7:00 PM"
  ],
  "todayStatus": [
   {
    "time": "10:00 AM",
-   "title": "Shoot: TC extortion + Divorce Ct"
+   "title": "Shoot: Memphis Q4/Q5 + Amazing Husband"
   },
   {
    "time": "Now",
@@ -877,25 +878,25 @@
   },
   {
    "time": "Today",
-   "title": "Dec 18 pair live: Other Family + Kidnap"
+   "title": "Business on Blast sched 11:30 AM"
   }
  ],
  "traction": [
   {
    "title": "Did You Put That in Your VOWS?!",
-   "views": 891
+   "views": 540
   },
   {
-   "title": "She Begged For The Truth, Then Asked For Divorce",
-   "views": 8
+   "title": "Do Black Women Create Their Own Single Motherhood?",
+   "views": 6
   },
   {
-   "title": "Do Black Women Cheat Less Or Just Hide It Better?",
-   "views": 7
+   "title": "He Had a Whole Other Family For Years and His Wife Had No Idea",
+   "views": 6
   }
  ],
  "updatedBy": "Brain",
- "version": 329,
+ "version": 330,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
@@ -924,20 +925,20 @@
   "top48h": [
    {
     "title": "Did You Put That in Your VOWS?!",
-    "views": 891
+    "views": 540
    },
    {
-    "title": "She Begged For The Truth, Then Asked For Divorce",
-    "views": 8
+    "title": "Do Black Women Create Their Own Single Motherhood?",
+    "views": 6
    },
    {
-    "title": "Do Black Women Cheat Less Or Just Hide It Better?",
-    "views": 7
+    "title": "He Had a Whole Other Family For Years and His Wife Had No Idea",
+    "views": 6
    }
   ],
   "views28d": 43649,
-  "views365d": 95186,
-  "viewsLast48h": 982,
+  "views365d": 95428,
+  "viewsLast48h": 610,
   "watchHours": 4000,
   "watchHours28d": 4648.7,
   "watchHoursGoal": 4000,
