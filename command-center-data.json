@@ -122,7 +122,7 @@
  "facebook": {
   "contentMonetization": "Invite-only - Page is on the waitlist",
   "engagement": 170,
-  "followers": 2046,
+  "followers": 2045,
   "follows28d": 1714,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -217,7 +217,7 @@
   "items": [
    {
     "source": "Club Shay Shay",
-    "title": "Ice Cube & Mike Epps EXPOSE Shannon Sharpe — 'We Lost All Respect For You!'",
+    "title": "Ice Cube & Mike Epps Answer the Internet's Most Searched Questions",
     "views": "4.2M"
    },
    {
@@ -227,7 +227,7 @@
    },
    {
     "source": "ALL URBAN CENTRAL",
-    "title": "Katt Williams RESPONDS To Steve Harvey's Comment About Him Being Jealous!",
+    "title": "Katt Williams RESPONDS To Stephen A. Smith & Cam'ron Criticism About His Club Shay Shay Interview",
     "views": "2.5M"
    }
   ],
@@ -249,7 +249,7 @@
  "instagram": {
   "followers": 962,
   "handle": "@letmeaddressthis",
-  "posts": 93
+  "posts": 94
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -884,19 +884,19 @@
  "traction": [
   {
    "title": "Did You Put That in Your VOWS?!",
-   "views": 540
+   "views": 498
   },
   {
-   "title": "Do Black Women Create Their Own Single Motherhood?",
+   "title": "Do Black Women Cheat Differently?",
    "views": 6
   },
   {
-   "title": "He Had a Whole Other Family For Years and His Wife Had No Idea",
+   "title": "He Had a Whole Other Family... and Called It Loyalty?",
    "views": 6
   }
  ],
  "updatedBy": "Brain",
- "version": 330,
+ "version": 331,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
@@ -925,20 +925,20 @@
   "top48h": [
    {
     "title": "Did You Put That in Your VOWS?!",
-    "views": 540
+    "views": 498
    },
    {
-    "title": "Do Black Women Create Their Own Single Motherhood?",
+    "title": "Do Black Women Cheat Differently?",
     "views": 6
    },
    {
-    "title": "He Had a Whole Other Family For Years and His Wife Had No Idea",
+    "title": "He Had a Whole Other Family... and Called It Loyalty?",
     "views": 6
    }
   ],
   "views28d": 43649,
   "views365d": 95428,
-  "viewsLast48h": 610,
+  "viewsLast48h": 568,
   "watchHours": 4000,
   "watchHours28d": 4648.7,
   "watchHoursGoal": 4000,
