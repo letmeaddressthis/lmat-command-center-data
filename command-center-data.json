@@ -141,7 +141,6 @@
   "views28d": 29467
  },
  "gmail": {
-  "unreadCount": 201,
   "items": [
    {
     "from": "John Jonas",
@@ -159,7 +158,8 @@
     "from": "Fiverr",
     "subject": "Reminder to privately rate your recent order"
    }
-  ]
+  ],
+  "unreadCount": 201
  },
  "heatSeek": [
   {
@@ -246,9 +246,9 @@
   ]
  },
  "instagram": {
-  "followers": 969,
+  "followers": 974,
   "handle": "@letmeaddressthis",
-  "posts": 113
+  "posts": 114
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -773,7 +773,7 @@
   "instagram": "2026-12-20",
   "personal": "2026-12-18",
   "tiktok": "2026-12-20",
-  "x": "2026-12-11",
+  "x": "2026-12-20",
   "youtube": "2026-12-20"
  },
  "stocks": {
@@ -855,7 +855,7 @@
   "followers": 54,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1634,
+  "likes": 1635,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -883,20 +883,20 @@
  ],
  "traction": [
   {
-   "title": "Did You Put That in Your VOWS?!",
-   "views": 37
+   "title": "Did You Put Her in the Man...",
+   "views": 12
   },
   {
-   "title": "Do traditional gender roles still make sense in modern relationships? 👀 Should responsibilities be",
+   "title": "Do traditional women make...",
    "views": 7
   },
   {
-   "title": "He Had a Whole Other Family for 17 Years — She Found Out at the Funeral?",
-   "views": 6
+   "title": "Do Black Women Get Punish...",
+   "views": 5
   }
  ],
  "updatedBy": "Brain",
- "version": 337,
+ "version": 338,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
@@ -906,7 +906,7 @@
   "followers": 12,
   "following": 29,
   "handle": "ShowtimeLV26",
-  "posts": 46
+  "posts": 51
  },
  "youtube": {
   "channel": "Let Me Address This TV",
@@ -924,21 +924,21 @@
   "subscribers": 1020,
   "top48h": [
    {
-    "title": "Did You Put That in Your VOWS?!",
-    "views": 37
+    "title": "Did You Put Her in the Man...",
+    "views": 12
    },
    {
-    "title": "Do traditional gender roles still make sense in modern relationships? 👀 Should responsibilities be",
+    "title": "Do traditional women make...",
     "views": 7
    },
    {
-    "title": "He Had a Whole Other Family for 17 Years — She Found Out at the Funeral?",
-    "views": 6
+    "title": "Do Black Women Get Punish...",
+    "views": 5
    }
   ],
   "views28d": 43649,
   "views365d": 95428,
-  "viewsLast48h": 93,
+  "viewsLast48h": 83,
   "watchHours": 4000,
   "watchHours28d": 4648.7,
   "watchHoursGoal": 4000,
