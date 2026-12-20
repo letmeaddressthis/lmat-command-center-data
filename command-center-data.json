@@ -121,7 +121,7 @@
  "facebook": {
   "contentMonetization": "Invite-only - Page is on the waitlist",
   "engagement": 170,
-  "followers": 2042,
+  "followers": 2040,
   "follows28d": 1714,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -246,7 +246,7 @@
   ]
  },
  "instagram": {
-  "followers": 966,
+  "followers": 969,
   "handle": "@letmeaddressthis",
   "posts": 113
  },
@@ -855,7 +855,7 @@
   "followers": 54,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1633,
+  "likes": 1634,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -896,7 +896,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 336,
+ "version": 337,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
@@ -938,7 +938,7 @@
   ],
   "views28d": 43649,
   "views365d": 95428,
-  "viewsLast48h": 103,
+  "viewsLast48h": 93,
   "watchHours": 4000,
   "watchHours28d": 4648.7,
   "watchHoursGoal": 4000,
