@@ -53,7 +53,7 @@
   }
  ],
  "calendar": {
-  "date": "Sat Dec 19, 2026",
+  "date": "Sun Dec 20, 2026",
   "items": [
    {
     "time": "10:00 AM",
@@ -72,10 +72,9 @@
  },
  "checklist": [
   "## KING",
-  "Film Memphis Q4 - #01",
-  "Film Memphis Q5 - #02",
-  "Film TC Amazing Husband - #03",
-  "Load Abuse in Studio",
+  "Film TC Knew From Day One - #01",
+  "Film George v. George - #02",
+  "Send recordings to Jaline",
   "## ASSISTANT",
   "Edit: Sutton-Davis",
   "Then: Slade",
@@ -103,7 +102,7 @@
    "label": "Publer renewal"
   }
  ],
- "dataDate": "2026-12-19",
+ "dataDate": "2026-12-20",
  "digest": [
   "Business on Blast sched Dec 19 11:30 AM",
   "Dec 19 slate: Memphis Q4, Q5, Amazing Husband",
@@ -139,7 +138,7 @@
   "threeSecondViews": 7600,
   "url": "facebook.com/LetMeAddressThis",
   "username": "LetMeAddressThis",
-  "views28d": 28987
+  "views28d": 29467
  },
  "gmail": {
   "unreadCount": 201,
@@ -154,11 +153,11 @@
    },
    {
     "from": "Reddit",
-    "subject": "\"YouTube terminated my channel for \"Spam, deceptive practices and scams\"\""
+    "subject": "\"Literally no impressions after a month of original content\""
    },
    {
-    "from": "Reddit",
-    "subject": "\"Literally no impressions after a month of original content\""
+    "from": "Fiverr",
+    "subject": "Reminder to privately rate your recent order"
    }
   ]
  },
@@ -247,9 +246,9 @@
   ]
  },
  "instagram": {
-  "followers": 963,
+  "followers": 966,
   "handle": "@letmeaddressthis",
-  "posts": 100
+  "posts": 113
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -770,12 +769,12 @@
   }
  ],
  "statsAsOf": {
-  "facebook": "2026-12-19",
-  "instagram": "2026-12-19",
+  "facebook": "2026-12-20",
+  "instagram": "2026-12-20",
   "personal": "2026-12-18",
-  "tiktok": "2026-12-19",
+  "tiktok": "2026-12-20",
   "x": "2026-12-11",
-  "youtube": "2026-12-19"
+  "youtube": "2026-12-20"
  },
  "stocks": {
   "asOf": "Fri Dec 18 close",
@@ -856,47 +855,48 @@
   "followers": 54,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1618,
+  "likes": 1633,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
   "videoViews60d": "27K"
  },
  "today": [
-  "1. Shoot 3 videos (office) - 10:00 AM",
-  "2. Business on Blast publishes - 11:30 AM",
-  "3. Descript edit + upload - 7:00 PM"
+  "1. Shoot 2 videos (office) - 10:00 AM",
+  "2. Abuse publishes - 11:30 AM",
+  "3. Situationship publishes - 5:00 PM",
+  "4. Descript edit + upload - 7:00 PM"
  ],
  "todayStatus": [
   {
    "time": "10:00 AM",
-   "title": "Shoot: Memphis Q4/Q5 + Amazing Husband"
+   "title": "Shoot: TC Tampa + George v. George"
   },
   {
-   "time": "Now",
-   "title": "YPP Step 2 Done - Step 3 next"
+   "time": "11:30 AM",
+   "title": "Abuse publishes"
   },
   {
-   "time": "Today",
-   "title": "Business on Blast sched 11:30 AM"
+   "time": "5:00 PM",
+   "title": "Situationship publishes"
   }
  ],
  "traction": [
   {
-   "title": "Did You Put Your Hands On My Child?",
-   "views": 244
+   "title": "Did You Put That in Your VOWS?!",
+   "views": 37
   },
   {
-   "title": "He Had to Have Her Before the Wedding",
+   "title": "Do traditional gender roles still make sense in modern relationships? 👀 Should responsibilities be",
+   "views": 7
+  },
+  {
+   "title": "He Had a Whole Other Family for 17 Years — She Found Out at the Funeral?",
    "views": 6
-  },
-  {
-   "title": "Do Black People Always Play the Race Card?",
-   "views": 5
   }
  ],
  "updatedBy": "Brain",
- "version": 335,
+ "version": 336,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
@@ -924,21 +924,21 @@
   "subscribers": 1020,
   "top48h": [
    {
-    "title": "Did You Put Your Hands On My Child?",
-    "views": 244
+    "title": "Did You Put That in Your VOWS?!",
+    "views": 37
    },
    {
-    "title": "He Had to Have Her Before the Wedding",
+    "title": "Do traditional gender roles still make sense in modern relationships? 👀 Should responsibilities be",
+    "views": 7
+   },
+   {
+    "title": "He Had a Whole Other Family for 17 Years — She Found Out at the Funeral?",
     "views": 6
-   },
-   {
-    "title": "Do Black People Always Play the Race Card?",
-    "views": 5
    }
   ],
   "views28d": 43649,
   "views365d": 95428,
-  "viewsLast48h": 301,
+  "viewsLast48h": 103,
   "watchHours": 4000,
   "watchHours28d": 4648.7,
   "watchHoursGoal": 4000,
