@@ -121,7 +121,7 @@
  "facebook": {
   "contentMonetization": "Invite-only - Page is on the waitlist",
   "engagement": 170,
-  "followers": 2039,
+  "followers": 2038,
   "follows28d": 1714,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -138,7 +138,7 @@
   "threeSecondViews": 7600,
   "url": "facebook.com/LetMeAddressThis",
   "username": "LetMeAddressThis",
-  "views28d": 29467
+  "views28d": 29468
  },
  "gmail": {
   "items": [
@@ -152,7 +152,7 @@
    },
    {
     "from": "Reddit",
-    "subject": "\"Literally no impressions after a month of original content\""
+    "subject": "\"Just posted my first video 3 hours back, when YouTube starts pushing it to...\""
    },
    {
     "from": "Fiverr",
@@ -212,22 +212,22 @@
   }
  ],
  "ideas": {
-  "asOf": "Dec 19, 2026",
+  "asOf": "Dec 20, 2026",
   "items": [
    {
-    "source": "Club Shay Shay",
-    "title": "Ice Cube & Mike Epps Talk Friday 4, Chris Tucker, Katt Williams, Druski & More!",
-    "views": "4.2M"
+    "source": "BETNetworks",
+    "title": "Iyanla Vanzant Reveals Why She Stepped Away From OWN and What Comes Next",
+    "views": "621K"
    },
    {
-    "source": "Listen and Laugh",
-    "title": "Katt Williams Talks About His Nine Lives",
-    "views": "6.6M"
+    "source": "Rickey Smiley",
+    "title": "How Druski's comedy is going viral | The Rickey Smiley Morning Show Podcast",
+    "views": "366K"
    },
    {
-    "source": "ALL URBAN CENTRAL",
-    "title": "Katt Williams RESPONDS To Steve Harvey's Comments On His Comedy Career!",
-    "views": "2.5M"
+    "source": "THE BIG FACTS NETWORK",
+    "title": "PERSPECTIVES WITH BANK PRESENTS: 24 HOURS IN ATLANTA FEATURING LARRY JUNE",
+    "views": "251K"
    }
   ],
   "keywords": [
@@ -246,9 +246,9 @@
   ]
  },
  "instagram": {
-  "followers": 979,
+  "followers": 987,
   "handle": "@letmeaddressthis",
-  "posts": 115
+  "posts": 116
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -855,7 +855,7 @@
   "followers": 54,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1635,
+  "likes": 1658,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -896,7 +896,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 339,
+ "version": 340,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
@@ -911,7 +911,7 @@
  "youtube": {
   "channel": "Let Me Address This TV",
   "deadline": "Applied Dec 14, 2026",
-  "displayWatchHours365": 5201.3,
+  "displayWatchHours365": 5211.7,
   "handle": "@letmeaddressthis",
   "hoursGap": 0,
   "qualifiedHoursAsOf": "2026-12-14",
@@ -937,11 +937,11 @@
    }
   ],
   "views28d": 43649,
-  "views365d": 95428,
+  "views365d": 95461,
   "viewsLast48h": 83,
   "watchHours": 4000,
   "watchHours28d": 4648.7,
   "watchHoursGoal": 4000,
-  "yppStatus": "Applied Dec 14, 2026 - Step 1 Done; Step 2 AdSense Done (verified Dec 16, 2026); Step 3 channel review not started"
+  "yppStatus": "Applied Dec 14, 2026 - Step 1 Done; Step 2 AdSense Done; Step 3 channel review in review (verified Dec 20, 2026)"
  }
 }
