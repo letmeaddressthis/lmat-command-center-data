@@ -156,7 +156,7 @@
    },
    {
     "from": "Reddit",
-    "subject": "\"Just posted my first video 3 hours back, when YouTube starts pushing it to...\""
+    "subject": "\"How long did it take you to get monetised\""
    }
   ],
   "unreadCount": 201
@@ -246,9 +246,9 @@
   ]
  },
  "instagram": {
-  "followers": 1014,
+  "followers": 1015,
   "handle": "@letmeaddressthis",
-  "posts": 138
+  "posts": 139
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -780,53 +780,53 @@
   "asOf": "Mon Dec 21 close",
   "items": [
    {
-    "symbol": "CSBR",
+    "catalyst": "$880M Ipsen licensing deal",
+    "change": "+94.07%",
     "name": "Champions Oncology",
     "price": 13.1,
-    "change": "+94.07%",
-    "catalyst": "$880M Ipsen licensing deal"
+    "symbol": "CSBR"
    },
    {
-    "symbol": "CARS",
+    "catalyst": "Capital One acquisition at $17/share",
+    "change": "+31.96%",
     "name": "Cars.com",
     "price": 16.93,
-    "change": "+31.96%",
-    "catalyst": "Capital One acquisition at $17/share"
+    "symbol": "CARS"
    },
    {
-    "symbol": "ASTS",
+    "catalyst": "Carrier JV picks it as satellite partner",
+    "change": "+16.75%",
     "name": "AST SpaceMobile",
     "price": 32.83,
-    "change": "+16.75%",
-    "catalyst": "Carrier JV picks it as satellite partner"
+    "symbol": "ASTS"
    },
    {
-    "symbol": "HAWK",
+    "catalyst": "Morgan Stanley Overweight, $26 target",
+    "change": "+12.69%",
     "name": "HawkEye 360",
     "price": 23.0,
-    "change": "+12.69%",
-    "catalyst": "Morgan Stanley Overweight, $26 target"
+    "symbol": "HAWK"
    },
    {
-    "symbol": "RBLX",
+    "catalyst": "Oppenheimer raises PT to $84 from $55",
+    "change": "+10.26%",
     "name": "Roblox",
     "price": 79.22,
-    "change": "+10.26%",
-    "catalyst": "Oppenheimer raises PT to $84 from $55"
+    "symbol": "RBLX"
    },
    {
-    "symbol": "RIVN",
+    "catalyst": "Autonomous driving / robotaxi momentum",
+    "change": "+10.26%",
     "name": "Rivian Automotive",
     "price": 13.86,
-    "change": "+10.26%",
-    "catalyst": "Autonomous driving / robotaxi momentum"
+    "symbol": "RIVN"
    },
    {
-    "symbol": "XE",
+    "catalyst": "Amazon/Vistra Beaver Valley nuclear project",
+    "change": "+9.25%",
     "name": "X-energy",
     "price": 10.39,
-    "change": "+9.25%",
-    "catalyst": "Amazon/Vistra Beaver Valley nuclear project"
+    "symbol": "XE"
    }
   ]
  },
@@ -855,7 +855,7 @@
   "followers": 55,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1690,
+  "likes": 1692,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -890,7 +890,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 346,
+ "version": 347,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
