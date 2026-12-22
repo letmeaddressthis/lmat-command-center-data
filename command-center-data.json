@@ -53,7 +53,7 @@
   }
  ],
  "calendar": {
-  "date": "Mon Dec 21, 2026",
+  "date": "Tue Dec 22, 2026",
   "items": [
    {
     "time": "10:00 AM",
@@ -72,14 +72,12 @@
  },
  "checklist": [
   "## KING",
-  "Film TC She Was 19 - #01",
-  "Film Baseball Bat case - #02",
+  "Film 2 videos (office)",
   "Send recordings to Jaline",
   "## ASSISTANT",
   "Edit: Sutton-Davis",
   "Then: Slade",
   "## BRAIN",
-  "YPP watch: Step 3 start",
   "Feed refresh + traction",
   "9:30 PM distribution audit",
   "Check Jaline's finished work"
@@ -102,13 +100,13 @@
    "label": "Publer renewal"
   }
  ],
- "dataDate": "2026-12-21",
+ "dataDate": "2026-12-22",
  "digest": [
+  "Dec 22 slate: 10 Shorts on MTR clock",
   "Business on Blast sched Dec 19 11:30 AM",
-  "Dec 19 slate: Memphis Q4, Q5, Amazing Husband",
-  "Abuse edit done - awaiting King's load",
   "Partner Program APPLIED Dec 14",
-  "Subscribers 1,020 - goal met"
+  "Subscribers 1,020 - goal met",
+  "Pittsburgh + Tampa filmed Dec 21"
  ],
  "distribution": {
   "facebook": 11,
@@ -121,7 +119,7 @@
  "facebook": {
   "contentMonetization": "Invite-only - Page is on the waitlist",
   "engagement": 170,
-  "followers": 2034,
+  "followers": 2035,
   "follows28d": 1714,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -138,7 +136,7 @@
   "threeSecondViews": 7600,
   "url": "facebook.com/LetMeAddressThis",
   "username": "LetMeAddressThis",
-  "views28d": 28100
+  "views28d": 27795
  },
  "gmail": {
   "items": [
@@ -246,9 +244,9 @@
   ]
  },
  "instagram": {
-  "followers": 1015,
+  "followers": 1026,
   "handle": "@letmeaddressthis",
-  "posts": 139
+  "posts": 141
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -769,64 +767,64 @@
   }
  ],
  "statsAsOf": {
-  "facebook": "2026-12-21",
-  "instagram": "2026-12-21",
-  "personal": "2026-12-18",
-  "tiktok": "2026-12-21",
+  "facebook": "2026-12-22",
+  "instagram": "2026-12-22",
+  "personal": "2026-12-22",
+  "tiktok": "2026-12-22",
   "x": "2026-12-20",
   "youtube": "2026-12-20"
  },
  "stocks": {
-  "asOf": "Mon Dec 21 close",
+  "asOf": "Tue Dec 22 intraday",
   "items": [
    {
-    "catalyst": "$880M Ipsen licensing deal",
-    "change": "+94.07%",
-    "name": "Champions Oncology",
-    "price": 13.1,
-    "symbol": "CSBR"
+    "symbol": "SIF",
+    "name": "SIFCO Industries",
+    "price": 31.89,
+    "change": "+47.16%",
+    "catalyst": "Arcline $32.34 cash buyout, ~$230M deal"
    },
    {
-    "catalyst": "Capital One acquisition at $17/share",
-    "change": "+31.96%",
-    "name": "Cars.com",
-    "price": 16.93,
-    "symbol": "CARS"
+    "symbol": "WYY",
+    "name": "WidePoint",
+    "price": 10.89,
+    "change": "+24.47%",
+    "catalyst": "$3.1B DHS CWMS 3.0 contract award"
    },
    {
-    "catalyst": "Carrier JV picks it as satellite partner",
-    "change": "+16.75%",
-    "name": "AST SpaceMobile",
-    "price": 32.83,
-    "symbol": "ASTS"
+    "symbol": "FLO",
+    "name": "Flowers Foods",
+    "price": 5.32,
+    "change": "+16.56%",
+    "catalyst": "Hestia 7.2% activist stake, board push"
    },
    {
-    "catalyst": "Morgan Stanley Overweight, $26 target",
-    "change": "+12.69%",
-    "name": "HawkEye 360",
-    "price": 23.0,
-    "symbol": "HAWK"
+    "symbol": "USAR",
+    "name": "USA Rare Earth",
+    "price": 5.81,
+    "change": "+11.73%",
+    "catalyst": "Rare earth rally on chip export bill"
    },
    {
-    "catalyst": "Oppenheimer raises PT to $84 from $55",
-    "change": "+10.26%",
-    "name": "Roblox",
-    "price": 79.22,
-    "symbol": "RBLX"
+    "symbol": "MP",
+    "name": "MP Materials",
+    "price": 39.86,
+    "change": "+11.26%",
+    "catalyst": "Chip export bill + Pentagon magnet ban Jan 1"
    },
    {
-    "catalyst": "Autonomous driving / robotaxi momentum",
-    "change": "+10.26%",
-    "name": "Rivian Automotive",
-    "price": 13.86,
-    "symbol": "RIVN"
+    "symbol": "EXE",
+    "name": "Expand Energy",
+    "price": 85.59,
+    "change": "+4.59%",
+    "catalyst": "Nat gas futures up on winter weather risk"
    },
    {
-    "catalyst": "Amazon/Vistra Beaver Valley nuclear project",
-    "change": "+9.25%",
-    "name": "X-energy",
-    "price": 10.39,
-    "symbol": "XE"
+    "symbol": "GILD",
+    "name": "Gilead Sciences",
+    "price": 161.82,
+    "change": "+3.96%",
+    "catalyst": "FDA cleared Zenddmya cell therapy"
    }
   ]
  },
@@ -855,7 +853,7 @@
   "followers": 55,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1692,
+  "likes": 1694,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -890,7 +888,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 347,
+ "version": 348,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
@@ -936,6 +934,6 @@
   "watchHours": 4000,
   "watchHours28d": 4648.7,
   "watchHoursGoal": 4000,
-  "yppStatus": "Applied Dec 14, 2026 - Step 1 Done; Step 2 AdSense Done; Step 3 channel review in review (verified Dec 20, 2026)"
+  "yppStatus": "Applied Dec 14, 2026 - Step 1 Done; Step 2 AdSense Not started; Step 3 Not started (verified Dec 22, 2026)"
  }
 }
