@@ -53,7 +53,7 @@
   }
  ],
  "calendar": {
-  "date": "Tue Dec 22, 2026",
+  "date": "Wed Dec 23, 2026",
   "items": [
    {
     "time": "10:00 AM",
@@ -100,9 +100,9 @@
    "label": "Publer renewal"
   }
  ],
- "dataDate": "2026-12-22",
+ "dataDate": "2026-12-23",
  "digest": [
-  "Dec 22 slate: 10 Shorts on MTR clock",
+  "Dec 23 slate: 10 Shorts on MTR clock",
   "Business on Blast sched Dec 19 11:30 AM",
   "Partner Program APPLIED Dec 14",
   "Subscribers 1,020 - goal met",
@@ -126,7 +126,7 @@
   "page": "Let Me Address This TV",
   "period": "Nov 7 - Dec 4, 2026",
   "personal": {
-   "friends": 4812,
+   "friends": 4820,
    "name": "James Dillard (Showtime)",
    "todayShare": ""
   },
@@ -136,13 +136,13 @@
   "threeSecondViews": 7600,
   "url": "facebook.com/LetMeAddressThis",
   "username": "LetMeAddressThis",
-  "views28d": 27795
+  "views28d": 27499
  },
  "gmail": {
   "items": [
    {
     "from": "John Jonas",
-    "subject": "My VA got it wrong. So did I."
+    "subject": "Give yourself a Christmas present"
    },
    {
     "from": "Even Realities",
@@ -244,9 +244,9 @@
   ]
  },
  "instagram": {
-  "followers": 1039,
+  "followers": 1046,
   "handle": "@letmeaddressthis",
-  "posts": 149
+  "posts": 157
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -767,64 +767,64 @@
   }
  ],
  "statsAsOf": {
-  "facebook": "2026-12-22",
-  "instagram": "2026-12-22",
-  "personal": "2026-12-22",
-  "tiktok": "2026-12-22",
+  "facebook": "2026-12-23",
+  "instagram": "2026-12-23",
+  "personal": "2026-12-23",
+  "tiktok": "2026-12-23",
   "x": "2026-12-20",
   "youtube": "2026-12-20"
  },
  "stocks": {
-  "asOf": "Tue Dec 22 close",
+  "asOf": "Wed Dec 23 intraday",
   "items": [
    {
-    "catalyst": "Arcline $32.34 cash buyout, ~$230M deal",
-    "change": "+47.16%",
-    "name": "SIFCO Industries",
-    "price": 31.89,
-    "symbol": "SIF"
+    "catalyst": "Velta titanium deal + China rare-earth ban report",
+    "change": "+35.20%",
+    "name": "Critical Metals",
+    "price": 3.41,
+    "symbol": "CRML"
    },
    {
-    "catalyst": "$3.1B DHS CWMS 3.0 contract award",
-    "change": "+19.09%",
-    "name": "WidePoint",
-    "price": 10.42,
-    "symbol": "WYY"
-   },
-   {
-    "catalyst": "Hestia 7.2% activist stake, board push",
-    "change": "+16.89%",
-    "name": "Flowers Foods",
-    "price": 5.33,
-    "symbol": "FLO"
-   },
-   {
-    "catalyst": "Chip export bill + Pentagon magnet ban Jan 1",
-    "change": "+13.95%",
-    "name": "MP Materials",
-    "price": 40.83,
-    "symbol": "MP"
-   },
-   {
-    "catalyst": "Rare earth rally on chip export bill",
-    "change": "+7.31%",
+    "catalyst": "China rare-earth export ban report",
+    "change": "+22.67%",
     "name": "USA Rare Earth",
-    "price": 5.58,
+    "price": 6.85,
     "symbol": "USAR"
    },
    {
-    "catalyst": "Nat gas futures up on winter weather risk",
-    "change": "+4.43%",
-    "name": "EQT Corporation",
-    "price": 48.4,
-    "symbol": "EQT"
+    "catalyst": "$5.2B AI data center lease",
+    "change": "+13.01%",
+    "name": "New Era Energy & Digital",
+    "price": 5.78,
+    "symbol": "NUAI"
    },
    {
-    "catalyst": "FDA cleared Zenddmya cell therapy",
-    "change": "+3.96%",
-    "name": "Gilead Sciences",
-    "price": 161.82,
-    "symbol": "GILD"
+    "catalyst": "China rare-earth export ban report",
+    "change": "+12.73%",
+    "name": "Energy Fuels",
+    "price": 6.87,
+    "symbol": "UUUU"
+   },
+   {
+    "catalyst": "Jefferies reiterated top pick, $165 target",
+    "change": "+9.40%",
+    "name": "Anthropic",
+    "price": 150.81,
+    "symbol": "ANT"
+   },
+   {
+    "catalyst": "China rare-earth export ban report",
+    "change": "+9.01%",
+    "name": "MP Materials",
+    "price": 44.51,
+    "symbol": "MP"
+   },
+   {
+    "catalyst": "Analyst target raised to $250",
+    "change": "+5.44%",
+    "name": "SpaceX",
+    "price": 158.53,
+    "symbol": "SPCX"
    }
   ]
  },
@@ -853,7 +853,7 @@
   "followers": 55,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1695,
+  "likes": 1698,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -888,7 +888,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 353,
+ "version": 354,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
