@@ -119,7 +119,7 @@
  "facebook": {
   "contentMonetization": "Invite-only - Page is on the waitlist",
   "engagement": 170,
-  "followers": 2033,
+  "followers": 2032,
   "follows28d": 1714,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -244,9 +244,9 @@
   ]
  },
  "instagram": {
-  "followers": 1029,
+  "followers": 1035,
   "handle": "@letmeaddressthis",
-  "posts": 144
+  "posts": 149
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -775,56 +775,56 @@
   "youtube": "2026-12-20"
  },
  "stocks": {
-  "asOf": "Tue Dec 22 intraday",
+  "asOf": "Tue Dec 22 close",
   "items": [
    {
-    "catalyst": "Arcline $32.34 cash buyout, ~$230M deal",
-    "change": "+47.16%",
+    "symbol": "SIF",
     "name": "SIFCO Industries",
     "price": 31.89,
-    "symbol": "SIF"
+    "change": "+47.16%",
+    "catalyst": "Arcline $32.34 cash buyout, ~$230M deal"
    },
    {
-    "catalyst": "$3.1B DHS CWMS 3.0 contract award",
-    "change": "+24.47%",
+    "symbol": "WYY",
     "name": "WidePoint",
-    "price": 10.89,
-    "symbol": "WYY"
+    "price": 10.42,
+    "change": "+19.09%",
+    "catalyst": "$3.1B DHS CWMS 3.0 contract award"
    },
    {
-    "catalyst": "Hestia 7.2% activist stake, board push",
-    "change": "+16.56%",
+    "symbol": "FLO",
     "name": "Flowers Foods",
-    "price": 5.32,
-    "symbol": "FLO"
+    "price": 5.33,
+    "change": "+16.89%",
+    "catalyst": "Hestia 7.2% activist stake, board push"
    },
    {
-    "catalyst": "Rare earth rally on chip export bill",
-    "change": "+11.73%",
-    "name": "USA Rare Earth",
-    "price": 5.81,
-    "symbol": "USAR"
-   },
-   {
-    "catalyst": "Chip export bill + Pentagon magnet ban Jan 1",
-    "change": "+11.26%",
+    "symbol": "MP",
     "name": "MP Materials",
-    "price": 39.86,
-    "symbol": "MP"
+    "price": 40.83,
+    "change": "+13.95%",
+    "catalyst": "Chip export bill + Pentagon magnet ban Jan 1"
    },
    {
-    "catalyst": "Nat gas futures up on winter weather risk",
-    "change": "+4.59%",
-    "name": "Expand Energy",
-    "price": 85.59,
-    "symbol": "EXE"
+    "symbol": "USAR",
+    "name": "USA Rare Earth",
+    "price": 5.58,
+    "change": "+7.31%",
+    "catalyst": "Rare earth rally on chip export bill"
    },
    {
-    "catalyst": "FDA cleared Zenddmya cell therapy",
-    "change": "+3.96%",
+    "symbol": "EQT",
+    "name": "EQT Corporation",
+    "price": 48.4,
+    "change": "+4.43%",
+    "catalyst": "Nat gas futures up on winter weather risk"
+   },
+   {
+    "symbol": "GILD",
     "name": "Gilead Sciences",
     "price": 161.82,
-    "symbol": "GILD"
+    "change": "+3.96%",
+    "catalyst": "FDA cleared Zenddmya cell therapy"
    }
   ]
  },
@@ -888,7 +888,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 350,
+ "version": 351,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
