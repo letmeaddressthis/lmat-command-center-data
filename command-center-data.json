@@ -149,12 +149,12 @@
     "subject": "One Last Deal Before Christmas"
    },
    {
-    "from": "Reddit",
-    "subject": "\"Demonetized for reused content, appeal rejected. What should I change befo...\""
+    "from": "Expedia.com",
+    "subject": "Package deals under $699 this way ➡️"
    },
    {
-    "from": "Expedia.com",
-    "subject": "Find your next stay with up to 25% off"
+    "from": "vidIQ",
+    "subject": "The mistake we made with our YouTube banner"
    }
   ],
   "unreadCount": 201
@@ -244,9 +244,9 @@
   ]
  },
  "instagram": {
-  "followers": 1059,
+  "followers": 1060,
   "handle": "@letmeaddressthis",
-  "posts": 177
+  "posts": 180
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -779,9 +779,9 @@
   "items": [
    {
     "catalyst": "Ares $11 cash acquisition",
-    "change": "+95.64%",
+    "change": "+96.01%",
     "name": "XPLR Infrastructure",
-    "price": 10.78,
+    "price": 10.8,
     "symbol": "XIFR"
    },
    {
@@ -790,6 +790,13 @@
     "name": "Commerce.com",
     "price": 4.1,
     "symbol": "CMRC"
+   },
+   {
+    "catalyst": "GXO + AGCO deals, $300M Digit 5 orders",
+    "change": "+22.83%",
+    "name": "Agility Robotics",
+    "price": 17.86,
+    "symbol": "AGLT"
    },
    {
     "catalyst": "Bitcoin rebound above $49K",
@@ -818,13 +825,6 @@
     "name": "Coinbase",
     "price": 101.72,
     "symbol": "COIN"
-   },
-   {
-    "catalyst": "Jefferies Buy top pick, Claude 5.6 launch",
-    "change": "+2.73%",
-    "name": "Anthropic",
-    "price": 157.08,
-    "symbol": "ANT"
    }
   ]
  },
@@ -853,7 +853,7 @@
   "followers": 55,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1704,
+  "likes": 1705,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -888,7 +888,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 360,
+ "version": 361,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
