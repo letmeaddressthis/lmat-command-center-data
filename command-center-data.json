@@ -778,53 +778,53 @@
   "asOf": "Wed Dec 23 close",
   "items": [
    {
-    "symbol": "SA",
+    "catalyst": "BC ruled KSM project substantially started",
+    "change": "+14.54%",
     "name": "Seabridge Gold",
     "price": 24.66,
-    "change": "+14.54%",
-    "catalyst": "BC ruled KSM project substantially started"
+    "symbol": "SA"
    },
    {
-    "symbol": "CRML",
+    "catalyst": "China rare-earth export ban report",
+    "change": "+14.29%",
     "name": "Critical Metals",
     "price": 2.88,
-    "change": "+14.29%",
-    "catalyst": "China rare-earth export ban report"
+    "symbol": "CRML"
    },
    {
-    "symbol": "ANT",
+    "catalyst": "Jefferies reiterated top pick",
+    "change": "+10.92%",
     "name": "Anthropic",
     "price": 152.91,
-    "change": "+10.92%",
-    "catalyst": "Jefferies reiterated top pick"
+    "symbol": "ANT"
    },
    {
-    "symbol": "ALM",
+    "catalyst": "Sangdong tungsten plant reached continuous operation",
+    "change": "+10.30%",
     "name": "Almonty Industries",
     "price": 9.21,
-    "change": "+10.30%",
-    "catalyst": "Sangdong tungsten plant reached continuous operation"
+    "symbol": "ALM"
    },
    {
-    "symbol": "APLD",
+    "catalyst": "Rebounded after falling 7%+ Tuesday",
+    "change": "+8.43%",
     "name": "Applied Digital",
     "price": 11.58,
-    "change": "+8.43%",
-    "catalyst": "Rebounded after falling 7%+ Tuesday"
+    "symbol": "APLD"
    },
    {
-    "symbol": "CRWV",
+    "catalyst": "$6.1B Mississippi data center + Altimeter holds again",
+    "change": "+6.64%",
     "name": "CoreWeave",
     "price": 55.74,
-    "change": "+6.64%",
-    "catalyst": "$6.1B Mississippi data center + Altimeter holds again"
+    "symbol": "CRWV"
    },
    {
-    "symbol": "SMCI",
+    "catalyst": "AI hardware rally with chip rebound",
+    "change": "+5.47%",
     "name": "Super Micro Computer",
     "price": 27.4,
-    "change": "+5.47%",
-    "catalyst": "AI hardware rally with chip rebound"
+    "symbol": "SMCI"
    }
   ]
  },
@@ -888,7 +888,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 358,
+ "version": 359,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
