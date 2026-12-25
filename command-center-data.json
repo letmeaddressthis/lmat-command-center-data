@@ -53,7 +53,7 @@
   }
  ],
  "calendar": {
-  "date": "Thu Dec 24, 2026",
+  "date": "Fri Dec 25, 2026",
   "items": [
    {
     "time": "10:00 AM",
@@ -100,10 +100,10 @@
    "label": "Publer renewal"
   }
  ],
- "dataDate": "2026-12-24",
+ "dataDate": "2026-12-25",
  "digest": [
+  "HP16 landed Dec 25 after overnight stall",
   "Christmas lock: Dec 24-25 slates 10/10",
-  "Business on Blast sched Dec 19 11:30 AM",
   "Partner Program APPLIED Dec 14",
   "Subscribers 1,020 - goal met",
   "Pittsburgh + Tampa filmed Dec 21"
@@ -119,8 +119,8 @@
  "facebook": {
   "contentMonetization": "Invite-only - Page is on the waitlist",
   "engagement": 170,
-  "followers": 2029,
-  "follows28d": 1714,
+  "followers": 2028,
+  "follows28d": 2178,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
   "page": "Let Me Address This TV",
@@ -136,77 +136,77 @@
   "threeSecondViews": 7600,
   "url": "facebook.com/LetMeAddressThis",
   "username": "LetMeAddressThis",
-  "views28d": 27430
+  "views28d": 26708
  },
  "gmail": {
   "items": [
-   {
-    "from": "John Jonas",
-    "subject": "Give yourself a Christmas present"
-   },
    {
     "from": "Even Realities",
     "subject": "One Last Deal Before Christmas"
    },
    {
-    "from": "Expedia.com",
-    "subject": "Package deals under $699 this way ➡️"
+    "from": "champagnepapi on Instagram",
+    "subject": "champagnepapi shared something new"
    },
    {
-    "from": "vidIQ",
-    "subject": "The mistake we made with our YouTube banner"
+    "from": "Instagram",
+    "subject": "See ams7erdam_, mara.sp3cht and more in your feed"
+   },
+   {
+    "from": "DJI",
+    "subject": "Welcome!"
    }
   ],
   "unreadCount": 201
  },
  "heatSeek": [
   {
-   "age": "Dec 17",
-   "signal": "1,489,319 views - confirmed heat, debate floor fail",
-   "source": "Pop the Balloon",
-   "story": "Pop the Balloon Ep 133 heat"
+   "age": "Dec 25",
+   "signal": "36,764 views - near-miss, needs VHX pin + pairing",
+   "source": "Tonight's Conversation",
+   "story": "TC Best Friend Dated Her Ex"
   },
   {
-   "age": "Dec 15",
-   "signal": "104,787 views - held on runtime 8:39",
-   "source": "Paternity Court",
-   "story": "Caldwell v Fortson short case"
-  },
-  {
-   "age": "Dec 15",
-   "signal": "46,431 views - decelerating, prune review Dec 16",
+   "age": "Dec 25",
+   "signal": "52,042 views - decelerating, prune review Dec 26",
    "source": "Karamo",
-   "story": "Karamo baby-girl father denial"
+   "story": "Karamo 40-year father search"
   },
   {
-   "age": "Dec 17",
-   "signal": "37,193 views - decelerating, prune review Dec 18",
+   "age": "Dec 25",
+   "signal": "51,635 views - 993 comments, near-miss held",
    "source": "DSH",
-   "story": "DSH anti-feminist vs feminists"
+   "story": "DSH Pearl Davis vs 10 Feminists"
   },
   {
-   "age": "Dec 17",
-   "signal": "25,660 views - decelerating",
+   "age": "Dec 25",
+   "signal": "29,131 views - decelerating, prune Dec 26",
    "source": "Cutlers Court",
-   "story": "Cutlers Court third DNA test case"
+   "story": "Cutlers Court polygraph case"
   },
   {
-   "age": "Dec 15",
-   "signal": "1,640 views - flat at micro scale",
+   "age": "Dec 25",
+   "signal": "25,075 views - decelerating",
    "source": "Cutlers Court",
-   "story": "Cutlers Court trust/money single"
+   "story": "Cutlers Court catfish episode"
   },
   {
-   "age": "Dec 17",
-   "signal": "162,834 views - first court bench",
-   "source": "Paternity Court",
-   "story": "Paternity bench: Kiesel v Kiesel"
+   "age": "Dec 25",
+   "signal": "18,136 views - no comment ignition",
+   "source": "Cutlers Court",
+   "story": "Cutlers Court paternity-after-friend"
   },
   {
-   "age": "Dec 17",
-   "signal": "159,224 views - court bench",
-   "source": "Paternity Court",
-   "story": "Paternity bench: Anderson case"
+   "age": "Dec 25",
+   "signal": "13,520 views - marathon source, watch",
+   "source": "DSH",
+   "story": "DSH Monaco Eleven"
+  },
+  {
+   "age": "Dec 25",
+   "signal": "9,238 views - newest episode, top court bench",
+   "source": "Divorce Court",
+   "story": "Divorce Court Angel v. Steve"
   }
  ],
  "ideas": {
@@ -244,9 +244,9 @@
   ]
  },
  "instagram": {
-  "followers": 1077,
+  "followers": 1115,
   "handle": "@letmeaddressthis",
-  "posts": 202
+  "posts": 205
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -767,10 +767,10 @@
   }
  ],
  "statsAsOf": {
-  "facebook": "2026-12-24",
-  "instagram": "2026-12-24",
+  "facebook": "2026-12-25",
+  "instagram": "2026-12-25",
   "personal": "2026-12-23",
-  "tiktok": "2026-12-24",
+  "tiktok": "2026-12-25",
   "x": "2026-12-20",
   "youtube": "2026-12-20"
  },
@@ -853,7 +853,7 @@
   "followers": 55,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1706,
+  "likes": 1710,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -888,7 +888,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 366,
+ "version": 367,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
