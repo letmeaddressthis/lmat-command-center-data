@@ -53,8 +53,12 @@
   }
  ],
  "calendar": {
-  "date": "Fri Dec 25, 2026",
+  "date": "Sat Dec 26, 2026",
   "items": [
+   {
+    "time": "10:00 AM",
+    "title": "LMAT Shoot: Video 1 + Video 2 (office)"
+   },
    {
     "time": "11:00 AM",
     "title": "Profile share ⏸ paused"
@@ -92,10 +96,10 @@
    "label": "Publer renewal"
   }
  ],
- "dataDate": "2026-12-25",
+ "dataDate": "2026-12-26",
  "digest": [
+  "HP31 landed Dec 26 - hourly push resumed",
   "OpusClip cancelled - no $58 charge Dec 26",
-  "HP16 landed Dec 25 after overnight stall",
   "Christmas lock: Dec 24-25 slates 10/10",
   "Partner Program APPLIED Dec 14",
   "Subscribers 1,020 - goal met"
@@ -111,8 +115,8 @@
  "facebook": {
   "contentMonetization": "Invite-only - Page is on the waitlist",
   "engagement": 170,
-  "followers": 2069,
-  "follows28d": 2178,
+  "followers": 2086,
+  "follows28d": 2204,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
   "page": "Let Me Address This TV",
@@ -128,13 +132,17 @@
   "threeSecondViews": 7600,
   "url": "facebook.com/LetMeAddressThis",
   "username": "LetMeAddressThis",
-  "views28d": 26708
+  "views28d": 26364
  },
  "gmail": {
   "items": [
    {
     "from": "Even Realities",
-    "subject": "One Last Deal Before Christmas"
+    "subject": "Even G2 Christmas Offer — Less Than 24 Hours Left"
+   },
+   {
+    "from": "Instagram",
+    "subject": "See what thereal_gambit21 and 8 others shared"
    },
    {
     "from": "Reddit",
@@ -143,10 +151,6 @@
    {
     "from": "champagnepapi on Instagram",
     "subject": "champagnepapi shared something new"
-   },
-   {
-    "from": "Instagram",
-    "subject": "See ams7erdam_, mara.sp3cht and more in your feed"
    }
   ],
   "unreadCount": 201
@@ -236,9 +240,9 @@
   ]
  },
  "instagram": {
-  "followers": 1158,
+  "followers": 1183,
   "handle": "@letmeaddressthis",
-  "posts": 220
+  "posts": 225
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -759,10 +763,10 @@
   }
  ],
  "statsAsOf": {
-  "facebook": "2026-12-25",
-  "instagram": "2026-12-25",
+  "facebook": "2026-12-26",
+  "instagram": "2026-12-26",
   "personal": "2026-12-23",
-  "tiktok": "2026-12-25",
+  "tiktok": "2026-12-26",
   "x": "2026-12-20",
   "youtube": "2026-12-20"
  },
@@ -845,7 +849,7 @@
   "followers": 55,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1715,
+  "likes": 1756,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -880,7 +884,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 373,
+ "version": 374,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
