@@ -141,16 +141,16 @@
     "subject": "Even G2 Christmas Offer — Less Than 24 Hours Left"
    },
    {
+    "from": "Reddit",
+    "subject": "\"A Brazilian creator with 1.55 million subscribers is taking YouTube to cou...\""
+   },
+   {
     "from": "Metricool",
     "subject": "You’re almost a Metricooler, let’s get started!"
    },
    {
     "from": "Instagram",
     "subject": "See what thereal_gambit21 and 8 others shared"
-   },
-   {
-    "from": "Reddit",
-    "subject": "\"YouTube Shorts should be thought of as couch cash.\""
    }
   ],
   "unreadCount": 201
@@ -240,9 +240,9 @@
   ]
  },
  "instagram": {
-  "followers": 1228,
+  "followers": 1236,
   "handle": "@letmeaddressthis",
-  "posts": 236
+  "posts": 238
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -849,7 +849,7 @@
   "followers": 55,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1759,
+  "likes": 1760,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -884,7 +884,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 379,
+ "version": 380,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
