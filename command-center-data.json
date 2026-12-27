@@ -53,7 +53,7 @@
   }
  ],
  "calendar": {
-  "date": "Sat Dec 26, 2026",
+  "date": "Sun Dec 27, 2026",
   "items": [
    {
     "time": "10:00 AM",
@@ -96,11 +96,11 @@
    "label": "Publer renewal"
   }
  ],
- "dataDate": "2026-12-26",
+ "dataDate": "2026-12-27",
  "digest": [
-  "HP31 landed Dec 26 - hourly push resumed",
-  "OpusClip cancelled - no $58 charge Dec 26",
-  "Christmas lock: Dec 24-25 slates 10/10",
+  "Returning to God uploaded to Studio Dec 27",
+  "Charlotte TC sheet built - SHOOT FIRST #16",
+  "Three long-forms slated Dec 27",
   "Partner Program APPLIED Dec 14",
   "Subscribers 1,020 - goal met"
  ],
@@ -115,7 +115,7 @@
  "facebook": {
   "contentMonetization": "Invite-only - Page is on the waitlist",
   "engagement": 170,
-  "followers": 2082,
+  "followers": 2079,
   "follows28d": 2204,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -132,7 +132,7 @@
   "threeSecondViews": 7600,
   "url": "facebook.com/LetMeAddressThis",
   "username": "LetMeAddressThis",
-  "views28d": 26365
+  "views28d": 26235
  },
  "gmail": {
   "items": [
@@ -141,16 +141,16 @@
     "subject": "Even G2 Christmas Offer — Less Than 24 Hours Left"
    },
    {
+    "from": "Instagram",
+    "subject": "See haozhiplus2, gid_man2531 and more in your feed"
+   },
+   {
     "from": "Reddit",
     "subject": "\"A Brazilian creator with 1.55 million subscribers is taking YouTube to cou...\""
    },
    {
     "from": "Metricool",
     "subject": "You’re almost a Metricooler, let’s get started!"
-   },
-   {
-    "from": "Instagram",
-    "subject": "See what thereal_gambit21 and 8 others shared"
    }
   ],
   "unreadCount": 201
@@ -240,7 +240,7 @@
   ]
  },
  "instagram": {
-  "followers": 1236,
+  "followers": 1276,
   "handle": "@letmeaddressthis",
   "posts": 238
  },
@@ -763,10 +763,10 @@
   }
  ],
  "statsAsOf": {
-  "facebook": "2026-12-26",
-  "instagram": "2026-12-26",
+  "facebook": "2026-12-27",
+  "instagram": "2026-12-27",
   "personal": "2026-12-23",
-  "tiktok": "2026-12-26",
+  "tiktok": "2026-12-27",
   "x": "2026-12-20",
   "youtube": "2026-12-20"
  },
@@ -849,7 +849,7 @@
   "followers": 55,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1760,
+  "likes": 1764,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -884,7 +884,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 380,
+ "version": 381,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
