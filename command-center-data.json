@@ -767,8 +767,8 @@
   "instagram": "2026-12-28",
   "personal": "2026-12-23",
   "tiktok": "2026-12-28",
-  "x": "2026-12-20",
-  "youtube": "2026-12-20"
+  "x": "2026-12-28",
+  "youtube": "2026-12-28"
  },
  "stocks": {
   "asOf": "Mon Dec 28 intraday",
@@ -884,7 +884,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 390,
+ "version": 391,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
@@ -894,39 +894,39 @@
   "followers": 12,
   "following": 29,
   "handle": "ShowtimeLV26",
-  "posts": 51
+  "posts": 82
  },
  "youtube": {
   "channel": "Let Me Address This TV",
   "deadline": "Applied Dec 14, 2026",
-  "displayWatchHours365": 5211.7,
+  "displayWatchHours365": 5252.0,
   "handle": "@letmeaddressthis",
   "hoursGap": 0,
   "qualifiedHoursAsOf": "2026-12-14",
   "qualifiedHoursNote": "Floor only: YouTube stopped showing the exact qualified total once the channel crossed 4,000 and applied (Dec 14, 2026). Last exact Earn readout: 748 as of Dec 8, 2026.",
   "started": "Oct 23, 2026",
-  "subsGained28d": 952,
+  "subsGained28d": 947,
   "subsGained365d": 980,
   "subsGap": 0,
   "subscriberGoal": 1000,
-  "subscribers": 1020,
+  "subscribers": 1026,
   "top48h": [
    {
-    "title": "Did You Put Her in the Man...",
-    "views": 12
+    "title": "Do Black Women Create the Black Men They Hate?",
+    "views": 26
    },
    {
-    "title": "Do traditional women make...",
-    "views": 7
+    "title": "There's No Sometimes With Abuse",
+    "views": 15
    },
    {
-    "title": "Do Black Women Get Punish...",
-    "views": 5
+    "title": "A White Woman Asked Why It Hits Different",
+    "views": 11
    }
   ],
   "views28d": 43649,
-  "views365d": 95461,
-  "viewsLast48h": 83,
+  "views365d": 98605,
+  "viewsLast48h": 173,
   "watchHours": 4000,
   "watchHours28d": 4648.7,
   "watchHoursGoal": 4000,
