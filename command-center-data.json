@@ -1,15 +1,16 @@
 {
  "alert": {
   "active": true,
+  "title": "PARTNER PROGRAM: ACCEPTED",
+  "since": "Dec 29, 2026",
   "lines": [
-   "YouTube Partner Program APPLIED",
-   "Dec 14, 2026 - Step 1 Done",
-   "Step 2 AdSense LINKED - Done",
-   "Step 3 channel review IN PROGRESS",
-   "Decision by email - usually within a month"
-  ],
-  "since": "Dec 14, 2026",
-  "title": "PARTNER PROGRAM: APPLIED"
+   "YouTube Partner Program ACCEPTED",
+   "Dec 29, 2026 - the race is over",
+   "Watch Page Ads: ON (mid-rolls on)",
+   "Shorts Feed Ads: ON",
+   "Supers: ON",
+   "Next: AdSense payment setup (tax + bank)"
+  ]
  },
  "assistant": {
   "note": "Pay sent: King paid Jaline $125 via Western Union on Dec 14, 2026 - a day ahead of the Dec 15 payday (the $150 text was King's slip - correction sent + verified Dec 14). $125 semi-monthly.",
@@ -96,12 +97,12 @@
    "label": "Publer renewal"
   }
  ],
- "dataDate": "2026-12-28",
+ "dataDate": "2026-12-29",
  "digest": [
   "Richmond double feature edit done Dec 28",
   "Co-Baby Mamas edit done Dec 28",
   "Three long-forms slated Dec 28",
-  "Partner Program APPLIED Dec 14",
+  "Partner Program ACCEPTED Dec 29 - YouTube Partner 🎉",
   "Subscribers 1,020 - goal met"
  ],
  "distribution": {
@@ -827,7 +828,7 @@
  "team": {
   "brain": [
    "1 AM builds + prep packs in Drive",
-   "YPP application watch (2-hr checks)",
+   "YPP: ACCEPTED Dec 29 - Partner 🎉",
    "Packaging after King's upload",
    "Hourly traction sweeps",
    "Glasses feed refresh"
@@ -884,7 +885,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 396,
+ "version": 397,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
@@ -930,6 +931,6 @@
   "watchHours": 4000,
   "watchHours28d": 4648.7,
   "watchHoursGoal": 4000,
-  "yppStatus": "Applied Dec 14, 2026 - Step 1 Done; Step 2 Done (AdSense linked); Step 3 In progress (channel review) (verified Dec 28, 2026)"
+  "yppStatus": "ACCEPTED Dec 29, 2026 - YouTube Partner. Watch Page Ads, Shorts Feed Ads and Supers turned ON Dec 29 (verified from King's Studio app)."
  }
 }
