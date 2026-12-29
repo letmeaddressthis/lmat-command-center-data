@@ -13,12 +13,10 @@
   ]
  },
  "assistant": {
-  "note": "Pay sent: King paid Jaline $125 via Western Union on Dec 14, 2026 - a day ahead of the Dec 15 payday (the $150 text was King's slip - correction sent + verified Dec 14). $125 semi-monthly.",
-  "status": "Editor: Jaline Ramos",
+  "status": "No editor — Brain editing",
+  "note": "Jaline Ramos fired by King Dec 29, 2026: paid Dec 15, last delivery Dec 17, silent since Dec 21. Drive access revoked; Brain does not message her — King contacts her himself.",
   "tasks": [
-   "Business on Blast - DELIVERED Dec 17",
-   "Other Family - DELIVERED Dec 17",
-   "Then: Sutton-Davis, Slade"
+   "Brain edits everything until replacement picked"
   ]
  },
  "briefings": [
@@ -54,7 +52,7 @@
   }
  ],
  "calendar": {
-  "date": "Mon Dec 28, 2026",
+  "date": "Tue Dec 29, 2026",
   "items": [
    {
     "time": "10:00 AM",
@@ -73,15 +71,14 @@
  },
  "checklist": [
   "## KING",
-  "Film 2 videos (office)",
-  "Send recordings to Jaline",
+  "Film Dec 29 slate trio",
+  "Send recordings to Brain",
   "## ASSISTANT",
-  "Edit: Sutton-Davis",
-  "Then: Slade",
+  "No editor — Brain editing",
   "## BRAIN",
   "Feed refresh + traction",
   "9:30 PM distribution audit",
-  "Check Jaline's finished work"
+  "Check finished work"
  ],
  "countdowns": [
   {
@@ -116,7 +113,7 @@
  "facebook": {
   "contentMonetization": "Invite-only - Page is on the waitlist",
   "engagement": 170,
-  "followers": 2069,
+  "followers": 2068,
   "follows28d": 2216,
   "nonFollowersShare": "99.5%",
   "oneMinuteViews": 12,
@@ -133,77 +130,77 @@
   "threeSecondViews": 7600,
   "url": "facebook.com/LetMeAddressThis",
   "username": "LetMeAddressThis",
-  "views28d": 25063
+  "views28d": 24060
  },
  "gmail": {
+  "unreadCount": 201,
   "items": [
    {
     "from": "Publer",
     "subject": "Analytics PDF reports for Dec 21, 2026 - Dec 27, 2026"
    },
    {
+    "from": "YouTube",
+    "subject": "Let Me Address This TV, congrats! 🎉 You’ve been accepted into the YouTube Partner Program."
+   },
+   {
+    "from": "Reddit",
+    "subject": "\"My adsense kept getting rejected, and the support team told me why, but I ...\""
+   },
+   {
     "from": "Fiverr",
     "subject": "You’ve got new messages from Sana Fatima"
-   },
-   {
-    "from": "Metricool",
-    "subject": "Create a month of content in 3 steps"
-   },
-   {
-    "from": "Google One",
-    "subject": "Your month with Google One"
    }
-  ],
-  "unreadCount": 201
+  ]
  },
  "heatSeek": [
   {
-   "age": "Dec 28",
-   "signal": "82,958 views - accelerating, near-miss held",
+   "age": "Dec 29",
+   "signal": "101,050 views — accelerating, crossed 100K",
    "source": "Tonight's Conversation",
    "story": "TC Best Friend Dated Her Ex"
   },
   {
-   "age": "Dec 28",
-   "signal": "1,513,351 views - confirmed heat, not built",
+   "age": "Dec 29",
+   "signal": "1,672,041 views — confirmed heat, not built",
    "source": "Pop the Balloon",
    "story": "Pop the Balloon Ep 135"
   },
   {
-   "age": "Dec 28",
-   "signal": "111,386 views - first court bench",
+   "age": "Dec 29",
+   "signal": "112,064 views — top court bench",
    "source": "Divorce Court",
    "story": "Divorce Court Johnson v. Johnson"
   },
   {
-   "age": "Dec 28",
-   "signal": "97,489 views - first court bench",
+   "age": "Dec 29",
+   "signal": "97,983 views — court bench, carried",
    "source": "Divorce Court",
    "story": "Divorce Court Barnett v. Barnett"
   },
   {
    "age": "Dec 28",
-   "signal": "66,607 views - court bench, carried",
+   "signal": "66,607 views — court bench, carried",
    "source": "Divorce Court",
    "story": "Divorce Court Sutton v. Sutton"
   },
   {
-   "age": "Dec 28",
-   "signal": "54,625 views - decelerating, near-miss held",
-   "source": "DSH",
-   "story": "DSH Pearl Davis vs 10 Feminists"
-  },
-  {
-   "age": "Dec 28",
-   "signal": "37,043 views - court bench, carried",
+   "age": "Dec 29",
+   "signal": "37,043 views — court bench, carried",
    "source": "Divorce Court",
    "story": "Divorce Court Blumenschein v. Teague"
   },
   {
-   "age": "Dec 28",
-   "signal": "9,000 views - no comment ignition, recheck Dec 29",
+   "age": "Dec 29",
+   "signal": "9,849 views — 1 comment, no ignition, prune Dec 30",
    "source": "Cutlers Court",
    "story": "Cutlers Court comedy episode"
+  },
+  {
+   "age": "Dec 29",
+   "signal": "4,106 views — new watch, no ignition",
+   "source": "Cutlers Court",
+   "story": "Cutlers Court Richmond v. Moorman"
   }
  ],
  "ideas": {
@@ -241,9 +238,9 @@
   ]
  },
  "instagram": {
-  "followers": 1334,
+  "followers": 1351,
   "handle": "@letmeaddressthis",
-  "posts": 267
+  "posts": 274
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -764,85 +761,83 @@
   }
  ],
  "statsAsOf": {
-  "facebook": "2026-12-28",
-  "instagram": "2026-12-28",
+  "facebook": "2026-12-29",
+  "instagram": "2026-12-29",
   "personal": "2026-12-23",
-  "tiktok": "2026-12-28",
+  "tiktok": "2026-12-29",
   "x": "2026-12-28",
   "youtube": "2026-12-28"
  },
  "stocks": {
-  "asOf": "Mon Dec 28 close",
+  "asOf": "Tue Dec 29 intraday",
   "items": [
+   {
+    "symbol": "IONQ",
+    "name": "IonQ",
+    "price": 32.82,
+    "change": "+10.99%",
+    "catalyst": "Joining S&P MidCap 400 Jan 4"
+   },
+   {
+    "symbol": "TXG",
+    "name": "10x Genomics",
+    "price": 75.86,
+    "change": "+7.16%",
+    "catalyst": "Life-sciences sector strength"
+   },
+   {
+    "symbol": "MRNA",
+    "name": "Moderna",
+    "price": 250.48,
+    "change": "+6.61%",
+    "catalyst": "FDA Fast Track cancer vaccine + patent win"
+   },
    {
     "symbol": "USAR",
     "name": "USA Rare Earth",
-    "price": 6.89,
-    "change": "+13.13%",
-    "catalyst": "AI chip export law lifts rare earths"
+    "price": 7.33,
+    "change": "+6.29%",
+    "catalyst": "Rare-earth rally on China curb fears"
    },
    {
-    "symbol": "YOU",
-    "name": "Clear Secure",
-    "price": 58.12,
-    "change": "+6.54%",
-    "catalyst": "Analyst upgrade + cash flow outlook"
+    "symbol": "SPCX",
+    "name": "SpaceX",
+    "price": 158.04,
+    "change": "+2.30%",
+    "catalyst": "TD Cowen reiterated after Starship success"
    },
    {
-    "symbol": "BOOT",
-    "name": "Boot Barn",
-    "price": 133.78,
-    "change": "+5.61%",
-    "catalyst": "Holiday sales hopes + ICR event"
+    "symbol": "CSCO",
+    "name": "Cisco Systems",
+    "price": 135.03,
+    "change": "+2.15%",
+    "catalyst": "Breaks above 3-week high"
    },
    {
-    "symbol": "PLAB",
-    "name": "Photronics",
-    "price": 19.86,
-    "change": "+4.42%",
-    "catalyst": "Chip sector recovery"
-   },
-   {
-    "symbol": "ASML",
-    "name": "ASML Holding",
-    "price": 1402.11,
-    "change": "+4.28%",
-    "catalyst": "Chip export law passed"
-   },
-   {
-    "symbol": "DLTR",
-    "name": "Dollar Tree",
-    "price": 153.58,
-    "change": "+4.26%",
-    "catalyst": "Holiday sales - discount retailers gain"
-   },
-   {
-    "symbol": "LRCX",
-    "name": "Lam Research",
-    "price": 185.93,
-    "change": "+3.84%",
-    "catalyst": "Chip sector recovery"
+    "symbol": "PLTR",
+    "name": "Palantir",
+    "price": 209.24,
+    "change": "+1.17%",
+    "catalyst": "Company news flow"
    }
   ]
  },
  "team": {
   "brain": [
    "1 AM builds + prep packs in Drive",
-   "YPP: ACCEPTED Dec 29 - Partner 🎉",
-   "Packaging after King's upload",
-   "Hourly traction sweeps",
+   "YPP: ACCEPTED Dec 29 — Partner 🎉",
+   "Hourly Shorts push + verify",
    "Glasses feed refresh"
   ],
   "jaline": [
-   "Editor - hired",
-   "Business on Blast delivered Dec 17",
-   "Other Family delivered Dec 17",
-   "Pay: $125 on 1st + 15th"
+   "Editor — FIRED Dec 29",
+   "Last delivery Dec 17",
+   "Brain edits everything now"
   ],
   "king": [
-   "IG/X staging - 9 AM",
-   "Film 2 videos - office, 10 AM",
-   "Upload Husband master - 1 PM"
+   "Film Dec 29 slate trio",
+   "TC shot last — frontline drop",
+   "Send recordings to Brain"
   ]
  },
  "tiktok": {
@@ -850,24 +845,24 @@
   "followers": 55,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1780,
+  "likes": 1785,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
   "videoViews60d": "27K"
  },
  "today": [
-  "1. Shoot 2 videos (office) - 10:00 AM",
-  "2. Descript edit + upload - 7:00 PM"
+  "1. Shoot Dec 29 slate trio - 10:00 AM",
+  "2. Edit + upload - 7:00 PM"
  ],
  "todayStatus": [
   {
    "time": "10:00 AM",
-   "title": "Shoot 2 videos (office)"
+   "title": "Shoot Dec 29 slate trio"
   },
   {
    "time": "7:00 PM",
-   "title": "Descript edit + upload"
+   "title": "Edit + upload"
   }
  ],
  "traction": [
@@ -885,7 +880,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 397,
+ "version": 398,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
