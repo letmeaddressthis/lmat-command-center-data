@@ -238,9 +238,9 @@
   ]
  },
  "instagram": {
-  "followers": 1352,
+  "followers": 1355,
   "handle": "@letmeaddressthis",
-  "posts": 275
+  "posts": 277
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -769,56 +769,56 @@
   "youtube": "2026-12-28"
  },
  "stocks": {
-  "asOf": "Tue Dec 29 intraday",
+  "asOf": "Tue Dec 29 close",
   "items": [
    {
-    "catalyst": "Joining S&P MidCap 400 Jan 4",
-    "change": "+7.64%",
+    "symbol": "IONQ",
     "name": "IonQ",
-    "price": 31.83,
-    "symbol": "IONQ"
+    "price": 32.05,
+    "change": "+8.39%",
+    "catalyst": "Joining S&P MidCap 400 Jan 4"
    },
    {
-    "catalyst": "Patent ruling avoids $1.3B + FDA Fast Track",
-    "change": "+6.77%",
+    "symbol": "MRNA",
     "name": "Moderna",
-    "price": 250.71,
-    "symbol": "MRNA"
+    "price": 251.0,
+    "change": "+6.89%",
+    "catalyst": "Patent ruling avoids $1.3B + FDA Fast Track"
    },
    {
-    "catalyst": "Rare-earth rally on China curb fears",
-    "change": "+6.29%",
-    "name": "USA Rare Earth",
-    "price": 7.33,
-    "symbol": "USAR"
-   },
-   {
-    "catalyst": "BofA coverage restart; cyber stocks rally",
-    "change": "+4.39%",
+    "symbol": "OKTA",
     "name": "Okta",
-    "price": 241.11,
-    "symbol": "OKTA"
+    "price": 242.5,
+    "change": "+4.99%",
+    "catalyst": "Cyber rally on AI breach fears"
    },
    {
-    "catalyst": "JPM Healthcare Conference presentation",
-    "change": "+3.14%",
-    "name": "10x Genomics",
-    "price": 73.01,
-    "symbol": "TXG"
+    "symbol": "ASML",
+    "name": "ASML",
+    "price": 1402.11,
+    "change": "+4.28%",
+    "catalyst": "Chip-equipment rally"
    },
    {
-    "catalyst": "TD Cowen reiterated after Starship success",
-    "change": "+2.30%",
-    "name": "SpaceX",
-    "price": 158.04,
-    "symbol": "SPCX"
+    "symbol": "LRCX",
+    "name": "Lam Research",
+    "price": 185.93,
+    "change": "+3.84%",
+    "catalyst": "Chip-equipment rally"
    },
    {
-    "catalyst": "Breaks above 3-week high",
-    "change": "+2.15%",
+    "symbol": "FTNT",
+    "name": "Fortinet",
+    "price": 208.01,
+    "change": "+2.57%",
+    "catalyst": "Cyber rally on AI breach fears"
+   },
+   {
+    "symbol": "CSCO",
     "name": "Cisco Systems",
-    "price": 135.03,
-    "symbol": "CSCO"
+    "price": 134.95,
+    "change": "+2.08%",
+    "catalyst": "Breaks above 3-week high"
    }
   ]
  },
@@ -880,7 +880,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 399,
+ "version": 400,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
