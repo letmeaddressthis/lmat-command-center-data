@@ -1,8 +1,6 @@
 {
  "alert": {
   "active": true,
-  "title": "PARTNER PROGRAM: ACCEPTED",
-  "since": "Dec 29, 2026",
   "lines": [
    "YouTube Partner Program ACCEPTED",
    "Dec 29, 2026 - the race is over",
@@ -10,11 +8,13 @@
    "Shorts Feed Ads: ON",
    "Supers: ON",
    "Next: AdSense payment setup (tax + bank)"
-  ]
+  ],
+  "since": "Dec 29, 2026",
+  "title": "PARTNER PROGRAM: ACCEPTED"
  },
  "assistant": {
-  "status": "No editor — Brain editing",
   "note": "Jaline Ramos fired by King Dec 29, 2026: paid Dec 15, last delivery Dec 17, silent since Dec 21. Drive access revoked; Brain does not message her — King contacts her himself.",
+  "status": "No editor — Brain editing",
   "tasks": [
    "Brain edits everything until replacement picked"
   ]
@@ -133,11 +133,14 @@
   "views28d": 24060
  },
  "gmail": {
-  "unreadCount": 201,
   "items": [
    {
-    "from": "Publer",
-    "subject": "Analytics PDF reports for Dec 21, 2026 - Dec 27, 2026"
+    "from": "Expedia.com",
+    "subject": "Plan ahead and save up to 20% on hotels"
+   },
+   {
+    "from": "Metricool",
+    "subject": "Create content that leaves a lasting impression with analytics"
    },
    {
     "from": "YouTube",
@@ -146,12 +149,9 @@
    {
     "from": "Reddit",
     "subject": "\"My adsense kept getting rejected, and the support team told me why, but I ...\""
-   },
-   {
-    "from": "Fiverr",
-    "subject": "You’ve got new messages from Sana Fatima"
    }
-  ]
+  ],
+  "unreadCount": 201
  },
  "heatSeek": [
   {
@@ -238,9 +238,9 @@
   ]
  },
  "instagram": {
-  "followers": 1351,
+  "followers": 1352,
   "handle": "@letmeaddressthis",
-  "posts": 274
+  "posts": 275
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -772,53 +772,53 @@
   "asOf": "Tue Dec 29 intraday",
   "items": [
    {
-    "symbol": "IONQ",
+    "catalyst": "Joining S&P MidCap 400 Jan 4",
+    "change": "+7.64%",
     "name": "IonQ",
-    "price": 32.82,
-    "change": "+10.99%",
-    "catalyst": "Joining S&P MidCap 400 Jan 4"
+    "price": 31.83,
+    "symbol": "IONQ"
    },
    {
-    "symbol": "TXG",
-    "name": "10x Genomics",
-    "price": 75.86,
-    "change": "+7.16%",
-    "catalyst": "Life-sciences sector strength"
-   },
-   {
-    "symbol": "MRNA",
+    "catalyst": "Patent ruling avoids $1.3B + FDA Fast Track",
+    "change": "+6.77%",
     "name": "Moderna",
-    "price": 250.48,
-    "change": "+6.61%",
-    "catalyst": "FDA Fast Track cancer vaccine + patent win"
+    "price": 250.71,
+    "symbol": "MRNA"
    },
    {
-    "symbol": "USAR",
+    "catalyst": "Rare-earth rally on China curb fears",
+    "change": "+6.29%",
     "name": "USA Rare Earth",
     "price": 7.33,
-    "change": "+6.29%",
-    "catalyst": "Rare-earth rally on China curb fears"
+    "symbol": "USAR"
    },
    {
-    "symbol": "SPCX",
+    "catalyst": "BofA coverage restart; cyber stocks rally",
+    "change": "+4.39%",
+    "name": "Okta",
+    "price": 241.11,
+    "symbol": "OKTA"
+   },
+   {
+    "catalyst": "JPM Healthcare Conference presentation",
+    "change": "+3.14%",
+    "name": "10x Genomics",
+    "price": 73.01,
+    "symbol": "TXG"
+   },
+   {
+    "catalyst": "TD Cowen reiterated after Starship success",
+    "change": "+2.30%",
     "name": "SpaceX",
     "price": 158.04,
-    "change": "+2.30%",
-    "catalyst": "TD Cowen reiterated after Starship success"
+    "symbol": "SPCX"
    },
    {
-    "symbol": "CSCO",
+    "catalyst": "Breaks above 3-week high",
+    "change": "+2.15%",
     "name": "Cisco Systems",
     "price": 135.03,
-    "change": "+2.15%",
-    "catalyst": "Breaks above 3-week high"
-   },
-   {
-    "symbol": "PLTR",
-    "name": "Palantir",
-    "price": 209.24,
-    "change": "+1.17%",
-    "catalyst": "Company news flow"
+    "symbol": "CSCO"
    }
   ]
  },
@@ -880,7 +880,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 398,
+ "version": 399,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
