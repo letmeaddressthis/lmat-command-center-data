@@ -52,7 +52,7 @@
   }
  ],
  "calendar": {
-  "date": "Tue Dec 29, 2026",
+  "date": "Wed Dec 30, 2026",
   "items": [
    {
     "time": "10:00 AM",
@@ -71,7 +71,7 @@
  },
  "checklist": [
   "## KING",
-  "Film Dec 29 slate trio",
+  "Film Dec 30 slate trio",
   "Send recordings to Brain",
   "## ASSISTANT",
   "No editor — Brain editing",
@@ -94,7 +94,7 @@
    "label": "Publer renewal"
   }
  ],
- "dataDate": "2026-12-29",
+ "dataDate": "2026-12-30",
  "digest": [
   "Richmond double feature edit done Dec 28",
   "Co-Baby Mamas edit done Dec 28",
@@ -130,25 +130,25 @@
   "threeSecondViews": 7600,
   "url": "facebook.com/LetMeAddressThis",
   "username": "LetMeAddressThis",
-  "views28d": 24060
+  "views28d": 22829
  },
  "gmail": {
   "items": [
    {
-    "from": "Reddit",
-    "subject": "\"I contacted YouTube Support about my Shorts view drop. Here's what happene...\""
+    "from": "John Jonas",
+    "subject": "The customer service VA role"
    },
    {
-    "from": "Expedia.com",
-    "subject": "Plan ahead and save up to 20% on hotels"
+    "from": "X",
+    "subject": "Try Grok Bot free for 2 weeks"
    },
    {
-    "from": "Metricool",
-    "subject": "Create content that leaves a lasting impression with analytics"
+    "from": "vidIQ",
+    "subject": "You reached 500 uploads"
    },
    {
-    "from": "YouTube",
-    "subject": "Let Me Address This TV, congrats! 🎉 You’ve been accepted into the YouTube Partner Program."
+    "from": "YouTube Creators",
+    "subject": "Let Me Address This TV, Self-Certification is now live for your channel"
    }
   ],
   "unreadCount": 201
@@ -238,9 +238,9 @@
   ]
  },
  "instagram": {
-  "followers": 1361,
+  "followers": 1370,
   "handle": "@letmeaddressthis",
-  "posts": 287
+  "posts": 288
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -761,64 +761,64 @@
   }
  ],
  "statsAsOf": {
-  "facebook": "2026-12-29",
-  "instagram": "2026-12-29",
+  "facebook": "2026-12-30",
+  "instagram": "2026-12-30",
   "personal": "2026-12-23",
-  "tiktok": "2026-12-29",
+  "tiktok": "2026-12-30",
   "x": "2026-12-28",
   "youtube": "2026-12-28"
  },
  "stocks": {
-  "asOf": "Tue Dec 29 close",
+  "asOf": "Wed Dec 30 intraday",
   "items": [
    {
-    "catalyst": "Joining S&P MidCap 400 Jan 4",
-    "change": "+8.39%",
-    "name": "IonQ",
-    "price": 32.05,
-    "symbol": "IONQ"
+    "symbol": "BB",
+    "name": "BlackBerry",
+    "price": 14.52,
+    "change": "+12.08%",
+    "catalyst": "Cyber rally on Gemini code theft"
    },
    {
-    "catalyst": "Patent ruling avoids $1.3B + FDA Fast Track",
-    "change": "+6.89%",
-    "name": "Moderna",
-    "price": 251.0,
-    "symbol": "MRNA"
+    "symbol": "S",
+    "name": "SentinelOne",
+    "price": 40.7,
+    "change": "+11.26%",
+    "catalyst": "Cyber rally on Gemini code theft"
    },
    {
-    "catalyst": "Cyber rally on AI breach fears",
-    "change": "+4.99%",
+    "symbol": "RBRK",
+    "name": "Rubrik",
+    "price": 165.02,
+    "change": "+10.44%",
+    "catalyst": "Cyber rally; Wedbush top AI-defense pick"
+   },
+   {
+    "symbol": "AVPT",
+    "name": "AvePoint",
+    "price": 21.42,
+    "change": "+10.30%",
+    "catalyst": "Cyber rally on Gemini code theft"
+   },
+   {
+    "symbol": "OKTA",
     "name": "Okta",
-    "price": 242.5,
-    "symbol": "OKTA"
+    "price": 258.45,
+    "change": "+6.60%",
+    "catalyst": "Cyber rally on Gemini code theft"
    },
    {
-    "catalyst": "Chip-equipment rally",
-    "change": "+4.28%",
-    "name": "ASML",
-    "price": 1402.11,
-    "symbol": "ASML"
+    "symbol": "NET",
+    "name": "Cloudflare",
+    "price": 423.13,
+    "change": "+6.44%",
+    "catalyst": "Cyber rally on Gemini code theft"
    },
    {
-    "catalyst": "Chip-equipment rally",
-    "change": "+3.84%",
-    "name": "Lam Research",
-    "price": 185.93,
-    "symbol": "LRCX"
-   },
-   {
-    "catalyst": "Cyber rally on AI breach fears",
-    "change": "+2.57%",
-    "name": "Fortinet",
-    "price": 208.01,
-    "symbol": "FTNT"
-   },
-   {
-    "catalyst": "Breaks above 3-week high",
-    "change": "+2.08%",
-    "name": "Cisco Systems",
-    "price": 134.95,
-    "symbol": "CSCO"
+    "symbol": "CRWD",
+    "name": "CrowdStrike",
+    "price": 278.23,
+    "change": "+5.74%",
+    "catalyst": "Cyber rally on Gemini code theft"
    }
   ]
  },
@@ -835,7 +835,7 @@
    "Brain edits everything now"
   ],
   "king": [
-   "Film Dec 29 slate trio",
+   "Film Dec 30 slate trio",
    "TC shot last — frontline drop",
    "Send recordings to Brain"
   ]
@@ -845,20 +845,20 @@
   "followers": 55,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1786,
+  "likes": 1790,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
   "videoViews60d": "27K"
  },
  "today": [
-  "1. Shoot Dec 29 slate trio - 10:00 AM",
+  "1. Shoot Dec 30 slate trio - 10:00 AM",
   "2. Edit + upload - 7:00 PM"
  ],
  "todayStatus": [
   {
    "time": "10:00 AM",
-   "title": "Shoot Dec 29 slate trio"
+   "title": "Shoot Dec 30 slate trio"
   },
   {
    "time": "7:00 PM",
@@ -880,7 +880,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 404,
+ "version": 405,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
