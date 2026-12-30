@@ -135,6 +135,10 @@
  "gmail": {
   "items": [
    {
+    "from": "Reddit",
+    "subject": "\"I contacted YouTube Support about my Shorts view drop. Here's what happene...\""
+   },
+   {
     "from": "Expedia.com",
     "subject": "Plan ahead and save up to 20% on hotels"
    },
@@ -145,10 +149,6 @@
    {
     "from": "YouTube",
     "subject": "Let Me Address This TV, congrats! 🎉 You’ve been accepted into the YouTube Partner Program."
-   },
-   {
-    "from": "Reddit",
-    "subject": "\"My adsense kept getting rejected, and the support team told me why, but I ...\""
    }
   ],
   "unreadCount": 201
@@ -238,9 +238,9 @@
   ]
  },
  "instagram": {
-  "followers": 1358,
+  "followers": 1361,
   "handle": "@letmeaddressthis",
-  "posts": 285
+  "posts": 287
  },
  "note": "LMAT Command Center data feed. Refreshed every 2 hours (7 AM-10 PM HST). YouTube totals from King's YouTube Studio dashboard (last 365 days for views/watch hours; realtime for 48h). Facebook from the Page connector. TikTok from the public @letmeaddressthis profile. Stocks: top 7 movers with a real catalyst, picked fresh each refresh (previous close carried when market is closed). Ideas: YouTube Studio Research. Calendar: Google Calendar today. Gmail: newest unread first from hiring (OnlineJobs.ph), Even Realities, and creator tools (Publer, OpusClip, Descript), sender + subject ONLY — never include verification codes, password resets, financial or personal mail, and never include message bodies. Assistant: editor hiring status + task board, updated only from King's instructions. Do not invent numbers — leave a field as null / '?' if unknown.",
  "opsWallet": {
@@ -880,7 +880,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 403,
+ "version": 404,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
