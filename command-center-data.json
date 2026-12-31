@@ -96,11 +96,11 @@
  ],
  "dataDate": "2026-12-30",
  "digest": [
-  "Richmond double feature edit done Dec 28",
+  "Bridge Panel edit done Dec 30",
   "Co-Baby Mamas edit done Dec 28",
   "Three long-forms slated Dec 28",
   "Partner Program ACCEPTED Dec 29 - YouTube Partner 🎉",
-  "Subscribers 1,020 - goal met"
+  "Subscribers 1,026 - goal met"
  ],
  "distribution": {
   "facebook": 11,
@@ -139,16 +139,16 @@
     "subject": "The customer service VA role"
    },
    {
+    "from": "Even Realities",
+    "subject": "2026: How Much Can Change in a Year"
+   },
+   {
     "from": "Metricool",
     "subject": "Work with your team using Metricool"
    },
    {
     "from": "X",
     "subject": "Try Grok Bot free for 2 weeks"
-   },
-   {
-    "from": "YouTube Creators",
-    "subject": "Let Me Address This TV, Self-Certification is now live for your channel"
    }
   ],
   "unreadCount": 201
@@ -238,7 +238,7 @@
   ]
  },
  "instagram": {
-  "followers": 1384,
+  "followers": 1388,
   "handle": "@letmeaddressthis",
   "posts": 295
  },
@@ -786,7 +786,14 @@
     "symbol": "BB"
    },
    {
-    "catalyst": "Cyber rally on Gemini code theft",
+    "catalyst": "Wedbush top 2027 cyber pick; cyber rally",
+    "change": "+10.17%",
+    "name": "Rubrik",
+    "price": 164.62,
+    "symbol": "RBRK"
+   },
+   {
+    "catalyst": "Rosenblatt PT raised to $48; cyber rally",
     "change": "+8.17%",
     "name": "Netskope",
     "price": 44.88,
@@ -812,13 +819,6 @@
     "name": "Snap",
     "price": 5.9,
     "symbol": "SNAP"
-   },
-   {
-    "catalyst": "Cyber rally on Gemini code theft",
-    "change": "+5.28%",
-    "name": "Commvault",
-    "price": 198.36,
-    "symbol": "CVLT"
    }
   ]
  },
@@ -880,7 +880,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 409,
+ "version": 410,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
