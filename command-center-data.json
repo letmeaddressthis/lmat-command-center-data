@@ -238,7 +238,7 @@
   ]
  },
  "instagram": {
-  "followers": 1375,
+  "followers": 1381,
   "handle": "@letmeaddressthis",
   "posts": 294
  },
@@ -772,53 +772,53 @@
   "asOf": "Wed Dec 30 intraday",
   "items": [
    {
-    "symbol": "BB",
+    "catalyst": "Cyber rally on Gemini code theft",
+    "change": "+12.08%",
     "name": "BlackBerry",
     "price": 14.52,
-    "change": "+12.08%",
-    "catalyst": "Cyber rally on Gemini code theft"
+    "symbol": "BB"
    },
    {
-    "symbol": "S",
+    "catalyst": "Cyber rally on Gemini code theft",
+    "change": "+11.26%",
     "name": "SentinelOne",
     "price": 40.7,
-    "change": "+11.26%",
-    "catalyst": "Cyber rally on Gemini code theft"
+    "symbol": "S"
    },
    {
-    "symbol": "RBRK",
+    "catalyst": "Cyber rally; Wedbush top AI-defense pick",
+    "change": "+10.44%",
     "name": "Rubrik",
     "price": 165.02,
-    "change": "+10.44%",
-    "catalyst": "Cyber rally; Wedbush top AI-defense pick"
+    "symbol": "RBRK"
    },
    {
-    "symbol": "AVPT",
+    "catalyst": "Cyber rally on Gemini code theft",
+    "change": "+10.30%",
     "name": "AvePoint",
     "price": 21.42,
-    "change": "+10.30%",
-    "catalyst": "Cyber rally on Gemini code theft"
+    "symbol": "AVPT"
    },
    {
-    "symbol": "OKTA",
+    "catalyst": "Cyber rally on Gemini code theft",
+    "change": "+6.60%",
     "name": "Okta",
     "price": 258.45,
-    "change": "+6.60%",
-    "catalyst": "Cyber rally on Gemini code theft"
+    "symbol": "OKTA"
    },
    {
-    "symbol": "NET",
+    "catalyst": "Cyber rally on Gemini code theft",
+    "change": "+6.44%",
     "name": "Cloudflare",
     "price": 423.13,
-    "change": "+6.44%",
-    "catalyst": "Cyber rally on Gemini code theft"
+    "symbol": "NET"
    },
    {
-    "symbol": "CRWD",
+    "catalyst": "Cyber rally on Gemini code theft",
+    "change": "+5.74%",
     "name": "CrowdStrike",
     "price": 278.23,
-    "change": "+5.74%",
-    "catalyst": "Cyber rally on Gemini code theft"
+    "symbol": "CRWD"
    }
   ]
  },
@@ -845,7 +845,7 @@
   "followers": 55,
   "forYouShare": "97.8%",
   "handle": "@letmeaddressthis",
-  "likes": 1790,
+  "likes": 1791,
   "profileViews": 134,
   "rewards": "$0.00",
   "shares": 17,
@@ -880,7 +880,7 @@
   }
  ],
  "updatedBy": "Brain",
- "version": 407,
+ "version": 408,
  "waiting": [
   "X handle: LetMeAddressTV or ShowtimeLV26",
   "Romelus + Holliday appeal - King's call",
